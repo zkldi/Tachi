@@ -142,6 +142,7 @@ export interface ImportTypeContextMap {
 }
 
 export interface OrphanScoreDocument<T extends ImportTypes = ImportTypes> {
+	importID: string | null;
 	importType: T;
 	data: ImportTypeDataMap[T];
 	context: ImportTypeContextMap[T];

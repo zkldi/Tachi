@@ -30,7 +30,7 @@ export function assertLegacyChartIDForScoreID(legacyChartID: string): void {
 export function CreateScoreID(
 	game: V3Game,
 	userID: integer,
-	dryScore: DryScore,
+	dryScore: Pick<DryScore, "scoreData">,
 	legacyChartID: string,
 	logger?: KtLogger,
 ) {

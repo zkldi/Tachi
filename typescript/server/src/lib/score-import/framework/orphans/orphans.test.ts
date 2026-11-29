@@ -2,6 +2,7 @@ import type { BatchManualContext } from "#lib/score-import/import-types/common/b
 import type { OrphanScoreDocument } from "#lib/score-import/import-types/common/types";
 import type { BatchManualScore } from "tachi-common";
 
+import { LoadScoreDocumentById } from "#lib/db-formats/score";
 import { log } from "#lib/log/log";
 import DB from "#services/pg/db";
 import { seedUser } from "#test-utils/pg-fixtures";
@@ -10,7 +11,7 @@ import fjsh from "fast-json-stable-hash";
 import { sql } from "kysely";
 import { describe, expect, it } from "vitest";
 
-import { OrphanScore, ReprocessOrphan, summarizeOrphanRow } from "./orphans";
+import { DeorphanScores, OrphanScore, ReprocessOrphan, summarizeOrphanRow } from "./orphans";
 
 const batchManualScore: BatchManualScore = {
 	score: 500,
@@ -266,12 +267,52 @@ describe("ReprocessOrphan (Postgres)", () => {
 		context: batchManualContext,
 		data: batchManualScore,
 		errMsg: "foo",
+		importID: null,
 		importType: "ir/direct-manual",
 		orphanID: "orphan-row-foo",
 		timeInserted: 0,
 		game: "iidx",
 		userID: 1,
 	};
+
+	it("preserves the original import and service when de-orphaning", async () => {
+		const { id: userId } = await seedUser({ username: "orphan_provenance" });
+		const importId = "import-orphan-provenance";
+		await ensureImportStub({ importId, userId });
+		const { orphanID } = await OrphanScore(
+			"ir/direct-manual",
+			userId,
+			batchManualScore,
+			batchManualContext,
+			"Chart missing",
+			"iidx",
+			log,
+			importId,
+		);
+		await seedIidxSongAndChart();
+
+		expect(await DeorphanScores({ userID: userId }, log)).toMatchObject({
+			success: 1,
+			failed: 0,
+			removed: 0,
+		});
+		const row = await DB.selectFrom("raw_score")
+			.select(["id", "import_id", "committed"])
+			.where("user_id", "=", userId)
+			.where("chart_id", "=", CHART_PG_ID)
+			.executeTakeFirstOrThrow();
+		expect(row).toMatchObject({ import_id: importId, committed: true });
+		expect(await LoadScoreDocumentById(row.id)).toMatchObject({
+			service: "orphan-test",
+			importType: "ir/direct-manual",
+		});
+		expect(
+			await DB.selectFrom("orphan_score")
+				.select("orphan_id")
+				.where("orphan_id", "=", orphanID)
+				.executeTakeFirst(),
+		).toBeUndefined();
+	});
 
 	it("imports when chart exists", async () => {
 		const { id: userId } = await seedUser({ username: "orphan_repro_1" });
@@ -294,6 +335,12 @@ describe("ReprocessOrphan (Postgres)", () => {
 			.limit(1)
 			.executeTakeFirst();
 		expect(row).toBeUndefined();
+		const score = await DB.selectFrom("raw_score")
+			.select(["import_id", "committed"])
+			.where("user_id", "=", userId)
+			.where("chart_id", "=", CHART_PG_ID)
+			.executeTakeFirstOrThrow();
+		expect(score).toEqual({ import_id: null, committed: true });
 	});
 
 	it("returns null and removes orphan when score is invalid", async () => {

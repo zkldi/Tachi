@@ -33,6 +33,7 @@ export type DeorphanScoresFilter = {
 function pgOrphanRowToDocument(row: PgOrphanScoreRow): OrphanScoreDocument {
 	return {
 		orphanID: row.orphan_id,
+		importID: row.import_id,
 		userID: row.user_id,
 		importType: row.import_type as ImportTypes,
 		game: row.game_group as GameGroup,
@@ -392,7 +393,7 @@ export async function ReprocessOrphan(
 			res,
 			blacklist,
 			log,
-			null,
+			orphan.importID,
 			{ forceImmediateImport: true, directCommit: true },
 		);
 	} catch (err) {

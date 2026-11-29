@@ -402,7 +402,6 @@ async function HydrateCheckAndInsertScore(
 	let res: number | true | null;
 
 	const committed = directCommit;
-	const effectiveImportId = directCommit ? null : importId;
 
 	if (force) {
 		try {
@@ -410,7 +409,7 @@ async function HydrateCheckAndInsertScore(
 				.values(
 					mongoScoreDocumentToNewScoreRow(score, chart.chartID, {
 						committed,
-						importId: effectiveImportId,
+						importId,
 						sessionId: null,
 					}),
 				)
@@ -425,7 +424,7 @@ async function HydrateCheckAndInsertScore(
 			return null;
 		}
 
-		res = await QueueScoreInsert(score, chart, effectiveImportId, committed);
+		res = await QueueScoreInsert(score, chart, importId, committed);
 	}
 
 	if (res === null) {
