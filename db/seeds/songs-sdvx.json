@@ -28049,5 +28049,65 @@
 			"forgottenfaith_siikee"
 		],
 		"title": "Forgotten faith"
+	},
+	{
+		"altTitles": [],
+		"artist": "AAAAoi(ああああ+Aoi)",
+		"data": {
+			"displayVersion": "nabla"
+		},
+		"id": "S1a22e0ee0364b8c0aa1",
+		"searchTerms": [
+			"lantana_aaaaoi"
+		],
+		"title": "Lantana"
+	},
+	{
+		"altTitles": [],
+		"artist": "めと（Metomate）",
+		"data": {
+			"displayVersion": "nabla"
+		},
+		"id": "S1a22e0ee0374ba447b6",
+		"searchTerms": [
+			"lavitainwanderland_meto"
+		],
+		"title": "La Vita in Wanderland"
+	},
+	{
+		"altTitles": [],
+		"artist": "otoshi.b",
+		"data": {
+			"displayVersion": "nabla"
+		},
+		"id": "S1a22e0ee037ab81508a",
+		"searchTerms": [
+			"4x_otoshib"
+		],
+		"title": "「4x」"
+	},
+	{
+		"altTitles": [],
+		"artist": "レビアーン vs. らふむ",
+		"data": {
+			"displayVersion": "nabla"
+		},
+		"id": "S1a22e0ee037e76a5d70",
+		"searchTerms": [
+			"rexollect_leviernlufm"
+		],
+		"title": "Re:xollect -燃ゆる想い、舞う命-"
+	},
+	{
+		"altTitles": [],
+		"artist": "雨良 Amala",
+		"data": {
+			"displayVersion": "nabla"
+		},
+		"id": "S1a22e0ee037fd0f40b0",
+		"searchTerms": [
+			"daidai_amala"
+		],
+		"title": "ダイダイダイダイダイキライ"
 	}
 ]
