@@ -285,7 +285,7 @@
 			"hashSHA256": "5e7aa8b229db3a4b0ad2432a4a41e442a583c0e057597d4a7d3d979d0dc8d340",
 			"notecount": 1650,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -853,7 +853,7 @@
 			"hashSHA256": "8ec7120f7985092ce2075929b28478a5f4a3c5a00ac0a382abcf5a74d6eefdd0",
 			"notecount": 1523,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -1043,7 +1043,7 @@
 			"hashSHA256": "c34bcad990a04d545bd3ffd59d711f52630a775137086912afbee9286428cbfe",
 			"notecount": 1211,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11中"
 			}
 		},
@@ -1190,7 +1190,7 @@
 			"hashSHA256": "42d32bb33482c2774617a219faddf0d1f562e6f9bb378501a22f14fafbde46b1",
 			"notecount": 2236,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -1322,7 +1322,7 @@
 			"hashSHA256": "b0f925a9888c0a0d5dddf643310aaf846de0ad1c2eaf52c0f986cf179f45d373",
 			"notecount": 1425,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -2398,7 +2398,7 @@
 			"hashSHA256": "7b1cff1a0169b44044364dfd8b97ce1a61a629d0831b9e8e6eb152af5129497e",
 			"notecount": 1563,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -2767,7 +2767,7 @@
 			"hashSHA256": "a7f09c7e5a904498618179473ae2a8de00a64103f863d48602a7a4429aeb3f52",
 			"notecount": 2287,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -3036,7 +3036,7 @@
 			"hashSHA256": "d814d6f898c0392700236ec90aabf8e9514faac53688eb97280de2029de23ca2",
 			"notecount": 1491,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11弱"
 			}
 		},
@@ -3635,7 +3635,7 @@
 			"hashSHA256": "4a179f08ecee3cd413808f1259c5225591a19e495ae886062f10357b72bed66b",
 			"notecount": 1815,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -4054,7 +4054,7 @@
 			"hashSHA256": "7bd10fd7209a9545d5b2e2ce5f0d5b4a4c78bcae183ef9526c61833c2a9212cd",
 			"notecount": 2226,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -4881,7 +4881,7 @@
 			"hashSHA256": "a947d12058ed66ed6891b8610eab63938f3dde2c9e111b3a5dd29f7bb45e6c71",
 			"notecount": 2222,
 			"tableFolders": {
-				"sl": "5",
+				"DPsl": "5",
 				"☆": "12"
 			}
 		},
@@ -5314,7 +5314,7 @@
 			"hashSHA256": "1205e16e3bb153401d37798de4cfbbe7e925be918c88cd0ae267eff997fe7792",
 			"notecount": 2524,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -5498,7 +5498,7 @@
 			"hashSHA256": "a0fef12858fc4f31ea0e1b9fdc4996b1e0ba34d59b3019a50cb7ed9b1d2bb205",
 			"notecount": 2109,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -6177,7 +6177,7 @@
 			"hashSHA256": "87be7557c67ac24b2be744c98025b4213201644f2e49e9e93923dc724a6feeda",
 			"notecount": 2092,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -7780,7 +7780,7 @@
 			"hashSHA256": "1ecf09e653b6b2a8a7e811fd8e4c614cef8bd7209c527af6adb84ac4f7d7b2d5",
 			"notecount": 1419,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -8293,7 +8293,7 @@
 			"hashSHA256": "e5ef165d88f2113eca9050147e33b4fb55b59cb54aa220b51455a52ba1e5db90",
 			"notecount": 2185,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -10114,7 +10114,7 @@
 			"hashSHA256": "1ca59cb07a6dbc62ae87f19eef689fce2acc6509e7f1db34983d24b25c0fde8d",
 			"notecount": 2174,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -10231,7 +10231,7 @@
 			"hashSHA256": "ff1e6fc295ee333e332b4413edaaf298d965df5fcfd1b83473c7348f467b65a2",
 			"notecount": 1690,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -11942,7 +11942,7 @@
 			"hashSHA256": "ea89742c1b0fa8ddff42ddb8bb46ba7be4a3310c166061a4fd1db788aea6fd11",
 			"notecount": 1605,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -12257,7 +12257,7 @@
 			"hashSHA256": "644b0cfaa2088f9a4971c38c630c1c70cc252a94e7337ac3b67dc986cec70b62",
 			"notecount": 2124,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -13225,7 +13225,7 @@
 			"hashSHA256": "e26652f43a778c118e1700a9fbadd2554f205aae6d6244e03b810a1b2e147821",
 			"notecount": 1638,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -13305,7 +13305,7 @@
 			"hashSHA256": "a3cdee3d53f5982522545694c61c066c441b89ade364b97d73344190d56e8fbf",
 			"notecount": 1928,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -13493,7 +13493,7 @@
 			"hashSHA256": "c35d93e8054fd9f4ca20264ac839896b1840f033c6085a70e3faeb53ea84938c",
 			"notecount": 2012,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -13652,7 +13652,7 @@
 			"hashSHA256": "4ea4924f176d40f5d5e4144ca54ad6c0e65c1f9fdce06ac228a0734bb4c9e6f9",
 			"notecount": 1714,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11強"
 			}
 		},
@@ -13877,7 +13877,7 @@
 			"hashSHA256": "194fd9ecbd0cdd91e22f3ae54e6da6d4eb56651c579ae21a98510d80ef773e52",
 			"notecount": 2055,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -13989,7 +13989,7 @@
 			"hashSHA256": "07c179a7207a05463d6690f728def61d4c2440818146b745443a608106d7ff82",
 			"notecount": 1393,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -14118,7 +14118,7 @@
 			"hashSHA256": "e600c26164834bb54c46114337184ca8d3930091e74cb0ab5232743a474fbd30",
 			"notecount": 2707,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -15590,7 +15590,7 @@
 			"hashSHA256": "08dd86153b693d64f689cd839ce9010a4dd11c65546444d1ff5e641f54d34a28",
 			"notecount": 2420,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -16596,7 +16596,7 @@
 			"hashSHA256": "a30524a13817b98270492c2f8bcacaad1d54146a58322d4ae2452b1602b9e2e0",
 			"notecount": 1475,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -16766,7 +16766,7 @@
 			"hashSHA256": "4d4b10dcaa4b2e3d090db3fe44ce780a0b77ca17bb30985f61a517f29b024581",
 			"notecount": 1875,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -17003,7 +17003,7 @@
 			"hashSHA256": "d39f52e021e10583a30b1082ac0517ae4dce50f4a9058e0e6891208198e6717a",
 			"notecount": 1215,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -17754,7 +17754,7 @@
 			"hashSHA256": "02ebf783b56773fb9e5ce8c7e658bcad06f843bc2031c74778495e4473c08c83",
 			"notecount": 1242,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -17878,7 +17878,7 @@
 			"hashSHA256": "1d29f4e61ded1ecd5f48f778acef08e80df8ed2a3dc6a63ef650b8d990882b0e",
 			"notecount": 2403,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -18914,7 +18914,7 @@
 			"hashSHA256": "0fd7559cfba82a182d78a9b935b4f229589d1d2249f81f53deb12317303abf1f",
 			"notecount": 2470,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -19043,7 +19043,7 @@
 			"hashSHA256": "95c05dd926fbd5667ee25160fe2cba60db018ff8e7cd496349d67d5c23389b65",
 			"notecount": 1862,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -20142,7 +20142,7 @@
 			"hashSHA256": "47036fdf9cdbc4875f146fda439ed3f14a82e50a275ef39a9d858cfe8593c426",
 			"notecount": 2212,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -20523,7 +20523,7 @@
 			"hashSHA256": "5f52c46cf2dede485a3757457586ba85e68b1a6a6e8dc54d770aff5354400c3a",
 			"notecount": 2048,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -21383,7 +21383,7 @@
 			"sglEC": 18.023086460824278,
 			"sglHC": 18.142700047414834,
 			"tableFolders": {
-				"sl": "6",
+				"DPsl": "6",
 				"★": "6"
 			}
 		},
@@ -22850,7 +22850,7 @@
 			"hashSHA256": "7357ea566e15b9815404646a1bea480557e297f3c8883b3506ead6c07d253e30",
 			"notecount": 1400,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -23173,7 +23173,7 @@
 			"hashSHA256": "551859ab2630aa0dee4c956eb3febd56bf0bc1158234b8c4045c7dc9b1b36236",
 			"notecount": 1590,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -24473,7 +24473,7 @@
 			"hashSHA256": "7e416c43b797ede5580bf98eb91cd8f773944cefc4caa67e73efa17389808923",
 			"notecount": 2010,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -27305,7 +27305,7 @@
 			"hashSHA256": "46e0afa589a02f91f9da7b25c9ecb5d3790f797a1e64d65d7ead7a6546cfadb0",
 			"notecount": 1317,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11弱"
 			}
 		},
@@ -27617,7 +27617,7 @@
 			"hashSHA256": "ac8226f555418ef27ce3c8739b634881f60ba2ad5e1923e058610138b59ca5a9",
 			"notecount": 1618,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -27655,7 +27655,7 @@
 			"hashSHA256": "dae37bd9cac95bbd4df5f79cb1f040156c2ef7819f5589210a840fe0f15acec1",
 			"notecount": 2036,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -28050,7 +28050,7 @@
 			"hashSHA256": "6c8b857c26ed12569dff4e7eed8c672115c504cb01397199189a08da103e831a",
 			"notecount": 1520,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -28088,7 +28088,7 @@
 			"hashSHA256": "675c47455d9b3b5e95d0236bf175125b6e0230f6c082e0c130fe254b39b31801",
 			"notecount": 2000,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -29566,7 +29566,7 @@
 			"hashSHA256": "ae63d02e83e74ebc43e479625dd833eb869c80ca4de3855db3d177f0a81cdbbc",
 			"notecount": 1893,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -30073,7 +30073,7 @@
 			"hashSHA256": "babe1d2827df9b16e3778d656d7dd126d813bb8a0a587472ba3c77b168464867",
 			"notecount": 1815,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -30487,7 +30487,7 @@
 			"hashSHA256": "be0fbaf77dfea5d7ee5fdec4e46a7051d62fdd6fc6b9df0bdb5a88e35c84a9eb",
 			"notecount": 1436,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -30751,7 +30751,7 @@
 			"hashSHA256": "f9b1b96f7f3e990b8be1aa2c35c9d7979a9706a643ce540618d4cfd63b51e340",
 			"notecount": 2133,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -31028,7 +31028,7 @@
 			"hashSHA256": "8523af261914396864082d6b3bb061a2ee75f261f215ce3f27379c90ca39e18e",
 			"notecount": 1398,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "12"
 			}
 		},
@@ -31196,7 +31196,7 @@
 			"hashSHA256": "3bae0ee74424ff693669a3c3143c65162803207c568385c7972acf22d9675e3f",
 			"notecount": 2070,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -31217,7 +31217,7 @@
 			"sglEC": 14.164040895419564,
 			"sglHC": 13.786275730791475,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"★": "2"
 			}
 		},
@@ -31649,7 +31649,7 @@
 			"hashSHA256": "7f2399584b5bdc48ec490bb9b24ea6952bba531ceb9814e2a191a7a97b41863f",
 			"notecount": 1572,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -31668,7 +31668,7 @@
 			"hashSHA256": "36a2a89581ec9e2def5182c87b32a69bdc42e7e7f237f4e556de1ab0783d09e7",
 			"notecount": 2181,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -33626,7 +33626,7 @@
 			"hashSHA256": "78c7a46e4adcb7d481d57699fbcdb0933852882b5756ea7ebf7b021c7d612f17",
 			"notecount": 1885,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -33662,7 +33662,7 @@
 			"hashSHA256": "e8ea92114e46b472ec0514bbc00c3d2782b5b4dafa2595559d99798903beb6e7",
 			"notecount": 1437,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11中"
 			}
 		},
@@ -34057,7 +34057,7 @@
 			"hashSHA256": "333994333f3970aa64e948e08c249d0ea53d820b4cb450a1a3df2d829d6b37d9",
 			"notecount": 1596,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "12"
 			}
 		},
@@ -34519,7 +34519,7 @@
 			"hashSHA256": "68d765923675d8ccc71b0152325c1102e620a66d76c255282fe68b4dbe5ef9ef",
 			"notecount": 1432,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -34820,7 +34820,7 @@
 			"sglEC": 13.888926229935047,
 			"sglHC": 13.959437028978332,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"★": "2"
 			}
 		},
@@ -37024,7 +37024,7 @@
 			"hashSHA256": "08e8c52849e0a2ec2af78ef520ff293e0ad92b431f4e61422fd2dcac6d12316c",
 			"notecount": 1640,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -37062,7 +37062,7 @@
 			"hashSHA256": "c08c186efe844a1371c8ff8bd7218d784312a14bfed0b0c5f6d2b7eaae691518",
 			"notecount": 1683,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "11強"
 			}
 		},
@@ -37356,7 +37356,7 @@
 			"hashSHA256": "ce7d943597f0d366dac508e9f8276d8b146b08329c90803738208a70ba0d3c0b",
 			"notecount": 1560,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -37521,7 +37521,7 @@
 			"hashSHA256": "d7a937f43bfd7e358926cc0423357054b5569c8a2f7a18dcb3a6177e5b252067",
 			"notecount": 2203,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -38687,7 +38687,7 @@
 			"sglEC": 14.668642801450048,
 			"sglHC": 15.306993433921887,
 			"tableFolders": {
-				"sl": "3",
+				"DPsl": "3",
 				"★": "3"
 			}
 		},
@@ -39450,7 +39450,7 @@
 			"hashSHA256": "f41a4c51ff5b23c11d1008e391774cc1927046ef14a7e16d48b1abe5b2c10405",
 			"notecount": 1595,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -39669,7 +39669,7 @@
 			"hashSHA256": "0190d09100a8b5ab65d246d8a31ed5a5ff2f4d8739f10b52075c6cba51f2c3a1",
 			"notecount": 1888,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -39874,7 +39874,7 @@
 			"hashSHA256": "f2ee641fe7679d536996ef9f979a90d3cf208ba0fec43232be853dfe8786a209",
 			"notecount": 1546,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -39931,7 +39931,7 @@
 			"hashSHA256": "998e37cf398204a3d377b8aec9928c36e0d4a47fc75a7cc29f8652b9755866dd",
 			"notecount": 2295,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -39952,7 +39952,7 @@
 			"sglEC": 10.937840153902354,
 			"sglHC": 10.987988238997515,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"δ": "11",
 				"☆": "11中"
 			}
@@ -40085,7 +40085,7 @@
 			"hashSHA256": "f290c7ce79e3eb648e90fa21717f7c1f0b2f6e5abb0130349e49121805681034",
 			"notecount": 1775,
 			"tableFolders": {
-				"sl": "1"
+				"DPsl": "1"
 			}
 		},
 		"difficulty": "CHART",
@@ -40455,7 +40455,7 @@
 			"hashSHA256": "836bca8ba12e82855966a60fe10fc9b804742557c0c60a0ee52c709d04fdb35a",
 			"notecount": 1526,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -40811,7 +40811,7 @@
 			"hashSHA256": "1fb578e9820abfcfd4ff26252597dab48d953b904d2b61aa611fed70bb6eab16",
 			"notecount": 1602,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -41336,7 +41336,7 @@
 			"hashSHA256": "c16a34f9fcfc3f72e302479cc84082fe8f6e28f66b43da33cac18c9ce4cb58ca",
 			"notecount": 2000,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -41692,7 +41692,7 @@
 			"hashSHA256": "50d869b82a4db6a36b6d82dc25e34b867c1c667d269f1972be95af7a5e77b479",
 			"notecount": 1550,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -42100,7 +42100,7 @@
 			"hashSHA256": "92ef1daf486d5cee4dfcee6e9ebbb73c431796558d80e19f30fa8c6962a3dda7",
 			"notecount": 1389,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -42563,7 +42563,7 @@
 			"hashSHA256": "b456c4336f1db52e58ea346ef8de74e2da59035593197326b0f59ac2db64eb76",
 			"notecount": 1972,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -43064,7 +43064,7 @@
 			"hashSHA256": "b647a01ac69895f63011e34e43f5e9912de7387c35d54ff330e0c696eb44f5b7",
 			"notecount": 2088,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -43963,7 +43963,7 @@
 			"sglEC": 10.951325903794434,
 			"sglHC": 10.966174193860518,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"δ": "11",
 				"☆": "11中"
 			}
@@ -44204,7 +44204,7 @@
 			"hashSHA256": "7342ec01280b45eaab39c8cbb704520b605270c99188a7d5db8222834add7178",
 			"notecount": 1383,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -44278,7 +44278,7 @@
 			"hashSHA256": "1a59a74ea1afd72424652e4468a82ed251bc883f3b707381656353fd21f1f09c",
 			"notecount": 2222,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -44426,7 +44426,7 @@
 			"hashSHA256": "80260f96ca68e8b068e51445d1f2a73101eaf9878f85fe1e6ba54549adde83fc",
 			"notecount": 2000,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -45684,7 +45684,7 @@
 			"hashSHA256": "fdd78d25e935cf3176a7d3f83d3b7ab592f78dea3aa3ea7c28afc9069f6261b2",
 			"notecount": 2231,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -46436,7 +46436,7 @@
 			"sglEC": 10.963449639352946,
 			"sglHC": 10.992079865535178,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"δ": "11",
 				"☆": "11中"
 			}
@@ -46778,7 +46778,7 @@
 			"hashSHA256": "c4ee176d01efffb7587398bc33f2e63ce20230b91d7c8c7d28181fbf38eea664",
 			"notecount": 2113,
 			"tableFolders": {
-				"sl": "10",
+				"DPsl": "10",
 				"☆": "12"
 			}
 		},
@@ -47172,7 +47172,7 @@
 			"hashSHA256": "6fcfd4ccc2d8b8cff7d9c57d5640083cbc3564b5d73042419d5a9e5bd2153a90",
 			"notecount": 1898,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -47834,7 +47834,7 @@
 			"hashSHA256": "1ac874a137830b0c6ba1bfcaa4e8cab49e767c40c7b3a1e2014654a4b4da24f7",
 			"notecount": 1767,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -48056,7 +48056,7 @@
 			"hashSHA256": "7351842bb20dcf5fbdca11c3df3715f2d1727c7d2d04978318c2c3dc5a57ae80",
 			"notecount": 1621,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -50599,7 +50599,7 @@
 			"sglEC": 9.975620913732769,
 			"sglHC": 9.975620913732769,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"δ": "10",
 				"☆": "10強"
 			}
@@ -50622,7 +50622,7 @@
 			"sglEC": 15.924028345571395,
 			"sglHC": 16.011700415990447,
 			"tableFolders": {
-				"sl": "5",
+				"DPsl": "5",
 				"★": "4"
 			}
 		},
@@ -50850,7 +50850,7 @@
 			"hashSHA256": "b1e3d4142e87ecd75f19082f5883784a9342742f8d185a5fe0eec94b431b9e6e",
 			"notecount": 2014,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -51644,7 +51644,7 @@
 			"hashSHA256": "daa61a394184b2aa80d8bd4309e7a296f8b461c977644e9d31f04ea9ac6e63a2",
 			"notecount": 1551,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -51831,7 +51831,7 @@
 			"hashSHA256": "73bb8fd13e1b50d44d9847578ac4c8cb660ad9320507cc31eba0d1923bcb7222",
 			"notecount": 1789,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -52001,7 +52001,7 @@
 			"hashSHA256": "e0df7b0888886e6f04c004e5d0d3d6c69c46a86c92a179149485f592e2970ab3",
 			"notecount": 1448,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -54240,7 +54240,7 @@
 			"hashSHA256": "dc9f67ed7b878bc4701a9c161985a3dfd616cfee49aab88a47f6895ca451bb1e",
 			"notecount": 1742,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -55019,7 +55019,7 @@
 			"hashSHA256": "bb34f3fd840cf90422ebb29491e08223a8d460e6e8984893cac0cd04b3db2579",
 			"notecount": 2168,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -55244,7 +55244,7 @@
 			"hashSHA256": "6d0b31e132af0b406330fd5b9d078db8961eea87abc186d93a4c650216ddf221",
 			"notecount": 1826,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -55591,7 +55591,7 @@
 			"hashSHA256": "513ff978e58cbfedf7d17782ad148ecd8ca2c379b21354635348258546fca490",
 			"notecount": 1394,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11中"
 			}
 		},
@@ -56044,7 +56044,7 @@
 			"hashSHA256": "89877258bedaa6225d2f98d722999c5daf87d55b2bc583049cf693b81b8ab249",
 			"notecount": 1517,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "11強"
 			}
 		},
@@ -56176,7 +56176,7 @@
 			"hashSHA256": "446351f3aa332476df8918165261c7c13853129631874b8d2fd956f6fc65c221",
 			"notecount": 1830,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -56638,7 +56638,7 @@
 			"hashSHA256": "826ae1c2da1691d2eb2918512d1c50a903bffac5d723d56832b8608bea691351",
 			"notecount": 1708,
 			"tableFolders": {
-				"sl": "3",
+				"DPsl": "3",
 				"☆": "12"
 			}
 		},
@@ -56658,7 +56658,7 @@
 			"hashSHA256": "881465ee0a9df6381bd41b7c294c5feeccd4db886ae46473b7e9b97c1dab3b12",
 			"notecount": 2307,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -56842,7 +56842,7 @@
 			"hashSHA256": "5aa234d1a3a46688af7ca384e01e4a6c6e026036601fb56337d5845b0594f8de",
 			"notecount": 1313,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -58226,7 +58226,7 @@
 			"hashSHA256": "7aecb0ce5de74512da2133d12e27928fec1b57892983fd6da8677fc65ea1e587",
 			"notecount": 2076,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -58565,7 +58565,7 @@
 			"hashSHA256": "a8826304e1e61aaeccc5cf604814fc977eb35ccfb0b925a61d8e6f7f54b2e68b",
 			"notecount": 2331,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -58713,7 +58713,7 @@
 			"hashSHA256": "a049d429e670f94c92d9a708a8cadb7253227a26f5ca8397285a4acc1976cc75",
 			"notecount": 2000,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -59018,7 +59018,7 @@
 			"hashSHA256": "d4b6af4b2dc070a3ae9bf53040c7653b425323c1446f9cec3e5504345988a2ba",
 			"notecount": 1521,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -59161,7 +59161,7 @@
 			"hashSHA256": "af7b64a3ce23eca513092ab7c9d3d91d8603b5ffdcb5bc94dbf7bfdcf62a77fe",
 			"notecount": 2140,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -59330,7 +59330,7 @@
 			"hashSHA256": "e58e6185fe1445676facb97f9b9760bf1ab26b271f75ddf24d94f66558b92df6",
 			"notecount": 2135,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -59649,7 +59649,7 @@
 			"hashSHA256": "677aea891a3324927a77287236ae8a5df37c764f4b6bdf606e44a05ed6c0c838",
 			"notecount": 1656,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -59859,7 +59859,7 @@
 			"hashSHA256": "eb64fa85879f1373e08f329c886b557c11bb404c974796fbec63060529aa9764",
 			"notecount": 1693,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -61744,7 +61744,7 @@
 			"hashSHA256": "e9c2418998004c86300d36fd5191ded54d930e3126ec0e8711daa23b479ff638",
 			"notecount": 1978,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -61977,7 +61977,7 @@
 			"hashSHA256": "f88500848ab848033b7dbf5a1eb0d81825ff98453ba25b3dd87f525bb278bda1",
 			"notecount": 1739,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -62694,7 +62694,7 @@
 			"hashSHA256": "192071a7f4ac5d686eb857f9a4d30b28e263363b9a3f164440ec1fceb3b07746",
 			"notecount": 2505,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -64184,7 +64184,7 @@
 			"hashSHA256": "02a29547c403b1254de5e5a0475fc1ad07d595f1463da3c6ea939a34207f0c78",
 			"notecount": 2307,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -64860,7 +64860,7 @@
 			"hashSHA256": "bf53b5ed273fc342ac60bf8ca20883cb11fc80bbac7271d7c91c4c0cc6333e13",
 			"notecount": 1665,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -65425,7 +65425,7 @@
 			"hashSHA256": "b1c5b6b6d26cc4f5ab265a80bd35ecb405806aff2ee475225d25b2db652d5b6c",
 			"notecount": 1445,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -65564,7 +65564,7 @@
 			"hashSHA256": "467327c4e152eacff3b9da399e23d4d07a61349775f00d3e365c687b227ef96a",
 			"notecount": 1777,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -65759,7 +65759,7 @@
 			"hashSHA256": "019ec83cf2f8429b93eaec7ebff7b2cefd07f930dce724c735403853dce10c7e",
 			"notecount": 2232,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -65816,7 +65816,7 @@
 			"hashSHA256": "3f0f3bd5765c88b1f43640e5ccc4f48e4f8e926ed9c4a61f333ae795d0ba52e4",
 			"notecount": 2148,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -65852,7 +65852,7 @@
 			"hashSHA256": "0b1f1fd37b6bd1b637ece5fbcb0476c1fe28463e64f874c9ae28e4cf573da1fd",
 			"notecount": 1809,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -66406,7 +66406,7 @@
 			"hashSHA256": "13677bbe6803ed67cf5a3914acfbb555997cae858cc2225e678e47a1b0cd261b",
 			"notecount": 1888,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -67202,7 +67202,7 @@
 			"hashSHA256": "1c96df23058a44ffc4b776fd5c3a799b00d15b14b723e24f5bab611ef11f43a6",
 			"notecount": 1336,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "12"
 			}
 		},
@@ -67241,7 +67241,7 @@
 			"hashSHA256": "6c2e6075f2cfbd69d0361b9ea5054c7ee908d2d31ab3615f31243bbca2c2446e",
 			"notecount": 1872,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -67920,7 +67920,7 @@
 			"sglEC": 10.930376833145337,
 			"sglHC": 10.993774042650127,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"δ": "11",
 				"☆": "11中"
 			}
@@ -69019,7 +69019,7 @@
 			"hashSHA256": "9d4ebd0781466f00f0a6562f2598044faddccfd3b1f25edeb834ef56b176b93e",
 			"notecount": 1302,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -69374,7 +69374,7 @@
 			"hashSHA256": "8e26ba4b6c17ed97730f3fc3dc85d39a1e1ac3d90bd72eb46497b5dd3204a84e",
 			"notecount": 1917,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -71071,7 +71071,7 @@
 			"hashSHA256": "cd8a96fe9e6830fa68398afd541dfa97c309bafecce27198a1437266b4251791",
 			"notecount": 1220,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -71226,7 +71226,7 @@
 			"sglEC": 12.821990967309548,
 			"sglHC": 12.824785644742548,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"★": "1",
 				"☆": "11中"
 			}
@@ -72244,7 +72244,7 @@
 			"hashSHA256": "8d88da9e7aae497d4ca40bf8672130e231d1286c43e5353f372e08a475e8e1b9",
 			"notecount": 1583,
 			"tableFolders": {
-				"sl": "1"
+				"DPsl": "1"
 			}
 		},
 		"difficulty": "CHART",
@@ -72415,7 +72415,7 @@
 			"hashSHA256": "3dd5c2b1364047e776e590c02a50fb073d9b18197064738ef91a8113af18e70f",
 			"notecount": 1974,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -72694,7 +72694,7 @@
 			"hashSHA256": "67c29adb55a6d3a75b53fb9260d61040ca0e62469d905a493e28718d3e664a33",
 			"notecount": 1094,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11中"
 			}
 		},
@@ -73055,7 +73055,7 @@
 			"hashSHA256": "c79fdfe3385acf4a9690677c53257417bde63e8000bc90385806ce988312c120",
 			"notecount": 1401,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -73132,7 +73132,7 @@
 			"hashSHA256": "a0b1c678f036cc876795087ad3f28b96c27b8da5d06ae80f3f97f0f677afb5c0",
 			"notecount": 1321,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -73854,7 +73854,7 @@
 			"hashSHA256": "43c454a4abbc7130671d3f07ef3cc7ff4909e3aa4b0ab119d25d6511ef52f977",
 			"notecount": 1879,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -73996,7 +73996,7 @@
 			"sglEC": 13.326143540153081,
 			"sglHC": 12.940001094079008,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"★": "1",
 				"☆": "12"
 			}
@@ -74321,7 +74321,7 @@
 			"hashSHA256": "b91253c96b0545ffe4696360aecb9836b25dbb5c6335072abcc1321def75788c",
 			"notecount": 1405,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "12"
 			}
 		},
@@ -75114,7 +75114,7 @@
 			"hashSHA256": "4c5828a153b61b3b076cc7131e1a61baeb1bebca41e7bbb31bf7f5e439c37dcf",
 			"notecount": 1808,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -75306,7 +75306,7 @@
 			"hashSHA256": "eb825586f3f0050109eeca8e53da2ee922bd306e63951200a5879cd4068c8a14",
 			"notecount": 1593,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -75609,7 +75609,7 @@
 			"hashSHA256": "ebf5558f7b444f1c06a463c655c9f243984396e64c6b29203c48e7d5dddb487c",
 			"notecount": 1623,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -75722,7 +75722,7 @@
 			"hashSHA256": "baaaeb97308bceb1341983f1a49a4d5cd21385a143e54d40435a917b5b6466c2",
 			"notecount": 1760,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -76061,7 +76061,7 @@
 			"hashSHA256": "1ef1303c5243b5031748009106399ace30aa67e2cd210197f01223e2720913b8",
 			"notecount": 1295,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -79570,7 +79570,7 @@
 			"hashSHA256": "99185aec7a3476e06f51b151e1199bf2afa32d9798f7f451a37b347ad619dce0",
 			"notecount": 1421,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "12"
 			}
 		},
@@ -80212,7 +80212,7 @@
 			"hashSHA256": "7e4891c495d213bdbcba7f2b4e567cc6501af7a6f4590cc447d0085ad204ebcf",
 			"notecount": 2456,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -81626,7 +81626,7 @@
 			"hashSHA256": "33007926c0177357e84b6bd1fdbb9e172e736c4b5ed8f92b9cc63e20cd82363a",
 			"notecount": 1362,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -81899,7 +81899,7 @@
 			"sglEC": 10.971539004619927,
 			"sglHC": 10.995210320311147,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"δ": "11",
 				"☆": "11強"
 			}
@@ -83943,7 +83943,7 @@
 			"hashSHA256": "89a1c27707e4d16946041149822ccafa0021bcea4e9192e57b4cd62abd993916",
 			"notecount": 2100,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -85756,7 +85756,7 @@
 			"hashSHA256": "0224ea07d98e70cd720cfcc0df63fa0697592beb643898a81230acb84ca29957",
 			"notecount": 1813,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -86828,7 +86828,7 @@
 			"hashSHA256": "73c41c3bdf01565e1868c645f1ff9f93ac1ffac1d793cab71d3c6a7763490fc0",
 			"notecount": 2165,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -88659,7 +88659,7 @@
 			"hashSHA256": "e20f8d27a6d5792b3194e43f37413abbc8546ab27bf514b216adb084ab6b2f39",
 			"notecount": 1905,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -89941,7 +89941,7 @@
 			"hashSHA256": "c1e56177acf712f4837c4e52d9066b6792358d4b937e35792e71ee18104767bb",
 			"notecount": 2016,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -90107,7 +90107,7 @@
 			"hashSHA256": "b0dbdab0bc9487d1c01dfc0069dbf3b2f14894a9f58e5ab041a5050820977098",
 			"notecount": 2349,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -90313,7 +90313,7 @@
 			"hashSHA256": "8fe8efabf77edeee9f4951ed10d7167669bc46617c744790c00b94272c39df57",
 			"notecount": 1875,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -90786,7 +90786,7 @@
 			"hashSHA256": "6107e50520519e6088f8f2ba2dead14618f76a96fc5d84621622000788ce5135",
 			"notecount": 1781,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -91915,7 +91915,7 @@
 			"hashSHA256": "56296cd981b8509e49e069dc15e422554945a98d607d7ca58a555007f71c6e65",
 			"notecount": 1556,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -92057,7 +92057,7 @@
 			"hashSHA256": "7a46b03de2bfd1bce73a471d3f91df159027d035d8b8a981e9853d8ee4900f2b",
 			"notecount": 2077,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -92405,7 +92405,7 @@
 			"hashSHA256": "98ce25303fa810c7b5f656da0a2dbc32948f220756bc93e35318d63c197566a9",
 			"notecount": 1880,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -92570,7 +92570,7 @@
 			"hashSHA256": "a784057168b99fb5bd1dba96f92773898ca963fe2cc811ad2cb52368f74b12eb",
 			"notecount": 1532,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -92896,7 +92896,7 @@
 			"hashSHA256": "1495dce5c9b287e9f9123a8044019487ba8d34a1feaacb90c41249d498aba270",
 			"notecount": 1850,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -93404,7 +93404,7 @@
 			"hashSHA256": "5ed5d80391a61b93fcb53e78fa5dbfd8ad6bc977e22e2c8bfb98fbc5597a3b69",
 			"notecount": 1777,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -94066,7 +94066,7 @@
 			"hashSHA256": "c59cbe5b3d7ab662b76923c222019d998d9708a712317cca62c3d840f6f12319",
 			"notecount": 2059,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -94246,7 +94246,7 @@
 			"hashSHA256": "025fe358e7cc15d75333129816a97d685df18d71790af19ff27d61a6797b12e1",
 			"notecount": 1680,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -94523,7 +94523,7 @@
 			"hashSHA256": "11798df1a8972661f6c2766986724a49e49e5841a6046c308789794f2b7883f9",
 			"notecount": 1459,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11強"
 			}
 		},
@@ -94689,7 +94689,7 @@
 			"hashSHA256": "a79497dc74ca758dd42dbd0a36ebea1fd3c9f2ea7c6aada2a16358a44ccf4809",
 			"notecount": 2200,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -94725,7 +94725,7 @@
 			"hashSHA256": "561e2c1a2bc8825b2282de340a0efc6a288a0e3731d4268bc1c0bbb1041ba838",
 			"notecount": 1502,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "11強"
 			}
 		},
@@ -94879,7 +94879,7 @@
 			"hashSHA256": "08adc955846fe1735b072eb60c6bfd2c84f593c483e5c9c0b470e82a0f95e519",
 			"notecount": 2013,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -96343,7 +96343,7 @@
 			"sglEC": 9.994608684308783,
 			"sglHC": 9.994608684308783,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"δ": "10",
 				"☆": "11弱"
 			}
@@ -96472,7 +96472,7 @@
 			"sglEC": 14.946136423390755,
 			"sglHC": 15.001585821668115,
 			"tableFolders": {
-				"sl": "3",
+				"DPsl": "3",
 				"★": "3"
 			}
 		},
@@ -97609,7 +97609,7 @@
 			"hashSHA256": "9c2a9d08afa3cd32be8dda32ad83b5ef05bbbdee416aea6847a83acecdf98a79",
 			"notecount": 1369,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11弱"
 			}
 		},
@@ -98450,7 +98450,7 @@
 			"hashSHA256": "f5919c33977ab9141b151ace30728ee7eaa69cd7a14c26dcc92e99ac960f6dd0",
 			"notecount": 1300,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11弱"
 			}
 		},
@@ -99213,7 +99213,7 @@
 			"hashSHA256": "bb06dc25c1cb8995d5a002701d4d706e58b5d10f0d92349c466baa4254d89675",
 			"notecount": 2020,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -99474,7 +99474,7 @@
 			"hashSHA256": "4d28232b0f27879591dd949c828910115b83b4749ffa9a4e51b65fd80b2daca9",
 			"notecount": 1700,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -99529,7 +99529,7 @@
 			"hashSHA256": "a2ace4a0b8d14ee2cd4a80cec553a5bd65938f503572104d9cf0c3a0aaf5b982",
 			"notecount": 1596,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -100694,7 +100694,7 @@
 			"hashSHA256": "922b157b2eeafbc718abf2a50930d419353ed66a0a1db2538ec91fa9cf961cec",
 			"notecount": 1311,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "12"
 			}
 		},
@@ -102023,7 +102023,7 @@
 			"hashSHA256": "48efcbca7fde754a54abbbb415717b1292678fbf219e012dfda5d947570a1721",
 			"notecount": 2134,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -102939,7 +102939,7 @@
 			"hashSHA256": "dd3d42de84621fb93ae0b8ba5b8d4494410ccb8e02577346083eb434c8bed6ab",
 			"notecount": 2108,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -103215,7 +103215,7 @@
 			"hashSHA256": "fd067de5b7747b6cd422f8589bec8bbea094eb46ae0af14f221f1803c298e0b4",
 			"notecount": 1557,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -103235,7 +103235,7 @@
 			"hashSHA256": "af7029a6352e4b3edd0a632a8ff50c18ba8ed2d5d53ec4d0168f6eb64c52c373",
 			"notecount": 2312,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -103438,7 +103438,7 @@
 			"hashSHA256": "cabe24070e802df6cd67b59d0c17b2999cc3b926d582bf8508e4bc9b60262a82",
 			"notecount": 2286,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -103544,7 +103544,7 @@
 			"hashSHA256": "2e842f5235d2a68e0b31251d0b790dd96c59d928253f027be93a94d62177096c",
 			"notecount": 1925,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -104420,7 +104420,7 @@
 			"hashSHA256": "e6642eb4134e5e87c5ce2f482d3aafefe452b092aad0c516dac2f3cdcde5e8ae",
 			"notecount": 1591,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "12"
 			}
 		},
@@ -104536,7 +104536,7 @@
 			"hashSHA256": "e168590d536011ca96dcf023bf0c818913b0b9cbca7d9efcb71cc315bf8e6fc2",
 			"notecount": 1888,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -104593,7 +104593,7 @@
 			"hashSHA256": "5bccee749d4f4adf897307c8a717d66db90fb7315bc619e4697f8136f68cd146",
 			"notecount": 1184,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11弱"
 			}
 		},
@@ -104632,7 +104632,7 @@
 			"hashSHA256": "b3933380a221b5aa67d7eb18cc1e80637115fed9dc890f9a3c484d70478e9537",
 			"notecount": 1703,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -104985,7 +104985,7 @@
 			"hashSHA256": "e8b82381f9f62da52bb5d25bc6f892f26ef95c47579bf8b45738bd665aa9f5c8",
 			"notecount": 1900,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -105373,7 +105373,7 @@
 			"hashSHA256": "e467b3773c6c25142756a3f31c02962509696a41c747a1f72395cf998d7c9858",
 			"notecount": 1556,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -106159,7 +106159,7 @@
 			"hashSHA256": "362d3571d847a978db9761ed0b0c463211abc3042e4391ead9cf587447fda63b",
 			"notecount": 1460,
 			"tableFolders": {
-				"sl": "1"
+				"DPsl": "1"
 			}
 		},
 		"difficulty": "CHART",
@@ -107022,7 +107022,7 @@
 			"hashSHA256": "e7a9df5194ea26c3a6f9afbd367c30cbf3df5f7d809c0c9fe9fcc4c2c284ae17",
 			"notecount": 1589,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -107101,7 +107101,7 @@
 			"hashSHA256": "0483c9fc208196bf8b96063f81f73a9bc7851973aa22ee2fdd98139bd57caec7",
 			"notecount": 2000,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -107177,7 +107177,7 @@
 			"hashSHA256": "78fc785c46f8484f10910f8cdbe461e2ab21e350b88b8e3b5f7a5a6d8c7939fe",
 			"notecount": 1780,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -107773,7 +107773,7 @@
 			"hashSHA256": "5055bfe48ee7c71e8e1d9670f6c5dc537f682dc60dc77d8c05a342773109bc69",
 			"notecount": 1685,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -108165,7 +108165,7 @@
 			"hashSHA256": "311b31c808eabfa3fe5f4a88d98284bd6268cc5f98a149e07d6c1773239b24d3",
 			"notecount": 1663,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -108201,7 +108201,7 @@
 			"hashSHA256": "5338980e7ecaf178d68af69acd81d04275381877095ffa18cc85371f5506450f",
 			"notecount": 2014,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -108237,7 +108237,7 @@
 			"hashSHA256": "c29cddb2018b159af767e49818a33aca812e747dff0525a22359c133eaf36fe5",
 			"notecount": 1618,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -108900,7 +108900,7 @@
 			"hashSHA256": "2a380e2293a12f8edd4ea40bc56cae68fff8eed6b9e748d0e7753e23ac8ea57a",
 			"notecount": 1213,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11強"
 			}
 		},
@@ -109735,7 +109735,7 @@
 			"hashSHA256": "ee7b8de367c2763abf46779d84c5b243122337ab426e309f751de718c26c9229",
 			"notecount": 1975,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -110312,7 +110312,7 @@
 			"sglEC": 10.98580990614937,
 			"sglHC": 10.994489550611101,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"δ": "11",
 				"☆": "11中"
 			}
@@ -110659,7 +110659,7 @@
 			"hashSHA256": "0850adebb02f8e0439a07efa37fda0a93ce39e0ac83a4045621565e9ff03e6d2",
 			"notecount": 1765,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -113455,7 +113455,7 @@
 			"hashSHA256": "1a58a70d47dc4331b739ee4891984c0c1e720b31b8c8032b1b35021c5cdc9ca3",
 			"notecount": 1680,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -116079,7 +116079,7 @@
 			"hashSHA256": "600f097b9aaf521e68cbb3cfa229b4cbbb30b628f63e037892302528d60498cf",
 			"notecount": 2301,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -116411,7 +116411,7 @@
 			"sglEC": 19.205112859348112,
 			"sglHC": 19.862406270775825,
 			"tableFolders": {
-				"sl": "8",
+				"DPsl": "8",
 				"★": "7"
 			}
 		},
@@ -117480,7 +117480,7 @@
 			"hashSHA256": "254118b6f94730ffc05e373f6580b9ebd5992975cbd0a2a9f950490bf10c763e",
 			"notecount": 1570,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -118045,7 +118045,7 @@
 			"hashSHA256": "d03193ac0e3ec94bf1c854b46d68adcb5d29896d481385d7c5ffe332e14b782b",
 			"notecount": 1837,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -118193,7 +118193,7 @@
 			"hashSHA256": "ca48106f9728157f2b4cd23febe152d812e7dd12a764f85c3690b53fc5ade3ef",
 			"notecount": 1647,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -118306,7 +118306,7 @@
 			"hashSHA256": "7dc82dea4e1b4b4666fc5f7f6050dec397f0c1534f878b3af64c2221ac2c9f15",
 			"notecount": 1909,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -120199,7 +120199,7 @@
 			"hashSHA256": "d7ae1d7ea19f0e0f7e7b30e125fbe7a85629554a2350d3f8f683e24947dec212",
 			"notecount": 1463,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -120677,7 +120677,7 @@
 			"hashSHA256": "de0600fd1eb27c173342a063be6aef0a13ff7b178a43a5aca2f20bffdd5e7d55",
 			"notecount": 1540,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -120975,7 +120975,7 @@
 			"hashSHA256": "95119b4593acbf703bc424d9e7633643a30b0040b4f84670e78af0baa92e331f",
 			"notecount": 1787,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -120994,7 +120994,7 @@
 			"hashSHA256": "6e63bb310d4c6164810986abb5af01b6244bbff50e5e60834126c3082bfa40ad",
 			"notecount": 1689,
 			"tableFolders": {
-				"sl": "3",
+				"DPsl": "3",
 				"☆": "12"
 			}
 		},
@@ -121014,7 +121014,7 @@
 			"hashSHA256": "56b4ee0227cada0d83e52216564ff1f1b2e29bfb9ee2b57d14d02d8e56f5b26d",
 			"notecount": 2163,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -121033,7 +121033,7 @@
 			"hashSHA256": "eddf175726e26b2fbebb3c684318430130c5d9a03ad4d11a6695d4ed91a6a670",
 			"notecount": 2420,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -121420,7 +121420,7 @@
 			"hashSHA256": "c1b8864059995eec747850fae2c5de022a45f411b9164c7af4ce84d11d06b1fc",
 			"notecount": 1645,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -121614,7 +121614,7 @@
 			"hashSHA256": "0693c8dd451ec855b36a4c22c07fcaff26dd89f2cd7ca9741b9cfeee24e0c2dd",
 			"notecount": 1787,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -121855,7 +121855,7 @@
 			"hashSHA256": "10e99bbe5023857d5c5b76bd1a6a5fcb40d3ded1284953ea52fe4a76aea26a27",
 			"notecount": 1542,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -122086,7 +122086,7 @@
 			"sglEC": 13.857154130489024,
 			"sglHC": 13.978442325387332,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"★": "2",
 				"☆": "11強"
 			}
@@ -123252,7 +123252,7 @@
 			"hashSHA256": "3a8557753356b07916a3bd654c5faf90ee7ec8404fb542aadb76d092f3e32df2",
 			"notecount": 1962,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -123687,7 +123687,7 @@
 			"hashSHA256": "b33e5e15fae6f63da34415699c2054b44cd449dca9ad95925c7a91e9b55fb1ff",
 			"notecount": 1656,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -123778,7 +123778,7 @@
 			"hashSHA256": "d158aba9dfe8d40250806a902b6f2ccd806c0201335cc03189510bb52da2027e",
 			"notecount": 2245,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -125128,7 +125128,7 @@
 			"hashSHA256": "7da6b0a84825c2310ff05da4282a65ea307d4e494fe000d862840ed32fad4704",
 			"notecount": 1841,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -126051,7 +126051,7 @@
 			"hashSHA256": "1bc62b5edd73427a84f76b810df63864454351b6082ba5156c2ece55e3d2da08",
 			"notecount": 2184,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -126185,7 +126185,7 @@
 			"hashSHA256": "b5bf3e57402eaeb59b5e081613ee255b6e018ab623890962842c63310f3ea1d0",
 			"notecount": 1412,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -126514,7 +126514,7 @@
 			"hashSHA256": "c90aae18c4052a60fec14705881e5811c84af1017f7926f66ca981573e9ee661",
 			"notecount": 2273,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -126611,7 +126611,7 @@
 			"hashSHA256": "52288bc7df3b952d32af08811bf3601ffffffd6eff1fb1f113af5b70232cf865",
 			"notecount": 1464,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -126779,7 +126779,7 @@
 			"hashSHA256": "7aa40689f93bb7ff4c2d9620fae39c96c7cbcc40b368c3b90d63ffc9dd93b698",
 			"notecount": 1425,
 			"tableFolders": {
-				"sl": "3",
+				"DPsl": "3",
 				"☆": "12"
 			}
 		},
@@ -126928,7 +126928,7 @@
 			"hashSHA256": "fe5f62ef38e6dfb77bdcd73f8849ed02b2d85947f2326aedd1756c1027e4d7b1",
 			"notecount": 1496,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -127375,7 +127375,7 @@
 			"hashSHA256": "4aea33d13b02c52eb4913329b12eb489c67029d61766155a7a8fa2d78ebc4762",
 			"notecount": 1247,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -127713,7 +127713,7 @@
 			"hashSHA256": "bcab289bf437879dec63ce2aa6748a6af5f05b52c6a532b62930981d00446a37",
 			"notecount": 1960,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -129906,7 +129906,7 @@
 			"hashSHA256": "2320a3451465295138fe4e278ef42e16b2593a651aebf4b6448f246fd7592f0b",
 			"notecount": 1584,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -129998,7 +129998,7 @@
 			"hashSHA256": "6c19fe78c4f8c37bb90adb39405663720d6051219fce980d5ec38dc5b04ef1ca",
 			"notecount": 1842,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -130851,7 +130851,7 @@
 			"hashSHA256": "7e0c737da47c05f0b1ed4abb806a2a67e4c5d20458c09bf82773a85ac4a423a7",
 			"notecount": 1353,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -130946,7 +130946,7 @@
 			"hashSHA256": "b4d67a170970bbb44ebd60fec2c89889348af80994589a9959348dd741e837fb",
 			"notecount": 2743,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -131005,7 +131005,7 @@
 			"hashSHA256": "8858ecaf0791a4672ed426433d59776a41ae7e8a491b602cd12eadfdbc2c3e7c",
 			"notecount": 1510,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -131897,7 +131897,7 @@
 			"hashSHA256": "a5dff75631990a9afc37e849747485911ea209e946255bc36381ad05e2a8ecd2",
 			"notecount": 1174,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11弱"
 			}
 		},
@@ -132778,7 +132778,7 @@
 			"hashSHA256": "3975407c0bd16a994e204a796b32b83d902ac28885fbdc3a58d7cbcfeb0a9f6e",
 			"notecount": 1637,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -133483,7 +133483,7 @@
 			"hashSHA256": "b05e0b7d0ef9445d2eb54805236e52aaa6d6826f09d5f15582758e6a7da93cfd",
 			"notecount": 1599,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -134001,7 +134001,7 @@
 			"hashSHA256": "edacb6a3214ea90789a7afcee4cb54e07a3af2f770854a9e92df638b03da9e95",
 			"notecount": 1736,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -134092,7 +134092,7 @@
 			"hashSHA256": "2784dcd97013f6d212abfde786b5deadf438e2aa130e13b9a93f4ea736472f28",
 			"notecount": 1666,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -136257,7 +136257,7 @@
 			"hashSHA256": "ade1915d6d0a68e6b1b212891766c9753a7b0f1ad4a3f4d94ec890ea1af8de27",
 			"notecount": 1649,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -136797,7 +136797,7 @@
 			"hashSHA256": "bb5115c228d84955aa651a4142857b5899a2b56dfc63fe173fc43d49293d429f",
 			"notecount": 1866,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -136967,7 +136967,7 @@
 			"hashSHA256": "cc980761b844ed075fee612eb1f40dd8bb756211bcfad09b942d4ac0d4d6e846",
 			"notecount": 2456,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -139921,7 +139921,7 @@
 			"hashSHA256": "5627a2f9880bf0117183339341b79964151abcc36649fcf6d5c68bc99f4f39a0",
 			"notecount": 1681,
 			"tableFolders": {
-				"sl": "4",
+				"DPsl": "4",
 				"☆": "12"
 			}
 		},
@@ -140665,7 +140665,7 @@
 			"hashSHA256": "b11e966330238a27f9868c8d58523d57f60a5ee9e0549e96f887a3e74adcef63",
 			"notecount": 2719,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -140849,7 +140849,7 @@
 			"hashSHA256": "822b3995121c0c47ce3d2b96a7247b06ba033b5adc0f77b46051e8a87a6ec913",
 			"notecount": 1795,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -141369,7 +141369,7 @@
 			"hashSHA256": "1f15141b173690f9fee2e578b6a17c1cd0f00a7a86386250756e866974e6aa9a",
 			"notecount": 2192,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -141991,7 +141991,7 @@
 			"hashSHA256": "957dcf717625927c8d81df1a236fb2191d84ef14e1db1fd9381a28d9df76ba66",
 			"notecount": 1711,
 			"tableFolders": {
-				"sl": "3",
+				"DPsl": "3",
 				"☆": "12"
 			}
 		},
@@ -142550,7 +142550,7 @@
 			"hashSHA256": "5d29ec710552d4d36c07cd279f0e50737186cbe12aceeea5de125a913b38bec9",
 			"notecount": 1556,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -142939,7 +142939,7 @@
 			"hashSHA256": "ab4418877341a7cf8c6ddae5c08ee062648bbb4d74eda163c7567543e985ab66",
 			"notecount": 1900,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -143364,7 +143364,7 @@
 			"hashSHA256": "d31e37d124800253bafd254003bdd7084a103f10f9ab8026be15fce4fbf95787",
 			"notecount": 2102,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -143911,7 +143911,7 @@
 			"sglEC": 18.944143170623928,
 			"sglHC": 19.161127262097224,
 			"tableFolders": {
-				"sl": "7",
+				"DPsl": "7",
 				"★": "7"
 			}
 		},
@@ -143984,7 +143984,7 @@
 			"hashSHA256": "ec47180c22e38fde19edc883819ceb325230a1bfd0f4cbd59042b7d8796c8352",
 			"notecount": 2115,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -144039,7 +144039,7 @@
 			"hashSHA256": "71fb000e6f12f49c0378b3851b4c7deec4f26075193cb9f077df46970909fe46",
 			"notecount": 1686,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -144865,7 +144865,7 @@
 			"hashSHA256": "b3f46d219ee023a5f3570955f4fc0a6a1f361b4329315f6a86ad29ab43c0aecb",
 			"notecount": 1829,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -145835,7 +145835,7 @@
 			"hashSHA256": "7beb5e282a162c1b7a2997f37a1822f5e9f5eef212eb380b1bea5b7f226fda2d",
 			"notecount": 1911,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -146863,7 +146863,7 @@
 			"hashSHA256": "9a3f8f5963acdb17fcdde01e359b3fdc2e3716fb18f66c768ba17e4f3ddabd70",
 			"notecount": 1283,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -147407,7 +147407,7 @@
 			"hashSHA256": "8a4a1639416856a42a81514443b2ecbb1d4ee3e93a7fd3a8deb898b04b7a68ad",
 			"notecount": 1522,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -148450,7 +148450,7 @@
 			"hashSHA256": "41561dee55dfb8e52611df4c49985c14e2124a191a17a0a47b9ea2a65ffdd5df",
 			"notecount": 2345,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -148507,7 +148507,7 @@
 			"hashSHA256": "199d6c49063e2b4cc2565ede5c62e825bf7cf26ec0d96dc4b490842778a7be99",
 			"notecount": 2023,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -149912,7 +149912,7 @@
 			"hashSHA256": "c8b8dfdf85e86a4e477d5f4aa467afa377df141388710b386264011956063201",
 			"notecount": 2259,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -150494,7 +150494,7 @@
 			"hashSHA256": "e6605aec5ca4f63ea35b074f0a15e68a3cc2e22faeaecd1a80eb7afc90b0223e",
 			"notecount": 1800,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -150932,7 +150932,7 @@
 			"hashSHA256": "3cadc208a467cd4e7224a0e9ad6be273e1aeac73640b4a0175647fb56fa1a50a",
 			"notecount": 1799,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -151101,7 +151101,7 @@
 			"sglEC": 10.920257256296637,
 			"sglHC": 10.900243098686616,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"δ": "11",
 				"☆": "11強"
 			}
@@ -151876,7 +151876,7 @@
 			"hashSHA256": "3c3511b0c46105c32e172055d5746d05ad13a494a982171c9a944fedff9f2825",
 			"notecount": 1714,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -152014,7 +152014,7 @@
 			"hashSHA256": "f39d026d9d58b026ef8d408d48b34dcaeffd798aa79d40b3d33cd579883b3d30",
 			"notecount": 1985,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -152088,7 +152088,7 @@
 			"hashSHA256": "7fb66a8649a86370eacd0951622510a90a2ca1fc8b4e2aeb6c150ebfd059bf2b",
 			"notecount": 1193,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11弱"
 			}
 		},
@@ -153097,7 +153097,7 @@
 			"hashSHA256": "d944405ea38b590e745b784a90ea6b86306dba25b342475201cff3c5d6454b3f",
 			"notecount": 1726,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -155298,7 +155298,7 @@
 			"hashSHA256": "75c684d2b3ef2dc7aac7527051964d694fc503976764f82ef4b91c5e66d39f1c",
 			"notecount": 1544,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -155518,7 +155518,7 @@
 			"hashSHA256": "b3960857de10269c0b8f498b5d96ac885697173f51041ded6d0defd86d3dab53",
 			"notecount": 2626,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -156286,7 +156286,7 @@
 			"hashSHA256": "45cb6b7b15618589bf569f93c2d912024744f4129e3fb22c0543ed70a8229dfe",
 			"notecount": 2110,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -156883,7 +156883,7 @@
 			"hashSHA256": "a491bd861901c08913aac08eee695319f2cf49998eb73345501dd972223936ba",
 			"notecount": 1647,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "11強"
 			}
 		},
@@ -157844,7 +157844,7 @@
 			"hashSHA256": "df01bdfc79144fd58011fe64d7433d37f77fd05b12e49ee819cdb78690506c3b",
 			"notecount": 1748,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -157904,7 +157904,7 @@
 			"hashSHA256": "b641283b08388087e0f0f77c5e7561209c190b265b2f8fa3af73ebb0aa028e95",
 			"notecount": 1193,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -158407,7 +158407,7 @@
 			"sglEC": 10.97443846539507,
 			"sglHC": 10.983627179536835,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"δ": "11",
 				"☆": "11弱"
 			}
@@ -158447,7 +158447,7 @@
 			"hashSHA256": "7dabc17e34f5386da3041ca431a04088431b7f3a723fc809adc7b0f231fee47b",
 			"notecount": 1839,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -159175,7 +159175,7 @@
 			"hashSHA256": "3b6400953518e8a822b5228c98a243a411bfa609fa41b9c4c82f6e3094b814c2",
 			"notecount": 1507,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11弱"
 			}
 		},
@@ -160814,7 +160814,7 @@
 			"hashSHA256": "1eb442f21586212e07cab28b685412a403e221bc07f70bcb59f2c760b6003d73",
 			"notecount": 2191,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -160890,7 +160890,7 @@
 			"hashSHA256": "ecfa5d76cb84f6fb553ef4fb96c9a1334b10329b70746d3b711a54eedc6102cc",
 			"notecount": 1920,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -161031,7 +161031,7 @@
 			"sglEC": 12.923812340636465,
 			"sglHC": 12.91515190765084,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"★": "1",
 				"☆": "11強"
 			}
@@ -161762,7 +161762,7 @@
 			"hashSHA256": "1382919fa2e51062312a795428a480cc7e590ffbf9ceb000e360ac4c7edb3c0a",
 			"notecount": 2088,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -162369,7 +162369,7 @@
 			"hashSHA256": "8024b88cdc2cf6c2b47c86ae0a9c5c6279d091f48242e2a1b540042666d6eff3",
 			"notecount": 2300,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -162896,7 +162896,7 @@
 			"hashSHA256": "47614424574213a5a7bf591aa8dfb6e781b15d6483161a451a5cf90480763d3d",
 			"notecount": 1651,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -164915,7 +164915,7 @@
 			"hashSHA256": "68e0212c8bdfa43e3017df28b4983769463b0e265fb7b6cd035635a460e6f73d",
 			"notecount": 1578,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -165203,7 +165203,7 @@
 			"hashSHA256": "b503612a8301144ad0468600cbdd89c16b7a86329fe5ec9033ce6df28f207756",
 			"notecount": 1900,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -166192,7 +166192,7 @@
 			"hashSHA256": "ec6c3abcba28695066e54d0a9f45a64fa87c56d8852d66618a32f685ab900944",
 			"notecount": 1757,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -166684,7 +166684,7 @@
 			"hashSHA256": "d19f9d340d7a9074a784fa366437174961e90bb25a1e97b91483ed706a709008",
 			"notecount": 2233,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -166758,7 +166758,7 @@
 			"hashSHA256": "e2249594872b5da1237184032356e01f4ac0196a175ddb81bd2db59243009048",
 			"notecount": 1639,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11中"
 			}
 		},
@@ -166797,7 +166797,7 @@
 			"hashSHA256": "7fb02fa088d7675335ba64231e6e8995c71f3c1ec8083a1b09e0a4b4113f92fe",
 			"notecount": 2449,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -167231,7 +167231,7 @@
 			"hashSHA256": "76e1825fd723c18b986b39846179a4f6cbc955e2254f26e8e9463bda66db50d3",
 			"notecount": 1622,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -170289,7 +170289,7 @@
 			"hashSHA256": "c5792e5a1dd655135de3c76605617d86691f01660c54a3bed68abf93ed75a942",
 			"notecount": 1445,
 			"tableFolders": {
-				"sl": "1"
+				"DPsl": "1"
 			}
 		},
 		"difficulty": "CHART",
@@ -170310,7 +170310,7 @@
 			"sglEC": 11.010585270245054,
 			"sglHC": 10.99449910429951,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"δ": "11",
 				"☆": "11弱"
 			}
@@ -170803,7 +170803,7 @@
 			"hashSHA256": "bd4f1d7a0119fef01229279529f1ab263ff7ce869993ee86929c20c0a676119f",
 			"notecount": 1762,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -171330,7 +171330,7 @@
 			"hashSHA256": "fdcb5680bf06c7cf014416ef49179e72c6f16ca6a1bd2bb0b3414b57053fd89f",
 			"notecount": 1805,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -171546,7 +171546,7 @@
 			"hashSHA256": "105cdcd316bc1a1b7f5e223472727cfafd8484eb553239f2a6364ef4d13d49ce",
 			"notecount": 1472,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11強"
 			}
 		},
@@ -171640,7 +171640,7 @@
 			"hashSHA256": "1aa0b10e9c2c6a1e6fb51f27568427c705e3d5830491af6ef23c3c360ba295ae",
 			"notecount": 2230,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -175220,7 +175220,7 @@
 			"hashSHA256": "a6b889cae7ac16b4c0f422b900e7dc9c2fb80b323c32f64111f0e53a65810180",
 			"notecount": 1920,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -176494,7 +176494,7 @@
 			"hashSHA256": "dd14b91a1e7edd8b857f0db62aa279172d1c3ebb26a71768396dc9db24b0c5b3",
 			"notecount": 1637,
 			"tableFolders": {
-				"sl": "3",
+				"DPsl": "3",
 				"☆": "12"
 			}
 		},
@@ -176861,7 +176861,7 @@
 			"hashSHA256": "e6dc947aebd39195e1405c22f37607bdb3bc53a2b577d623d8abd1324c8cf733",
 			"notecount": 1567,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -177033,7 +177033,7 @@
 			"hashSHA256": "b14d1fa4d403177ad57ab2014cf26a1b6f2e0c0372717f3d1e42393dbc476bf1",
 			"notecount": 1586,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "12"
 			}
 		},
@@ -177231,7 +177231,7 @@
 			"hashSHA256": "3f5e0da876e6d2554e8e1afef93821fc3113b110fe9ce257ec79a301815957b3",
 			"notecount": 2000,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -177510,7 +177510,7 @@
 			"hashSHA256": "ca91e84c402beb5e4e19644900bec6018e1eed0d72f9073ae1ebcde853ed9e30",
 			"notecount": 1691,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -178567,7 +178567,7 @@
 			"hashSHA256": "ad2131dfc394377d824a5666929f86d60fbcc1ad270279c6c2809ca7a3fe3d73",
 			"notecount": 2029,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -180132,7 +180132,7 @@
 			"hashSHA256": "2f40a79c32cda380eb9d15162908db56a0b05a23940714bc7b5cdbeead97dd23",
 			"notecount": 1931,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -180344,7 +180344,7 @@
 			"hashSHA256": "cefea9028abaa70f933a3ea6e89f95e79a9a64da08da29a41e8de20d8281dd67",
 			"notecount": 2183,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -181649,7 +181649,7 @@
 			"hashSHA256": "04aad05b054e13cbe14cae9144e3b11f31af4b0ada9757bbf206f4f60483e02f",
 			"notecount": 1909,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -182233,7 +182233,7 @@
 			"hashSHA256": "6ec54d9f3bae993a3e20260fded352604b3f5040ebfeb956939406ec7b53a921",
 			"notecount": 1856,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -182271,7 +182271,7 @@
 			"hashSHA256": "5a7adb06b2d393fc33263c3ea95fc50019bae2c5b4a713559136e026693608f2",
 			"notecount": 2372,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -182550,7 +182550,7 @@
 			"hashSHA256": "d008c03b7687c5887c4c66e75e777700eb0049a933a616cb8bffc78423350583",
 			"notecount": 1749,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -182646,7 +182646,7 @@
 			"hashSHA256": "c3a167e8ffc33f56806a667be0e713d34c2500a82bd8d8bbfb4a54dbc0572547",
 			"notecount": 1291,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -183145,7 +183145,7 @@
 			"hashSHA256": "13e9fd5ca8eccafc730f165df5cac2d524c6cdf346b4db8bad7da4963adbfbc8",
 			"notecount": 1588,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "12"
 			}
 		},
@@ -183643,7 +183643,7 @@
 			"hashSHA256": "8d86098d9d6bc71691acedf371ab1a54136ce39c688e4673dcf1333258076f44",
 			"notecount": 1666,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -184182,7 +184182,7 @@
 			"hashSHA256": "f267f9b942b25114b6277d93541c604fb417ab44513597301038b67829b413ee",
 			"notecount": 1465,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -184665,7 +184665,7 @@
 			"hashSHA256": "d0ab8202c7334f4704bdb24198c3767321357f5f604d4fab7b21d2bd775d1b22",
 			"notecount": 1383,
 			"tableFolders": {
-				"sl": "1"
+				"DPsl": "1"
 			}
 		},
 		"difficulty": "CHART",
@@ -184834,7 +184834,7 @@
 			"hashSHA256": "1dc904f96cdaa0763309fd9ec9bce75229ab2a69784ef2592693f8b00a1f3ebf",
 			"notecount": 2020,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -184910,7 +184910,7 @@
 			"hashSHA256": "19876a3d5c87e896ec169d3337e9fb4396696d4dd42dcded2e5e5419a8e80537",
 			"notecount": 2460,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -186480,7 +186480,7 @@
 			"hashSHA256": "9fa07c5129ec5d9b9b2d1bf712109a208ec083f10dadd0961757cc0b28e42012",
 			"notecount": 2183,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -187248,7 +187248,7 @@
 			"hashSHA256": "e6a778f92116989a66d7b9fdcb1a985e75d247cb522bc464203ee51abba78dfc",
 			"notecount": 1930,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -187267,7 +187267,7 @@
 			"hashSHA256": "a1ee49b8a4a10d79be32db63f3e3a89910bc4d55213d0803973dd16344c8394d",
 			"notecount": 2222,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -187593,7 +187593,7 @@
 			"hashSHA256": "209b90b5ac1e4082e5ba926241a2aba01eabb95b5dc50e5081f1169c6aa9f387",
 			"notecount": 1509,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -188350,7 +188350,7 @@
 			"hashSHA256": "89671c8c8d4df46bcccfbd676b64ea1cbbb2d04b5aae514a6527eb85c1d6538c",
 			"notecount": 1535,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11中"
 			}
 		},
@@ -188581,7 +188581,7 @@
 			"hashSHA256": "c7e863389e22ef833f4cad5d7aa984b93eef013ad6b1005479802a639ca63986",
 			"notecount": 1460,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -189993,7 +189993,7 @@
 			"hashSHA256": "d036c4d373059de80bf781a92ae85c90647cda2e91153879e9e9102f92a0e59a",
 			"notecount": 1360,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "12"
 			}
 		},
@@ -191000,7 +191000,7 @@
 			"hashSHA256": "e1c975e3759724ca946362ad78e48cffbc92ef578ca01f2d8983f3d79d8df6a4",
 			"notecount": 1792,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -191019,7 +191019,7 @@
 			"hashSHA256": "9ffa4389714ecc7301c5ed31f4c4d16fba0595520e3a821d0ee173c7e7829285",
 			"notecount": 1983,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -191516,7 +191516,7 @@
 			"hashSHA256": "3b2fabbf886f4d903441f322cd36bdfb41fdb4af216a914b6f058bfa831c487b",
 			"notecount": 1635,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -191592,7 +191592,7 @@
 			"hashSHA256": "9599d99761474c559f01bee90f77563f42e6affe779f8abd89c9f19d73ffe728",
 			"notecount": 1700,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -194628,7 +194628,7 @@
 			"hashSHA256": "a01f0729dcade004f1a94efd2b1841d1c78e711ddef15ff76228492276be15f7",
 			"notecount": 1805,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -194797,7 +194797,7 @@
 			"hashSHA256": "53b68ab089bbc6692bf101cb26a6d0b8fe36ac5e4c7e461e2cb1a988a4fc8436",
 			"notecount": 1679,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -194960,7 +194960,7 @@
 			"hashSHA256": "b81c3da7a2a3a69fd3f9804c2df54431b8d715c8733862e01cc65a612bd5cd34",
 			"notecount": 2518,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -195055,7 +195055,7 @@
 			"hashSHA256": "e3771cbdd0e016d9a38f22b467182088a992889404d7eb367708192f1715a73c",
 			"notecount": 2075,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -195460,7 +195460,7 @@
 			"hashSHA256": "60d8fa1bc37b03c44a51092dca34f9480d3463477a2a073457e743cec59c5a8c",
 			"notecount": 1333,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -195591,7 +195591,7 @@
 			"hashSHA256": "29fa921f3aeac876f50bf3b9b7c92ded8aefa7c2f68a8312b647c40228b97f5f",
 			"notecount": 1719,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -195762,7 +195762,7 @@
 			"hashSHA256": "0a2a13b87aa7284a2400639bbaf2aaa03b02b9c93d6fe4cea6ab66d4794c5a82",
 			"notecount": 3152,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -196442,7 +196442,7 @@
 			"hashSHA256": "5b2ae8fd25dd68f2cbfce1ee319e35b5a57b65f1e656410994e6d25f43f47e70",
 			"notecount": 1799,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -197219,7 +197219,7 @@
 			"hashSHA256": "24bf78cf2a9725c8341483c3121c4777176dfe965bbadaa21a3e2481e939d661",
 			"notecount": 2094,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -198139,7 +198139,7 @@
 			"hashSHA256": "f4b5c6321af40fc2f3544c738a47025621e91f3b6e3bd05ba63ffb8c118efdec",
 			"notecount": 1764,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -198840,7 +198840,7 @@
 			"sglEC": 18.025277937046013,
 			"sglHC": 18.112666635781107,
 			"tableFolders": {
-				"sl": "6",
+				"DPsl": "6",
 				"★": "6"
 			}
 		},
@@ -199123,7 +199123,7 @@
 			"hashSHA256": "271534c70a75e5ae199c6c2522df6618508cb1371f0dfffca346e1a4cbed10a9",
 			"notecount": 1584,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -199178,7 +199178,7 @@
 			"hashSHA256": "eece400bc3fb0432b27b88e747b0a48022336482bb1110668672b033abfe78ad",
 			"notecount": 1834,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -199777,7 +199777,7 @@
 			"hashSHA256": "ed890ed9d1ac89f753d6fb725d0f70b53a145b5ec7ed3a32484e8a8447502a0e",
 			"notecount": 1840,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -200516,7 +200516,7 @@
 			"hashSHA256": "1c2f53ad08f2862d318e41bfd8f2d9daafabaa1d175d27eb3c0d47d66b02027e",
 			"notecount": 1206,
 			"tableFolders": {
-				"sl": "3",
+				"DPsl": "3",
 				"☆": "12"
 			}
 		},
@@ -202856,7 +202856,7 @@
 			"hashSHA256": "7b86a2f4a79808f5d865a6f9e539508698c3632b181da8d0393827c3aabd61da",
 			"notecount": 2218,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -203797,7 +203797,7 @@
 			"hashSHA256": "78bfff2e1caeccf5e94cd15c01976312d8eb27f8fcac283df200630945d6334c",
 			"notecount": 1925,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -204079,7 +204079,7 @@
 			"hashSHA256": "2b66502bcfba35026503eec6c152781cce66c2769748715b3fc61f423ecc1ebc",
 			"notecount": 2000,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -204333,7 +204333,7 @@
 			"hashSHA256": "8425f5393535ccbb20049fd0d9f1b871d4f72fffb10e8c91cc31610def14fc93",
 			"notecount": 1884,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -205321,7 +205321,7 @@
 			"hashSHA256": "44c552bf5968ca37cebe69184d2a993be03bf4ac624ca254a7edd56b0c49e4e1",
 			"notecount": 2291,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -205553,7 +205553,7 @@
 			"hashSHA256": "b3656a7b9b91edcd0f6683f57c1504b01fa0f64e60dac3944d5b01c69a7752e5",
 			"notecount": 1530,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -205840,7 +205840,7 @@
 			"hashSHA256": "64f520f8aed0cd0ea61313ab460e015f761bdd52eefecb176efabb399f7f45ff",
 			"notecount": 1800,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -205942,7 +205942,7 @@
 			"hashSHA256": "403f9bd00600aeb22a0c8371226d79d2dbac15232ea22a1cf3fca17bd87a8536",
 			"notecount": 1160,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11弱"
 			}
 		},
@@ -207162,7 +207162,7 @@
 			"hashSHA256": "609f3e99a5354991f5417cc4eec5c0eaaa1409636dc561c7695834126196badb",
 			"notecount": 1980,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -207221,7 +207221,7 @@
 			"hashSHA256": "e8b52583878f1dc97721b174f17f9f4f241306a179b5897db64ab5c172d0a21c",
 			"notecount": 2288,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -208808,7 +208808,7 @@
 			"hashSHA256": "5b14c3d77fe180309ae3e7dbfa68938a96c1474cca6de65f90e65b64f1337668",
 			"notecount": 1747,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -208865,7 +208865,7 @@
 			"hashSHA256": "51348817b982957f9395d30f4217f10d54cbc1a7ccd1937c789ae3aebecce63a",
 			"notecount": 2000,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -209877,7 +209877,7 @@
 			"hashSHA256": "52ca6a6a2e2b49cb0b3d955f6835a5a6aa26b0839abdf965fc6c0afcb68dc27d",
 			"notecount": 1689,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -210476,7 +210476,7 @@
 			"hashSHA256": "c7e77834c8cd8d0eff7d0ca2d07f6ea1b9eafafd36546ee1c5019e25459f07fa",
 			"notecount": 1358,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -213529,7 +213529,7 @@
 			"hashSHA256": "33593e8f9a77be761646235051e5267c85bf6e1ef076edd6644eaa4f4e8cb3c2",
 			"notecount": 1407,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11強"
 			}
 		},
@@ -213587,7 +213587,7 @@
 			"hashSHA256": "1cb404731feb27cf1773ff4e73baabe703e3fd0e51ae689a9c303724b28cce6f",
 			"notecount": 1880,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -213644,7 +213644,7 @@
 			"hashSHA256": "5b3e36607c6ae0e85267c35c66f47da804583511ea1de9d5b623253917c13964",
 			"notecount": 1423,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "12"
 			}
 		},
@@ -214932,7 +214932,7 @@
 			"hashSHA256": "a4ca31aba3c55802c8bf651a017bceb464c9a18b87085f79de5721616a7f65e2",
 			"notecount": 2141,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -215137,7 +215137,7 @@
 			"hashSHA256": "183e902594f018a4c1ceef29bc3a09693b8e5d209f73e91dd2d3a08e3366dd7b",
 			"notecount": 2250,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -215620,7 +215620,7 @@
 			"hashSHA256": "57d2462c59ed9c34c9264566d202bf22f49e02329b87f0453b0ec6c9f43c6408",
 			"notecount": 1634,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -216708,7 +216708,7 @@
 			"hashSHA256": "4792a58ae5dc5e955964028487711e3717c74fcb7e6e2ed43a82c35362d2b999",
 			"notecount": 1624,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -217039,7 +217039,7 @@
 			"hashSHA256": "786286b4ecf3a8d9490406c0c764fbecfc2f7a9e40f263eaab2b53f26c5d674a",
 			"notecount": 1720,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -217590,7 +217590,7 @@
 			"hashSHA256": "ba7b397eb86ae9c2ff4dc0872d80f5a98d5f5f23a7987b1ba099a13c7f4ccc31",
 			"notecount": 2408,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -217801,7 +217801,7 @@
 			"hashSHA256": "f5d04e14a3d59d3ef56db094a290cafd3f05a2663b3ac963560e7355edaa32b7",
 			"notecount": 1670,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "11強"
 			}
 		},
@@ -218124,7 +218124,7 @@
 			"hashSHA256": "c7820499159ce2964afc0194cabdd6dacdd46a94937e9e8072ce3d95dbec4649",
 			"notecount": 1411,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -218290,7 +218290,7 @@
 			"hashSHA256": "6b73bbeece12660d175c4483e1e72fcb501f82be58e84f3e8344465ce0c825cc",
 			"notecount": 1734,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -218590,7 +218590,7 @@
 			"hashSHA256": "efcc9f3fe32326b1efb3d151da2981d22f00edf989a1a7d4cc9323f214c96c21",
 			"notecount": 2222,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -219251,7 +219251,7 @@
 			"hashSHA256": "51bee1a6ab1bd8abdb047b0474a35ce84585865ee680f751bf2d07049eedba5a",
 			"notecount": 1790,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -219340,7 +219340,7 @@
 			"hashSHA256": "438ca5008a3e9a2a93b5afa362718a596c1afce47e308961826a96f94885ce6a",
 			"notecount": 1347,
 			"tableFolders": {
-				"sl": "1"
+				"DPsl": "1"
 			}
 		},
 		"difficulty": "CHART",
@@ -219644,7 +219644,7 @@
 			"sglEC": 10.967880523507144,
 			"sglHC": 10.997702920677659,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"δ": "11",
 				"☆": "12"
 			}
@@ -220211,7 +220211,7 @@
 			"hashSHA256": "51430b74e642d965ea90abc1fa982f621a8353b4251e079f94a50a4c304285a8",
 			"notecount": 1997,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -221024,7 +221024,7 @@
 			"hashSHA256": "a3f54f2fe85973d85915606ce42fa0638ee1f8f5bb07211d2f55969728af7abb",
 			"notecount": 2004,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -221370,7 +221370,7 @@
 			"hashSHA256": "0ac6b0ff441749745a67fb77d9b199fe864be59408350bde119309ed816f82cb",
 			"notecount": 1684,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -221462,7 +221462,7 @@
 			"hashSHA256": "2287fe7cb677705c339a1f1e30008dd4bdacce7f1eb34687b889e615a433bf55",
 			"notecount": 1862,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -222256,7 +222256,7 @@
 			"hashSHA256": "805e9f8f3175dd510326303f1a2ad81d3f45f23ee50dcc7cefb204c1a5378a99",
 			"notecount": 1542,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -222584,7 +222584,7 @@
 			"hashSHA256": "64f67da68056f1f31f1284222832a05945ac9fa9fe70c40530f7c2e6c833191d",
 			"notecount": 1831,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -223160,7 +223160,7 @@
 			"hashSHA256": "a68455a847d7557a1620d4f3e20a2fccf32091772a1f288619edd0f85428aa52",
 			"notecount": 2157,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -223274,7 +223274,7 @@
 			"hashSHA256": "dd99a6d02c81d58c965918b633848938a3f148e15e40f44be57cc579bb92f039",
 			"notecount": 1541,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -223352,7 +223352,7 @@
 			"hashSHA256": "f5543f1084352578c1a0195ee398c60831b5fc215835d4f55f7a5f70c9535bee",
 			"notecount": 1673,
 			"tableFolders": {
-				"sl": "3",
+				"DPsl": "3",
 				"☆": "12"
 			}
 		},
@@ -223577,7 +223577,7 @@
 			"hashSHA256": "c6c50d85364809b6d54c7c9827e0c693489d12bbf01806d812014b89a2c14259",
 			"notecount": 1590,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -225367,7 +225367,7 @@
 			"hashSHA256": "650f729da6e342ac897a6222161c1447036a2582b872adb5c844ded9f55091ec",
 			"notecount": 1350,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -226679,7 +226679,7 @@
 			"hashSHA256": "7b0d963499b1a449233fa04e31ba4ef67c22bec5e0dd13ff52821903434ada7d",
 			"notecount": 1332,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -227791,7 +227791,7 @@
 			"hashSHA256": "30654a12b766a89f1d1b0cd03ef2219df9bc0a315b4d64034b2a6cef9568f6e1",
 			"notecount": 2829,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -227810,7 +227810,7 @@
 			"hashSHA256": "03561e94a3ab2ec9627e706e65a135e204f4ecb6e4c413091f228590f2e33f98",
 			"notecount": 1577,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "12"
 			}
 		},
@@ -227942,7 +227942,7 @@
 			"hashSHA256": "5e1d00c7d1a0cbc78e5b6839cf235d97c3a70c74b5be27896402e28f1f7f4090",
 			"notecount": 1796,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -228820,7 +228820,7 @@
 			"hashSHA256": "40abca6ec7128d549bb5b4477133376d5cb88b6d5f41c2bdc3df83b03d98a5f5",
 			"notecount": 1453,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -229380,7 +229380,7 @@
 			"hashSHA256": "a188e06c5a8b97cb2dfdeca3dd149ef52f9d7c2da780bcdbe8d2238243c5535e",
 			"notecount": 1387,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "12"
 			}
 		},
@@ -230035,7 +230035,7 @@
 			"hashSHA256": "7ad748e91128036f46802fa4820396d15f6af7abaff24b5ad7dc98e7426bfe0f",
 			"notecount": 2588,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -230071,7 +230071,7 @@
 			"hashSHA256": "c9c6e057a8be5b50b2ac2828f8075a0061dd8cdc12f3eb6b4e151478eaa82e04",
 			"notecount": 1551,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -230145,7 +230145,7 @@
 			"hashSHA256": "7f3cc6abbfc8acb4d6eb7ae00899e924d8c26cf77978b897c00cceea2afe264a",
 			"notecount": 2215,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -230713,7 +230713,7 @@
 			"hashSHA256": "da7722cb6422f1058febfd77b2ce7144b51c626a7ed19ee588a03875eb794b70",
 			"notecount": 1510,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -231956,7 +231956,7 @@
 			"hashSHA256": "9f32e78d5e9ddd212a6c389561c80fc1d34a2d8b8c302ff2080d73a48c1b6c7d",
 			"notecount": 1286,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "10強"
 			}
 		},
@@ -233511,7 +233511,7 @@
 			"sglEC": 10.906961549301274,
 			"sglHC": 10.97660375174588,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"δ": "11",
 				"☆": "11弱"
 			}
@@ -234010,7 +234010,7 @@
 			"hashSHA256": "f349daf5c64a3e81d21a174c1215bfac60bddae50edc491b5692412f64e58c23",
 			"notecount": 1602,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -234998,7 +234998,7 @@
 			"hashSHA256": "d9256d5d5b796a4e5230e4bc2ffda6b6e6c7a187ea8bfe49217d48ac13b0fb48",
 			"notecount": 1701,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -235127,7 +235127,7 @@
 			"sglEC": 10.980861935767425,
 			"sglHC": 10.966269431500523,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"δ": "11",
 				"☆": "11中"
 			}
@@ -235432,7 +235432,7 @@
 			"hashSHA256": "63e3b9188d33a80f9ddaa2cdb2e1e88feb212a5307c522e8846a8e430c376b2b",
 			"notecount": 1800,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -235489,7 +235489,7 @@
 			"hashSHA256": "bb7cfe977e9d1877d4b5aa6bba73fae5a4bc85e0674dfba93a9f168536214cc5",
 			"notecount": 1232,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11弱"
 			}
 		},
@@ -235906,7 +235906,7 @@
 			"hashSHA256": "daa25f22da7e93f971fcacb41c2cf43a37d52b07514f660f6c1e85d3b4b930df",
 			"notecount": 1978,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -236124,7 +236124,7 @@
 			"hashSHA256": "e9059a2e2099f2a2bb8b6fcfc6c3012f5f2afc609c63fe06036d155ee27d49a2",
 			"notecount": 1419,
 			"tableFolders": {
-				"sl": "3",
+				"DPsl": "3",
 				"☆": "12"
 			}
 		},
@@ -236532,7 +236532,7 @@
 			"hashSHA256": "7cecfac49a915f5b5ad6b0a67ba1eab2f41f2c6ba860abd1a975a2093ac777f1",
 			"notecount": 1520,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -237597,7 +237597,7 @@
 			"hashSHA256": "f673d372718af8befb3fdfe7c9292b7651cc31207852253e9e91b0eaf2ae3eee",
 			"notecount": 1273,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -238546,7 +238546,7 @@
 			"hashSHA256": "7b71449d80208d0ef82114a5332538da06e18bd619264b6588b120a9cac05061",
 			"notecount": 2194,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -238714,7 +238714,7 @@
 			"hashSHA256": "287810da0f926a42adc94cb62f1b59af22da908affa420cb30981e7f350eee39",
 			"notecount": 1967,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -238901,7 +238901,7 @@
 			"hashSHA256": "66c379fbde30c23deabcc3185b76304008e865aef7b0c3bf9c46ada513e9c69b",
 			"notecount": 1687,
 			"tableFolders": {
-				"sl": "1"
+				"DPsl": "1"
 			}
 		},
 		"difficulty": "CHART",
@@ -239798,7 +239798,7 @@
 			"hashSHA256": "f2319d9abfc686e1285f4baa1b60f7b470ad4a1a7d06c184771248ae11091d79",
 			"notecount": 1721,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -240706,7 +240706,7 @@
 			"hashSHA256": "7c110ae02314f904e2788b0e8c7e44a2b15389921023decab50b2d6b4ab92041",
 			"notecount": 1544,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11中"
 			}
 		},
@@ -240767,7 +240767,7 @@
 			"hashSHA256": "a0db725b8481c12f1a2cf14a3e7ba269c54edc41e7b4f52103d9f622a743b88f",
 			"notecount": 2050,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -240808,7 +240808,7 @@
 			"hashSHA256": "3df040bc12ccabda432ffdf14696557e3f3736691b27da740405c3243cb7cf09",
 			"notecount": 2441,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -240935,7 +240935,7 @@
 			"hashSHA256": "70002af54c75a2d604ae8549aa32b480db4520b36edd708edf2f29f1052613ac",
 			"notecount": 1700,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -241208,7 +241208,7 @@
 			"hashSHA256": "568162ef63e5f0689ab24656f0448ce8f8a937dfed5372eb92e929cbfde54b0b",
 			"notecount": 1711,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -241295,7 +241295,7 @@
 			"hashSHA256": "231960e1f299dc8cf3f6f10e0392f2d1af0369ca21f055fad7069d3ce6a260cc",
 			"notecount": 2063,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -242727,7 +242727,7 @@
 			"hashSHA256": "e2d4bda5596baf2aaf295f842b95d133ac09f86d24baa19c9bed0a1c6330a27a",
 			"notecount": 2385,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -242780,7 +242780,7 @@
 			"hashSHA256": "4cae6bc42b694cbc71c35f8a75e15249a1614aa3b5d7b2fcc3fd54da7a251dea",
 			"notecount": 2284,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -242939,7 +242939,7 @@
 			"hashSHA256": "266ba09e3757006efbd2be702fd8987ad489afa458dc16acf2dd8db4da1c0f6b",
 			"notecount": 1361,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -242958,7 +242958,7 @@
 			"hashSHA256": "7044c9e4a14fdae5c9e674e222cd1af5c91afdf9d2ffd4d751dfb1c612b5d4ac",
 			"notecount": 1643,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -243519,7 +243519,7 @@
 			"hashSHA256": "8b6660ac568470d378c5b6b72a32754bafe84d8a7e33cf96c705f6a4cca972f1",
 			"notecount": 1279,
 			"tableFolders": {
-				"sl": "3",
+				"DPsl": "3",
 				"☆": "12"
 			}
 		},
@@ -243556,7 +243556,7 @@
 			"hashSHA256": "ebfd16a1eabe7f7025f0eeeaadf8d1ad6b36edfc1b8b35f3ba2dd228c589faf5",
 			"notecount": 1720,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -243967,7 +243967,7 @@
 			"hashSHA256": "48ac32e268b9a2c8677a1d192f5fa632fd33d0032a44f09e3f0f4391e473513b",
 			"notecount": 1268,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "10強"
 			}
 		},
@@ -243987,7 +243987,7 @@
 			"hashSHA256": "07961f6e16aa7ea954954a737219b299e6836dcab0c83997f08410eee3ac731e",
 			"notecount": 2349,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -244170,7 +244170,7 @@
 			"hashSHA256": "beb5257f3ee72317d02bbda4d09294f381f9e4e9a3d0d674b21f0f2775e6090e",
 			"notecount": 2080,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -244911,7 +244911,7 @@
 			"hashSHA256": "a8e3719fc3ba1075ba8c8b5cfcb88a4e981af763705d7cc68c843ccfaf991fce",
 			"notecount": 1519,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11中"
 			}
 		},
@@ -244931,7 +244931,7 @@
 			"hashSHA256": "faa1b84cf9ce8c2cbece9425775976944ad5a4c9dc79a924e1ab801b835390ab",
 			"notecount": 1739,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -245303,7 +245303,7 @@
 			"hashSHA256": "671aa80488c70869d245b9691c462dcef5972b8d69094bb857f2fd8f3c7e76dd",
 			"notecount": 1658,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -245322,7 +245322,7 @@
 			"hashSHA256": "6e2ae9482f0a7833b4a9fc8af350d6c4c7860b3324239f28dbdf5a8112f39cab",
 			"notecount": 1462,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -246767,7 +246767,7 @@
 			"hashSHA256": "f7963bb2c9513e07c433c75c81766d39db360df3a173fb99e6699330a79d93aa",
 			"notecount": 1750,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -247471,7 +247471,7 @@
 			"hashSHA256": "0b66f75482ae4710e8d9f0aeee82c9b5f593929c5347d717b2829f7def9be5b9",
 			"notecount": 1350,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -248325,7 +248325,7 @@
 			"hashSHA256": "de9696f506f5efee7632226ef1aa907e2e6a8c78ab52072ff304931127e75b9c",
 			"notecount": 2201,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -248618,7 +248618,7 @@
 			"hashSHA256": "48e2a16806a27b3545e7b804dd534d9f1b2de5f4a2295d39d95b4f4336defbe9",
 			"notecount": 1400,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "12"
 			}
 		},
@@ -248928,7 +248928,7 @@
 			"hashSHA256": "3aa644d796205ca609d608db621bec4db1f0faa72d5358c7664bb446d7a48048",
 			"notecount": 1828,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -251640,7 +251640,7 @@
 			"hashSHA256": "10727bb91d87ee68a9a443491c687ff59dcb4f0cb06ce4027e4d2b8b3e83a0f2",
 			"notecount": 1530,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -252573,7 +252573,7 @@
 			"hashSHA256": "b7947e5e2894cb1611014510c722279cbf215cb000b8cc50111cff63a1fa6c8a",
 			"notecount": 1331,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "12"
 			}
 		},
@@ -255711,7 +255711,7 @@
 			"hashSHA256": "ee2dcd24a61b3793049d747d4ee91efe9c0a15e4066a6724f7aef27fafbc951f",
 			"notecount": 1683,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -257437,7 +257437,7 @@
 			"hashSHA256": "ed1f11cfb8b19353d664f14c73bc6f33e9a3f23ee6dcbef7b075aedfe598842e",
 			"notecount": 2525,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -259979,7 +259979,7 @@
 			"hashSHA256": "e1614e903cb4d8f9daa86b4d23d68b852597c1ca8f7142ab690534e2e0af84eb",
 			"notecount": 1961,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -260001,7 +260001,7 @@
 			"sglEC": 16.908693722953526,
 			"sglHC": 16.982628714411966,
 			"tableFolders": {
-				"sl": "4",
+				"DPsl": "4",
 				"★": "5"
 			}
 		},
@@ -260055,7 +260055,7 @@
 			"hashSHA256": "8178c92dcd01504372f881e1613530953eae8dae9e87e5006672cf8149bf4ed2",
 			"notecount": 1355,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -261084,7 +261084,7 @@
 			"hashSHA256": "3b059a7d0e9a289a86e993a48a36f6dc77c4bcac6f337a2f0b8f3a69d46534f5",
 			"notecount": 1446,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "10中"
 			}
 		},
@@ -261308,7 +261308,7 @@
 			"hashSHA256": "f969d61064687e020e1ed7a2151b9de05e24b1f6f251192508249f68acf3b348",
 			"notecount": 2200,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -262220,7 +262220,7 @@
 			"hashSHA256": "322f0f79d16f8a6fd5117e5bd9ec57633716c8e3beeb067716704452121849c4",
 			"notecount": 2076,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -262297,7 +262297,7 @@
 			"hashSHA256": "de27e3fd8f50475f2c5f6f4c27d15bada4456670a2284e5f713911f773804cef",
 			"notecount": 1665,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -262316,7 +262316,7 @@
 			"hashSHA256": "93acbaee03f065065ca42f5263896e217391742e441b26dbda9c5c4af62a72dd",
 			"notecount": 2243,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -262834,7 +262834,7 @@
 			"hashSHA256": "0d63fd197b8631d5bb30ab6526f681613fc905a3d262466f66c715623cd290fe",
 			"notecount": 1357,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -263195,7 +263195,7 @@
 			"hashSHA256": "473fe601c9dfeb691d9ad364374ce31f02c7c18a4d31a64051a51c6e95007d73",
 			"notecount": 1837,
 			"tableFolders": {
-				"sl": "1"
+				"DPsl": "1"
 			}
 		},
 		"difficulty": "CHART",
@@ -265517,7 +265517,7 @@
 			"hashSHA256": "0e49150842c2667d55f4f9ad3a358509c5b3a34164f77cbd84c706aa33a40703",
 			"notecount": 1520,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -265702,7 +265702,7 @@
 			"hashSHA256": "79c911a48b1e53c31942bfec6d63cd961ecd1a50952b6ce82d2e68c3e6609acb",
 			"notecount": 1773,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -266359,7 +266359,7 @@
 			"hashSHA256": "e344ea13a053dd2cfdb587579388e053beed0463eec83bf04a210e867668f629",
 			"notecount": 1760,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -267426,7 +267426,7 @@
 			"hashSHA256": "fb76c6378ab092d937d33d245f8e71159386ec8c1906fde11ed77a82f5572da2",
 			"notecount": 2318,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -267551,7 +267551,7 @@
 			"hashSHA256": "4bb4332e470afa1f159d0fc5695bc371ee8f059fd40aa4595423a91f644f1085",
 			"notecount": 2060,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -267647,7 +267647,7 @@
 			"hashSHA256": "7b2cf946a3e32b05315621af6103fef283ff9968d59f06ce9ee6a28d0e331914",
 			"notecount": 1518,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "12"
 			}
 		},
@@ -268456,7 +268456,7 @@
 			"hashSHA256": "ee8e83e982d00dafdcdf8187f610c1218e6eaecd9aaa8451b7e336fd60122f37",
 			"notecount": 2610,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -268947,7 +268947,7 @@
 			"hashSHA256": "615a986c3d947c39f56c632fbf4f9002398e9f06dfdb3d8c96511ef5cae7271d",
 			"notecount": 2464,
 			"tableFolders": {
-				"sl": "10",
+				"DPsl": "10",
 				"☆": "12"
 			}
 		},
@@ -269062,7 +269062,7 @@
 			"hashSHA256": "282a2c5c09d41451966183d1bd4ae9986fd72163b09e8c59d682304392786adc",
 			"notecount": 1320,
 			"tableFolders": {
-				"sl": "1"
+				"DPsl": "1"
 			}
 		},
 		"difficulty": "CHART",
@@ -269621,7 +269621,7 @@
 			"hashSHA256": "2282933605c43e556e55108ddbc2f3e2156c15b0c80195cec364c1319be14d16",
 			"notecount": 1637,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -269811,7 +269811,7 @@
 			"hashSHA256": "2d64c899eaf7ad7782d16e34c67f80003ef1ad53f165464a2b6fc5b81f7275d2",
 			"notecount": 2351,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -270922,7 +270922,7 @@
 			"hashSHA256": "e72a99b1c5f768a9825db1df722db7b32d71e7860cdf65cf3f049de33c9a9450",
 			"notecount": 1360,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11弱"
 			}
 		},
@@ -271158,7 +271158,7 @@
 			"hashSHA256": "1125a5590f269b1e44b0f27e97e6d72fcba8577efc684fc56de519e3c3bfa1ea",
 			"notecount": 1868,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -271228,7 +271228,7 @@
 			"hashSHA256": "d28eca337d0e2b8628aa304665da69ab0ad8707a6e33cc69693d85bb793dfcbb",
 			"notecount": 1691,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -271619,7 +271619,7 @@
 			"hashSHA256": "6c2ce3f20ed864cf72d537deff1c324d61564ebd0a0f1cd7714ef784c7c2805f",
 			"notecount": 1753,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -272213,7 +272213,7 @@
 			"hashSHA256": "a70a043461875cc1a614648d93cc4a620f3cc1260c1f74f2cdc232e0da7f59f0",
 			"notecount": 2126,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -272357,7 +272357,7 @@
 			"hashSHA256": "4a8511f62f6b81328e4845e90b157ec67442497f96306806a5c52fdc19bfbb97",
 			"notecount": 1719,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "11強"
 			}
 		},
@@ -273017,7 +273017,7 @@
 			"hashSHA256": "f5592b36470ce4b00156879e777dc7b289e64e11306312a5c7c3a843a5131946",
 			"notecount": 2141,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -273322,7 +273322,7 @@
 			"hashSHA256": "3fa0152d9754e82a0f37b5517112115035704d76cbe7d4b1b026f3b9672002c2",
 			"notecount": 1426,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -273358,7 +273358,7 @@
 			"hashSHA256": "5ed102f72b3478e8a1ea1f0919e3a1bbef3750af1c886038f67708bc801f54bc",
 			"notecount": 1577,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -273620,7 +273620,7 @@
 			"hashSHA256": "73cda9c9197e8e9bc17767ff7e5673f274023712116ba8123ce1f85f954cdc17",
 			"notecount": 2025,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -274254,7 +274254,7 @@
 			"hashSHA256": "113b495f901872c8c3f8d5206f21bfe12c1e472fb6241dbddc569928c3f497f4",
 			"notecount": 1703,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -275073,7 +275073,7 @@
 			"hashSHA256": "478c24617742130a2104605bb8d0391b83558caeaf495096faeb946026d859ce",
 			"notecount": 1396,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -277959,7 +277959,7 @@
 			"sglEC": 19.067858177394776,
 			"sglHC": 20.031611344715177,
 			"tableFolders": {
-				"sl": "7",
+				"DPsl": "7",
 				"★": "7"
 			}
 		},
@@ -278365,7 +278365,7 @@
 			"hashSHA256": "7b0eb0cb3c97a9334c8b6af960ea9dba33bf8d5e0ab9d42500e63e90c20b66df",
 			"notecount": 1908,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -280251,7 +280251,7 @@
 			"hashSHA256": "ad7c77a9665ded258ba75c17fede0d93261cea1eec9f02c94262b65e1d7e81cf",
 			"notecount": 1632,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11中"
 			}
 		},
@@ -280930,7 +280930,7 @@
 			"sglEC": 10.983813575048975,
 			"sglHC": 10.995927491418739,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"δ": "11",
 				"☆": "11弱"
 			}
@@ -280970,7 +280970,7 @@
 			"hashSHA256": "f2b21e1f4267afd365d3782808172977d442008a0af01e31b37981a83a8e4a3f",
 			"notecount": 1442,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -280990,7 +280990,7 @@
 			"hashSHA256": "dc41272580c89f7a1c511ad441c3e137d4ad2a2fe9f89fce2abec50eaf65d28a",
 			"notecount": 1285,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11強"
 			}
 		},
@@ -281010,7 +281010,7 @@
 			"hashSHA256": "4b7b8237c33a0746b830fea57629f420f4699f679fc88aebd37960f7cb21849b",
 			"notecount": 1515,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -281030,7 +281030,7 @@
 			"hashSHA256": "67901e603243730e32cb279a64ca49b2d260dcbf1686214009b6d29f95f897ad",
 			"notecount": 1560,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -281069,7 +281069,7 @@
 			"hashSHA256": "46b7cfbbba5ba6fbed7e2f811309c6e1a6ae161b29498d4095c1485301d18f71",
 			"notecount": 1950,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -281088,7 +281088,7 @@
 			"hashSHA256": "3bfb14b857384b8368ce96367272cb7f4a6d02bdba3d3a17e77578dd1a822e9d",
 			"notecount": 1762,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -281145,7 +281145,7 @@
 			"hashSHA256": "1e913bdf437e4aab29f7d7da1c94cf772d9073c0db9d3fb3eb4cce3b3965c91a",
 			"notecount": 1705,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11強"
 			}
 		},
@@ -281165,7 +281165,7 @@
 			"hashSHA256": "deae6ec76d6a356554dd2cbec23998b6c1f39b300431f69e350cc1b6a1254fdd",
 			"notecount": 1075,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -281381,7 +281381,7 @@
 			"hashSHA256": "478eb894d3e42044bc3f3aa3f8b7b1fb7f3de60d09d2b5f35acf5b051a9e2287",
 			"notecount": 1349,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11弱"
 			}
 		},
@@ -281401,7 +281401,7 @@
 			"hashSHA256": "1f1737c9754b373b402fc65203e313cc06dc81455aad39a0a83f526e2c6d1fe6",
 			"notecount": 1444,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -281421,7 +281421,7 @@
 			"hashSHA256": "bf44f6597d5942722411ea6d80fc63dfb47a2f8b2d481790513ea20ca91b6b50",
 			"notecount": 1418,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -281441,7 +281441,7 @@
 			"hashSHA256": "64a84d4934027d22c464684f53a65eb08a961775712ec3dd7a8ee17c5753b5d6",
 			"notecount": 1706,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -281461,7 +281461,7 @@
 			"hashSHA256": "76e80e60dc969c84843cd442cb2cc5ca042e8b736f532738ba1b956e70e46ae6",
 			"notecount": 1168,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11弱"
 			}
 		},
@@ -281481,7 +281481,7 @@
 			"hashSHA256": "bc1356882183f13c06f0b7e2a46c7582c2c673753308f1af1a0a8bece61269bb",
 			"notecount": 1175,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -281501,7 +281501,7 @@
 			"hashSHA256": "8e0404fb315aebdbb2852ed14d4154ff5e0c2389db374988364adf806890a12e",
 			"notecount": 1200,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11弱"
 			}
 		},
@@ -281521,7 +281521,7 @@
 			"hashSHA256": "93cb5671f4964b1de286aa4820bb68cff951932951e6370b86e788a6bcdfc0fc",
 			"notecount": 1239,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11強"
 			}
 		},
@@ -281541,7 +281541,7 @@
 			"hashSHA256": "ea81a6ca8346de2d5093bd6001e0b975e7ffabed3c0028d34eca5b9cfc96f74e",
 			"notecount": 1428,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11弱"
 			}
 		},
@@ -281561,7 +281561,7 @@
 			"hashSHA256": "8f881f66651fadfc3122682bb35f720541657293a9fe655926128cc9fb6f9869",
 			"notecount": 1415,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11強"
 			}
 		},
@@ -281581,7 +281581,7 @@
 			"hashSHA256": "26cd97bb1bc8ee6bdbbee414cd44791e6c318d0f8fa379de22ec9d758a67d0af",
 			"notecount": 1653,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -281601,7 +281601,7 @@
 			"hashSHA256": "a493fcd40c01b44a6201e48b2d9d35b0339b18dcb7565eec3c3c502edcb835f2",
 			"notecount": 1730,
 			"tableFolders": {
-				"sl": "1"
+				"DPsl": "1"
 			}
 		},
 		"difficulty": "CHART",
@@ -281620,7 +281620,7 @@
 			"hashSHA256": "a7ea16a2a1bdeb90a45907ecc69f31e793b0ded4e8ed265d4d7583f9a293eab2",
 			"notecount": 1777,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -281640,7 +281640,7 @@
 			"hashSHA256": "0132ba757dff44da70f84118cb1f9c8fe4e60ed9186d2bd2014ccb43629619a1",
 			"notecount": 1668,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -281660,7 +281660,7 @@
 			"hashSHA256": "fbc7022812a097e5a10fde9c39e55003af981125690c3446e25010ed84156129",
 			"notecount": 1820,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -281680,7 +281680,7 @@
 			"hashSHA256": "ba9b2c3b306e68b1a4bc38b25a143dbd447fcf4504cc69a6c96a43625580da3d",
 			"notecount": 1743,
 			"tableFolders": {
-				"sl": "1"
+				"DPsl": "1"
 			}
 		},
 		"difficulty": "CHART",
@@ -281699,7 +281699,7 @@
 			"hashSHA256": "a43a29a7020d7f412b8ef3c11375f002286b86a0a2dd80380d51e05334b7f9ac",
 			"notecount": 2184,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -281718,7 +281718,7 @@
 			"hashSHA256": "d79cf5d319a33467d824f1fa69247e6a9207d313e32a902107348b005a5723fd",
 			"notecount": 1566,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -281737,7 +281737,7 @@
 			"hashSHA256": "fc2caa3500a54dc6d64b33994e8eec15c4a12e643e048212bf0a5cecd9c3a5c9",
 			"notecount": 1631,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -281756,7 +281756,7 @@
 			"hashSHA256": "3fb928c76b021f4c22be573f0a53bb251260f19fd2f858daee90f53cc23c2725",
 			"notecount": 1232,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -281775,7 +281775,7 @@
 			"hashSHA256": "50ea781b49207aebab35451c7eef0fe58c73abf654b5e9e037143849f1a5e82e",
 			"notecount": 1965,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -281794,7 +281794,7 @@
 			"hashSHA256": "40ad98426b91b305fc504225289efa212c0018e4b9e5383eeb535324d4204255",
 			"notecount": 1574,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -281813,7 +281813,7 @@
 			"hashSHA256": "226fe70b3ed0cf4018487bfe87d78101de38a5c04ae62f4f7ffc84de69904522",
 			"notecount": 2102,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -281832,7 +281832,7 @@
 			"hashSHA256": "cecfb8de42300c00298fa7379cb57506660541364ced16f68b8e64c6a827af12",
 			"notecount": 1821,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -281851,7 +281851,7 @@
 			"hashSHA256": "76052cb701ca7a2ecf639ff7a167e32280d8a19a3e4c16f7324d6ce35256996f",
 			"notecount": 1745,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -281870,7 +281870,7 @@
 			"hashSHA256": "56a03dfe7de7e407ab4e28a715a5fcf2fa5df17e273ead143418cc588058766d",
 			"notecount": 1750,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -281889,7 +281889,7 @@
 			"hashSHA256": "6e8f07120872c0c901e17b924957cc82b18d85dd32cec050f26092605dadf16e",
 			"notecount": 1950,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -281908,7 +281908,7 @@
 			"hashSHA256": "ee0f2f7fd056841f89e12c31c083d6602e30c6f828539d61cd31beba0a0922df",
 			"notecount": 1764,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -281927,7 +281927,7 @@
 			"hashSHA256": "80fe52e812e7de2cbba7e953212452f4404cffd28d3df24c80d15bc94ea7e8e6",
 			"notecount": 2233,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -281946,7 +281946,7 @@
 			"hashSHA256": "e89b3fc18606737211e9dfab5cbef4c5713acf7360433d9cca8a042198ecea1d",
 			"notecount": 1715,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -281965,7 +281965,7 @@
 			"hashSHA256": "313c15eef44f8bc9f4f0c6f4ff98c573c0093f541612639d6cf5a6c6d22d649e",
 			"notecount": 2048,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -281984,7 +281984,7 @@
 			"hashSHA256": "5914c26b8630e81c7a01ede657c8e0faf1ba6e9ca6b3223e1d516b3ebd4cc9d4",
 			"notecount": 2234,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -282003,7 +282003,7 @@
 			"hashSHA256": "33b892e12efb822c51703f2a3aa4cf7d5d4c2de474c20c3f2d78e7994c6fb354",
 			"notecount": 2130,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -282022,7 +282022,7 @@
 			"hashSHA256": "9e855e130d79cf021e0806bb25ee2187c54208dc18928a6088d435384f063b05",
 			"notecount": 1666,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -282041,7 +282041,7 @@
 			"hashSHA256": "a6c673a7ab31a74fba810ee6f33359022c80388e44a5f3de6af01760840193e8",
 			"notecount": 1797,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -282079,7 +282079,7 @@
 			"hashSHA256": "02b0bdc671a6ec345004300851be90bed56a004061aa16552c98d196ec26c13a",
 			"notecount": 1780,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -282097,7 +282097,7 @@
 			"hashSHA256": "8a3710cb5d1b4ec6ead79a783eef57da62f872f760b46b5c5b3024597c11183e",
 			"notecount": 1919,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -282115,7 +282115,7 @@
 			"hashSHA256": "0b91fc0da3822784cc865cbd80637243d53eb9cf48b4a4a32346b3fcfd0f2d67",
 			"notecount": 2100,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -282149,7 +282149,7 @@
 			"hashSHA256": "f3bd595a4e62f80a7a677b70cb3d1280b7e78c695751695dad81d605ee82888b",
 			"notecount": 1666,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -282167,7 +282167,7 @@
 			"hashSHA256": "95f5e6f4e314b86a89dcfd6a3162a2bfdc93538cd08863c09131e4f939433fea",
 			"notecount": 1713,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "11強"
 			}
 		},
@@ -282189,7 +282189,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -282210,7 +282210,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -282231,7 +282231,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -282252,7 +282252,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "11強"
 			}
 		},
@@ -286115,7 +286115,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11強"
 			}
 		},
@@ -286368,7 +286368,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -286410,7 +286410,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -286537,7 +286537,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -286788,7 +286788,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -287041,7 +287041,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -287083,7 +287083,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -287314,7 +287314,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -287566,7 +287566,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -287734,7 +287734,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -287755,7 +287755,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -287776,7 +287776,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -287797,7 +287797,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -287877,7 +287877,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -287940,7 +287940,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -287961,7 +287961,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -287982,7 +287982,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -288003,7 +288003,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -288024,7 +288024,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -288045,7 +288045,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -288066,7 +288066,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -288108,7 +288108,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -288129,7 +288129,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -288150,7 +288150,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -288171,7 +288171,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -288297,7 +288297,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -288318,7 +288318,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -288465,7 +288465,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -288612,7 +288612,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -288801,7 +288801,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -289074,7 +289074,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -289305,7 +289305,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -289536,7 +289536,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "11強"
 			}
 		},
@@ -289579,7 +289579,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -289871,7 +289871,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -289892,7 +289892,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -289953,7 +289953,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -290310,7 +290310,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -290331,7 +290331,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -290937,7 +290937,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -291103,7 +291103,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "12"
 			}
 		},
@@ -291335,7 +291335,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -292049,7 +292049,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -292154,7 +292154,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -292282,7 +292282,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -292303,7 +292303,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -292681,7 +292681,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -292744,7 +292744,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "1"
+				"DPsl": "1"
 			}
 		},
 		"difficulty": "CHART",
@@ -292891,7 +292891,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11弱"
 			}
 		},
@@ -292913,7 +292913,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -293018,7 +293018,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5",
+				"DPsl": "5",
 				"☆": "12"
 			}
 		},
@@ -293292,7 +293292,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -293502,7 +293502,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -294447,7 +294447,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "1"
+				"DPsl": "1"
 			}
 		},
 		"difficulty": "CHART",
@@ -294489,7 +294489,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -294510,7 +294510,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -294994,7 +294994,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -296672,7 +296672,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -296860,7 +296860,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -296881,7 +296881,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -297654,7 +297654,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -298343,7 +298343,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -298446,7 +298446,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -298656,7 +298656,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -298803,7 +298803,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "1"
+				"DPsl": "1"
 			}
 		},
 		"difficulty": "CHART",
@@ -299139,7 +299139,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -299305,7 +299305,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -299889,7 +299889,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -299910,7 +299910,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -300135,7 +300135,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -300656,7 +300656,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11強"
 			}
 		},
@@ -302165,7 +302165,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -302584,7 +302584,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -302605,7 +302605,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -302668,7 +302668,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -303067,7 +303067,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -305058,7 +305058,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "12"
 			}
 		},
@@ -306256,7 +306256,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11弱"
 			}
 		},
@@ -306465,7 +306465,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -306822,7 +306822,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -307284,7 +307284,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -307641,7 +307641,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -307663,7 +307663,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -307685,7 +307685,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -307728,7 +307728,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -307749,7 +307749,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -308043,7 +308043,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -308064,7 +308064,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -308085,7 +308085,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -308207,7 +308207,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -308247,7 +308247,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -308497,7 +308497,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "1"
+				"DPsl": "1"
 			}
 		},
 		"difficulty": "CHART",
@@ -308518,7 +308518,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -308539,7 +308539,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -308770,7 +308770,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "6",
+				"DPsl": "6",
 				"☆": "11強"
 			}
 		},
@@ -309296,7 +309296,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -309317,7 +309317,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -309338,7 +309338,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -309359,7 +309359,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -309380,7 +309380,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -309443,7 +309443,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -309568,7 +309568,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -309589,7 +309589,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -309610,7 +309610,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -309631,7 +309631,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -309841,7 +309841,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -309862,7 +309862,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -309904,7 +309904,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -310072,7 +310072,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -310198,7 +310198,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -310408,7 +310408,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -310492,7 +310492,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -310660,7 +310660,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -311059,7 +311059,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -311080,7 +311080,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -311101,7 +311101,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -311122,7 +311122,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -311143,7 +311143,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -311248,7 +311248,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -311269,7 +311269,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -312370,7 +312370,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -312391,7 +312391,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -312412,7 +312412,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -312494,7 +312494,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -312578,7 +312578,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -312851,7 +312851,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -313082,7 +313082,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -313435,7 +313435,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "2",
+				"DPsl": "2",
 				"☆": "11強"
 			}
 		},
@@ -313457,7 +313457,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -313478,7 +313478,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -313499,7 +313499,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -313520,7 +313520,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -313751,7 +313751,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -313999,7 +313999,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -314020,7 +314020,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -314167,7 +314167,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -314270,7 +314270,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -314291,7 +314291,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -314648,7 +314648,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -314669,7 +314669,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -314690,7 +314690,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -315502,7 +315502,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -315622,7 +315622,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -315799,7 +315799,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "0",
+				"DPsl": "0",
 				"☆": "11中"
 			}
 		},
@@ -315840,7 +315840,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -315861,7 +315861,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -317292,7 +317292,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -317370,7 +317370,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -318385,7 +318385,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -318677,7 +318677,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -318757,7 +318757,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -318799,7 +318799,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "8"
+				"DPsl": "8"
 			}
 		},
 		"difficulty": "CHART",
@@ -318883,7 +318883,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "12"
 			}
 		},
@@ -318947,7 +318947,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -318968,7 +318968,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -318989,7 +318989,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "6"
+				"DPsl": "6"
 			}
 		},
 		"difficulty": "CHART",
@@ -319153,7 +319153,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5"
+				"DPsl": "5"
 			}
 		},
 		"difficulty": "CHART",
@@ -319317,7 +319317,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -319338,7 +319338,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -319380,7 +319380,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -319443,7 +319443,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -319601,7 +319601,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -319664,7 +319664,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "1"
+				"DPsl": "1"
 			}
 		},
 		"difficulty": "CHART",
@@ -319685,7 +319685,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -319707,7 +319707,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -320278,7 +320278,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "0"
+				"DPsl": "0"
 			}
 		},
 		"difficulty": "CHART",
@@ -320299,7 +320299,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -320320,7 +320320,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "5",
+				"DPsl": "5",
 				"☆": "11強"
 			}
 		},
@@ -320468,7 +320468,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -320489,7 +320489,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -320510,7 +320510,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "9"
+				"DPsl": "9"
 			}
 		},
 		"difficulty": "CHART",
@@ -320531,7 +320531,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
@@ -320552,7 +320552,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -320573,7 +320573,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -320657,7 +320657,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "1",
+				"DPsl": "1",
 				"☆": "11強"
 			}
 		},
@@ -320698,7 +320698,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -320719,7 +320719,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -321112,7 +321112,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -321364,7 +321364,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "2"
+				"DPsl": "2"
 			}
 		},
 		"difficulty": "CHART",
@@ -321404,7 +321404,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "7"
+				"DPsl": "7"
 			}
 		},
 		"difficulty": "CHART",
@@ -321446,7 +321446,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "3"
+				"DPsl": "3"
 			}
 		},
 		"difficulty": "CHART",
@@ -321467,7 +321467,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "4"
+				"DPsl": "4"
 			}
 		},
 		"difficulty": "CHART",
@@ -321488,7 +321488,7 @@
 			"sglEC": null,
 			"sglHC": null,
 			"tableFolders": {
-				"sl": "10"
+				"DPsl": "10"
 			}
 		},
 		"difficulty": "CHART",
