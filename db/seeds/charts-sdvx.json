@@ -12860,7 +12860,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 146
+			"inGameID": 146,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "17.8",
+				"value": 17.8
+			}
 		},
 		"difficulty": "NBL",
 		"id": "C1a13dbc9f4998b22a6f",
@@ -61918,6 +61923,11 @@
 	{
 		"data": {
 			"inGameID": 770,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "17.2",
+				"value": 17.2
+			},
 			"sTier": {
 				"individualDifference": false,
 				"text": "T7",
@@ -211608,6 +211618,11 @@
 	{
 		"data": {
 			"inGameID": 2387,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "17.2",
+				"value": 17.2
+			},
 			"sTier": {
 				"individualDifference": false,
 				"text": "T2",
@@ -212139,6 +212154,11 @@
 	{
 		"data": {
 			"inGameID": 2409,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "17.2",
+				"value": 17.2
+			},
 			"sTier": {
 				"individualDifference": false,
 				"text": "T2",
@@ -212212,7 +212232,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2408
+			"inGameID": 2408,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "17.6",
+				"value": 17.6
+			}
 		},
 		"difficulty": "EXH",
 		"id": "C1a08288b465849c08d1",
@@ -212350,7 +212375,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2415
+			"inGameID": 2415,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "~17.5",
+				"value": 17.49
+			}
 		},
 		"difficulty": "EXH",
 		"id": "C1a11195cff9be15c237",
@@ -212499,7 +212529,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2302
+			"inGameID": 2302,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "17.6",
+				"value": 17.6
+			}
 		},
 		"difficulty": "MXM",
 		"id": "C1a11195cff9b142f4fd",
@@ -212887,7 +212922,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2419
+			"inGameID": 2419,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "17.6",
+				"value": 17.6
+			}
 		},
 		"difficulty": "EXH",
 		"id": "C1a11195cffa8fdca8e4",
@@ -213130,6 +213170,341 @@
 		"level": "6",
 		"levelNum": 6,
 		"songID": "S1a1644166b2fc7bb446",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2292
+		},
+		"difficulty": "ADV",
+		"id": "C1a22e0ee037bd572222",
+		"isPrimary": true,
+		"legacyChartID": "f7ae81d8640a198240ab292c210c87399075cbec",
+		"level": "14",
+		"levelNum": 14,
+		"songID": "S1a22e0ee0364b8c0aa1",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2292
+		},
+		"difficulty": "EXH",
+		"id": "C1a22e0ee037ed82042f",
+		"isPrimary": true,
+		"legacyChartID": "74ebc7e13ad7ed8fdd6436be5a4d03e661582609",
+		"level": "17.5",
+		"levelNum": 17.5,
+		"songID": "S1a22e0ee0364b8c0aa1",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2292
+		},
+		"difficulty": "MXM",
+		"id": "C1a22e0ee037a55c32e1",
+		"isPrimary": true,
+		"legacyChartID": "3fcc9122324464e4318408a7b9c41c316718873d",
+		"level": "19.5",
+		"levelNum": 19.5,
+		"songID": "S1a22e0ee0364b8c0aa1",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2292
+		},
+		"difficulty": "NOV",
+		"id": "C1a22e0ee03717b5f0eb",
+		"isPrimary": true,
+		"legacyChartID": "c1d9319a89479858da878ed956627d21a6f8960c",
+		"level": "7",
+		"levelNum": 7,
+		"songID": "S1a22e0ee0364b8c0aa1",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2312
+		},
+		"difficulty": "ADV",
+		"id": "C1a22e0ee0378fed4717",
+		"isPrimary": true,
+		"legacyChartID": "9f6b008eb252fb24088dd31ae83f1b9a2fc5a1e1",
+		"level": "13",
+		"levelNum": 13,
+		"songID": "S1a22e0ee0374ba447b6",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2312,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "16.4",
+				"value": 16.4
+			}
+		},
+		"difficulty": "EXH",
+		"id": "C1a22e0ee03777a8bd23",
+		"isPrimary": true,
+		"legacyChartID": "dedf7e89b873d84bfc826270dbc281168ddb212a",
+		"level": "16",
+		"levelNum": 16,
+		"songID": "S1a22e0ee0374ba447b6",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2312
+		},
+		"difficulty": "MXM",
+		"id": "C1a22e0ee037a2fbf878",
+		"isPrimary": true,
+		"legacyChartID": "712e2c4c4ccaa065fe97cb2db691c7e1f7231db2",
+		"level": "18.6",
+		"levelNum": 18.6,
+		"songID": "S1a22e0ee0374ba447b6",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2312
+		},
+		"difficulty": "NOV",
+		"id": "C1a22e0ee037ca3479e7",
+		"isPrimary": true,
+		"legacyChartID": "2910611f7f43f6699de7c4d6838db64f03fdc1f2",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S1a22e0ee0374ba447b6",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2300
+		},
+		"difficulty": "ADV",
+		"id": "C1a22e0ee037c1b6c064",
+		"isPrimary": true,
+		"legacyChartID": "5faae839e37bfc939ad87424d8ed626405a0201e",
+		"level": "13",
+		"levelNum": 13,
+		"songID": "S1a22e0ee037ab81508a",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2300,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "16.3",
+				"value": 16.3
+			}
+		},
+		"difficulty": "EXH",
+		"id": "C1a22e0ee037310bc9e5",
+		"isPrimary": true,
+		"legacyChartID": "bcecac85b839e3fe707256d8cbee9cb5437e27e5",
+		"level": "16",
+		"levelNum": 16,
+		"songID": "S1a22e0ee037ab81508a",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2300
+		},
+		"difficulty": "MXM",
+		"id": "C1a22e0ee037404d433f",
+		"isPrimary": true,
+		"legacyChartID": "a84278b16615fa566d1e30e307348f9d32767f76",
+		"level": "18.2",
+		"levelNum": 18.2,
+		"songID": "S1a22e0ee037ab81508a",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2300
+		},
+		"difficulty": "NOV",
+		"id": "C1a22e0ee0376eb72bc6",
+		"isPrimary": true,
+		"legacyChartID": "7f7a3fa4038bf6ddc75077bf1e7ee3fe5c42fed1",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S1a22e0ee037ab81508a",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2297
+		},
+		"difficulty": "ADV",
+		"id": "C1a22e0ee0371e528a72",
+		"isPrimary": true,
+		"legacyChartID": "9b42f9758f5db834e8f93102ba126fdab134878c",
+		"level": "13",
+		"levelNum": 13,
+		"songID": "S1a22e0ee037e76a5d70",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2297,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "16.2",
+				"value": 16.2
+			}
+		},
+		"difficulty": "EXH",
+		"id": "C1a22e0ee037c3727b48",
+		"isPrimary": true,
+		"legacyChartID": "352ae790b0bf2688bcb746afd357d1f6457b2935",
+		"level": "16",
+		"levelNum": 16,
+		"songID": "S1a22e0ee037e76a5d70",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2297
+		},
+		"difficulty": "MXM",
+		"id": "C1a22e0ee037800a957c",
+		"isPrimary": true,
+		"legacyChartID": "f932f850a2fbdb38f75ed454e09bd15c8637cc5e",
+		"level": "18.2",
+		"levelNum": 18.2,
+		"songID": "S1a22e0ee037e76a5d70",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2297
+		},
+		"difficulty": "NOV",
+		"id": "C1a22e0ee0378bf8fc33",
+		"isPrimary": true,
+		"legacyChartID": "d1db5a29922b78ea519a08ffb0832b159890a321",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S1a22e0ee037e76a5d70",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2432
+		},
+		"difficulty": "ADV",
+		"id": "C1a22e0ee037e6529726",
+		"isPrimary": true,
+		"legacyChartID": "4ac85c79f7bff44e1a52439404f3233762926b7a",
+		"level": "9",
+		"levelNum": 9,
+		"songID": "S1a22e0ee037fd0f40b0",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2432
+		},
+		"difficulty": "EXH",
+		"id": "C1a22e0ee03790d0388c",
+		"isPrimary": true,
+		"legacyChartID": "169ba8874e79048001aea26d79ac4bcd475b53a4",
+		"level": "13",
+		"levelNum": 13,
+		"songID": "S1a22e0ee037fd0f40b0",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2432
+		},
+		"difficulty": "MXM",
+		"id": "C1a22e0ee037b6833020",
+		"isPrimary": true,
+		"legacyChartID": "31bbbac62701021387e7c953c4668d761b076567",
+		"level": "18",
+		"levelNum": 18,
+		"songID": "S1a22e0ee037fd0f40b0",
+		"versions": [
+			"nabla",
+			"nabla-omni"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 2432
+		},
+		"difficulty": "NOV",
+		"id": "C1a22e0ee037b0d7db06",
+		"isPrimary": true,
+		"legacyChartID": "650c6ffec3f447beea52fe0f58c85f709f4fa245",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a22e0ee037fd0f40b0",
 		"versions": [
 			"nabla",
 			"nabla-omni"
