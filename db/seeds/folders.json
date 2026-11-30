@@ -642,7 +642,7 @@
 		],
 		"slug": "dpsatellite-present",
 		"title": "DP Satellite",
-		"where": "(chart.data->'tableFolders') ? 'sl'"
+		"where": "(chart.data->'tableFolders') ? 'DPsl'"
 	},
 	{
 		"game": "bms-14k",
@@ -764,28 +764,6 @@
 		"slug": "dpsatellite-9",
 		"title": "DPsl9",
 		"where": "(chart.data->'tableFolders'->>'DPsl') = '9'"
-	},
-	{
-		"game": "bms-14k",
-		"id": "F19d35f0cf26e7880581",
-		"inactive": false,
-		"searchTerms": [
-			"DP Satellite 11"
-		],
-		"slug": "dpsatellite-11",
-		"title": "sl11",
-		"where": "(chart.data->'tableFolders'->>'sl') = '11'"
-	},
-	{
-		"game": "bms-14k",
-		"id": "F19d35f0cf26b5cd20b7",
-		"inactive": false,
-		"searchTerms": [
-			"DP Satellite 12"
-		],
-		"slug": "dpsatellite-12",
-		"title": "sl12",
-		"where": "(chart.data->'tableFolders'->>'sl') = '12'"
 	},
 	{
 		"game": "bms-14k",
