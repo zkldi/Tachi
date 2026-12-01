@@ -679,6 +679,28 @@
 	},
 	{
 		"game": "bms-14k",
+		"id": "F19d35f0cf26e7880581",
+		"inactive": true,
+		"searchTerms": [
+			"DP Satellite 11"
+		],
+		"slug": "dpsatellite-11",
+		"title": "DPsl11",
+		"where": "(chart.data->'tableFolders'->>'DPsl') = '11'"
+	},
+	{
+		"game": "bms-14k",
+		"id": "F19d35f0cf26b5cd20b7",
+		"inactive": true,
+		"searchTerms": [
+			"DP Satellite 12"
+		],
+		"slug": "dpsatellite-12",
+		"title": "DPsl12",
+		"where": "(chart.data->'tableFolders'->>'DPsl') = '12'"
+	},
+	{
+		"game": "bms-14k",
 		"id": "F19d35f0cf264c1795b2",
 		"inactive": false,
 		"searchTerms": [
