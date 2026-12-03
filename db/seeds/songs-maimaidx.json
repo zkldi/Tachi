@@ -21301,5 +21301,63 @@
 			"diary music of too many colors"
 		],
 		"title": "色彩過剰のダイアリーミュージック"
+	},
+	{
+		"altTitles": [],
+		"artist": "マサラダ",
+		"data": {
+			"duration": 161.493,
+			"genre": "niconico＆ボーカロイド"
+		},
+		"id": "S1a23ab72bb4c09f2b90",
+		"searchTerms": [
+			"iregyuraaman",
+			"irregular man"
+		],
+		"title": "イレギュラーマン"
+	},
+	{
+		"altTitles": [],
+		"artist": "マサラダ",
+		"data": {
+			"duration": 151.469,
+			"genre": "niconico＆ボーカロイド"
+		},
+		"id": "S1a23ab72bc33b88d8e2",
+		"searchTerms": [
+			"chicchana watashi",
+			"chitchana watashi",
+			"tiny me"
+		],
+		"title": "ちっちゃな私"
+	},
+	{
+		"altTitles": [],
+		"artist": "読谷あかね",
+		"data": {
+			"duration": 154.667,
+			"genre": "niconico＆ボーカロイド"
+		},
+		"id": "S1a23ab72bcd354a597d",
+		"searchTerms": [
+			"2 daime enma",
+			"nidaime enma",
+			"enma the second"
+		],
+		"title": "2代目閻魔"
+	},
+	{
+		"altTitles": [],
+		"artist": "廃原メモリ",
+		"data": {
+			"duration": 158.847,
+			"genre": "niconico＆ボーカロイド"
+		},
+		"id": "S1a23ab72bd5dec9aff3",
+		"searchTerms": [
+			"shisutaa ni zange o",
+			"confession to sister"
+		],
+		"title": "シスターに懺悔を"
 	}
 ]
