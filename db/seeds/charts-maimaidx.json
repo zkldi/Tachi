@@ -185099,5 +185099,261 @@
 		"versions": [
 			"circleplus"
 		]
+	},
+	{
+		"data": {
+			"displayVersion": "maimaiでらっくす CiRCLE PLUS",
+			"inGameID": 12007
+		},
+		"difficulty": "DX Advanced",
+		"id": "C1a23ab72bb8d95a91ca",
+		"isPrimary": true,
+		"legacyChartID": "ad6006b5186ef9f8745729d49f5d3ffd6764bf01",
+		"level": "7+",
+		"levelNum": 7.7,
+		"songID": "S1a23ab72bb4c09f2b90",
+		"versions": [
+			"circleplus"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "maimaiでらっくす CiRCLE PLUS",
+			"inGameID": 12007
+		},
+		"difficulty": "DX Basic",
+		"id": "C1a23ab72bb753a1d186",
+		"isPrimary": true,
+		"legacyChartID": "1d0cd3ed07ef23690af85fecd8c6533c1fe91894",
+		"level": "5",
+		"levelNum": 5,
+		"songID": "S1a23ab72bb4c09f2b90",
+		"versions": [
+			"circleplus"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "maimaiでらっくす CiRCLE PLUS",
+			"inGameID": 12007
+		},
+		"difficulty": "DX Expert",
+		"id": "C1a23ab72bba49c1bfe8",
+		"isPrimary": true,
+		"legacyChartID": "d1d9296e338039f310b7762aaf0ffcc1116f4a6f",
+		"level": "11",
+		"levelNum": 11,
+		"songID": "S1a23ab72bb4c09f2b90",
+		"versions": [
+			"circleplus"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "maimaiでらっくす CiRCLE PLUS",
+			"inGameID": 12007
+		},
+		"difficulty": "DX Master",
+		"id": "C1a23ab72bbcc2c771ed",
+		"isPrimary": true,
+		"legacyChartID": "283a120cffa0d21ed17f2a9b803691c53db0bef7",
+		"level": "13+",
+		"levelNum": 13.9,
+		"songID": "S1a23ab72bb4c09f2b90",
+		"versions": [
+			"circleplus"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "maimaiでらっくす CiRCLE PLUS",
+			"inGameID": 12008
+		},
+		"difficulty": "DX Advanced",
+		"id": "C1a23ab72bc52f67a9cb",
+		"isPrimary": true,
+		"legacyChartID": "0cf78f7e0fabd26bf0ee43bdf199c75db82db2fd",
+		"level": "6",
+		"levelNum": 6.2,
+		"songID": "S1a23ab72bc33b88d8e2",
+		"versions": [
+			"circleplus"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "maimaiでらっくす CiRCLE PLUS",
+			"inGameID": 12008
+		},
+		"difficulty": "DX Basic",
+		"id": "C1a23ab72bc4066bb584",
+		"isPrimary": true,
+		"legacyChartID": "b53d1f2813cccdc2d01fc7ea2756b6584eea8228",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a23ab72bc33b88d8e2",
+		"versions": [
+			"circleplus"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "maimaiでらっくす CiRCLE PLUS",
+			"inGameID": 12008
+		},
+		"difficulty": "DX Expert",
+		"id": "C1a23ab72bc697b28a0e",
+		"isPrimary": true,
+		"legacyChartID": "2a7bb6149ef39cf549988f1c7fb7b25a537cfa14",
+		"level": "9+",
+		"levelNum": 9.7,
+		"songID": "S1a23ab72bc33b88d8e2",
+		"versions": [
+			"circleplus"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "maimaiでらっくす CiRCLE PLUS",
+			"inGameID": 12008
+		},
+		"difficulty": "DX Master",
+		"id": "C1a23ab72bc7c57e6816",
+		"isPrimary": true,
+		"legacyChartID": "ecbed84ffc371a81a8cfdfea6c1f85e16b132737",
+		"level": "12+",
+		"levelNum": 12.9,
+		"songID": "S1a23ab72bc33b88d8e2",
+		"versions": [
+			"circleplus"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "maimaiでらっくす CiRCLE PLUS",
+			"inGameID": 12009
+		},
+		"difficulty": "DX Advanced",
+		"id": "C1a23ab72bcf57415534",
+		"isPrimary": true,
+		"legacyChartID": "1413223507b3b7aa4890b829d7be855189f4ad37",
+		"level": "6",
+		"levelNum": 6.2,
+		"songID": "S1a23ab72bcd354a597d",
+		"versions": [
+			"circleplus"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "maimaiでらっくす CiRCLE PLUS",
+			"inGameID": 12009
+		},
+		"difficulty": "DX Basic",
+		"id": "C1a23ab72bce63b24b4c",
+		"isPrimary": true,
+		"legacyChartID": "7b232f59260d34a02ef2bc303e4ae6e3157d3cae",
+		"level": "2",
+		"levelNum": 2,
+		"songID": "S1a23ab72bcd354a597d",
+		"versions": [
+			"circleplus"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "maimaiでらっくす CiRCLE PLUS",
+			"inGameID": 12009
+		},
+		"difficulty": "DX Expert",
+		"id": "C1a23ab72bd0dd03065f",
+		"isPrimary": true,
+		"legacyChartID": "63af73baa164daf7f16e049a19d792d1dd296c1b",
+		"level": "10",
+		"levelNum": 10,
+		"songID": "S1a23ab72bcd354a597d",
+		"versions": [
+			"circleplus"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "maimaiでらっくす CiRCLE PLUS",
+			"inGameID": 12009
+		},
+		"difficulty": "DX Master",
+		"id": "C1a23ab72bd156688f6c",
+		"isPrimary": true,
+		"legacyChartID": "fc987a0a981233a1f782598048f1f516e7c73e5a",
+		"level": "13+",
+		"levelNum": 13.6,
+		"songID": "S1a23ab72bcd354a597d",
+		"versions": [
+			"circleplus"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "maimaiでらっくす CiRCLE PLUS",
+			"inGameID": 12010
+		},
+		"difficulty": "DX Advanced",
+		"id": "C1a23ab72bd8b52a9e05",
+		"isPrimary": true,
+		"legacyChartID": "466d1f9e3720c2905df7564fb46251ef1b7410cc",
+		"level": "7",
+		"levelNum": 7,
+		"songID": "S1a23ab72bd5dec9aff3",
+		"versions": [
+			"circleplus"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "maimaiでらっくす CiRCLE PLUS",
+			"inGameID": 12010
+		},
+		"difficulty": "DX Basic",
+		"id": "C1a23ab72bd763a8f7f5",
+		"isPrimary": true,
+		"legacyChartID": "714aa4025076a25e27960a910955d15c7c7dd27c",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a23ab72bd5dec9aff3",
+		"versions": [
+			"circleplus"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "maimaiでらっくす CiRCLE PLUS",
+			"inGameID": 12010
+		},
+		"difficulty": "DX Expert",
+		"id": "C1a23ab72bd91a8ee9c7",
+		"isPrimary": true,
+		"legacyChartID": "38b4a68ba5daea388e2449c470901d3a281c30da",
+		"level": "10+",
+		"levelNum": 10.6,
+		"songID": "S1a23ab72bd5dec9aff3",
+		"versions": [
+			"circleplus"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "maimaiでらっくす CiRCLE PLUS",
+			"inGameID": 12010
+		},
+		"difficulty": "DX Master",
+		"id": "C1a23ab72bdaa7e93162",
+		"isPrimary": true,
+		"legacyChartID": "eb1a65e66000621f055db0753f72b1c2bec0e43b",
+		"level": "13",
+		"levelNum": 13.3,
+		"songID": "S1a23ab72bd5dec9aff3",
+		"versions": [
+			"circleplus"
+		]
 	}
 ]
