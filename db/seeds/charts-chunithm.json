@@ -5451,7 +5451,10 @@
 					"level": "14",
 					"levelNum": 14
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "14",
+					"levelNum": 14
+				},
 				"mate-omni": {
 					"level": "14",
 					"levelNum": 14
@@ -5477,6 +5480,7 @@
 		"songID": "S19d35e0b94a5dc34dcc",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -139302,6 +139306,24 @@
 	},
 	{
 		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 8334,
+			"levelHistory": null
+		},
+		"difficulty": "両☆3",
+		"id": "C1a2613e48d46e678654",
+		"isPrimary": true,
+		"legacyChartID": "64f72dcfaef51677d1f195c52b89b69819775857",
+		"level": "",
+		"levelNum": 0,
+		"songID": "S19d35e0badfe6439269",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
 			"displayVersion": "CHUNITHM SUN PLUS",
 			"inGameID": 8263,
 			"levelHistory": null
@@ -182196,8 +182218,8 @@
 		"levelNum": 13.7,
 		"songID": "S19d35e0bb6ae2417c00",
 		"versions": [
-			"mate-intl",
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -185006,7 +185028,10 @@
 					"level": "14",
 					"levelNum": 14.4
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "14",
+					"levelNum": 14.4
+				},
 				"mate-omni": {
 					"level": "14",
 					"levelNum": 14.4
@@ -185032,6 +185057,7 @@
 		"songID": "S19d35e0bb7291a08855",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -200751,6 +200777,24 @@
 			"xversex-omni",
 			"mate",
 			"mate-intl",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 8335,
+			"levelHistory": null
+		},
+		"difficulty": "両☆5",
+		"id": "C1a2613e48d67d557922",
+		"isPrimary": true,
+		"legacyChartID": "fe54945a5f987e046e4dbf0e3a5257b33f136e85",
+		"level": "",
+		"levelNum": 0,
+		"songID": "S19d35e0bba7671a3ba0",
+		"versions": [
+			"mate",
 			"mate-omni"
 		]
 	},
@@ -418820,6 +418864,44 @@
 	},
 	{
 		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 2175,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "14+",
+					"levelNum": 14.5
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ULTIMA",
+		"id": "C1a2613e48c1c74f9849",
+		"isPrimary": true,
+		"legacyChartID": "d8ce6f949b19a6ecf676e46c37b34bb555bfbc7b",
+		"level": "14+",
+		"levelNum": 14.5,
+		"songID": "S19d35e0c1b3c5aa9bac",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
 			"displayVersion": "CHUNITHM LUMINOUS",
 			"inGameID": 8275,
 			"levelHistory": null
@@ -614373,6 +614455,24 @@
 	},
 	{
 		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 8333,
+			"levelHistory": null
+		},
+		"difficulty": "両☆2",
+		"id": "C1a2613e48d4d2f0f41c",
+		"isPrimary": true,
+		"legacyChartID": "7167a0d9ac5b8bfe89b739a14c60e5e7f4a2f818",
+		"level": "",
+		"levelNum": 0,
+		"songID": "S19d35e0c45591c0128f",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
 			"displayVersion": "CHUNITHM X-VERSE",
 			"inGameID": 2849,
 			"levelHistory": {
@@ -653234,7 +653334,10 @@
 					"level": "6",
 					"levelNum": 6
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "6",
+					"levelNum": 6
+				},
 				"mate-omni": {
 					"level": "6",
 					"levelNum": 6
@@ -653260,6 +653363,7 @@
 		"songID": "S1a15f2ae2bc9fc75f0e",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -653272,7 +653376,10 @@
 					"level": "3",
 					"levelNum": 3
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "3",
+					"levelNum": 3
+				},
 				"mate-omni": {
 					"level": "3",
 					"levelNum": 3
@@ -653298,6 +653405,7 @@
 		"songID": "S1a15f2ae2bc9fc75f0e",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -653310,7 +653418,10 @@
 					"level": "9",
 					"levelNum": 9
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "9",
+					"levelNum": 9
+				},
 				"mate-omni": {
 					"level": "9",
 					"levelNum": 9
@@ -653336,6 +653447,7 @@
 		"songID": "S1a15f2ae2bc9fc75f0e",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -653348,7 +653460,10 @@
 					"level": "13",
 					"levelNum": 13
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "13",
+					"levelNum": 13
+				},
 				"mate-omni": {
 					"level": "13",
 					"levelNum": 13
@@ -653374,6 +653489,7 @@
 		"songID": "S1a15f2ae2bc9fc75f0e",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -653386,7 +653502,10 @@
 					"level": "7",
 					"levelNum": 7
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "7",
+					"levelNum": 7
+				},
 				"mate-omni": {
 					"level": "7",
 					"levelNum": 7
@@ -653412,6 +653531,7 @@
 		"songID": "S1a15f2ae2bfda2172af",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -653424,7 +653544,10 @@
 					"level": "3",
 					"levelNum": 3
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "3",
+					"levelNum": 3
+				},
 				"mate-omni": {
 					"level": "3",
 					"levelNum": 3
@@ -653450,6 +653573,7 @@
 		"songID": "S1a15f2ae2bfda2172af",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -653462,7 +653586,10 @@
 					"level": "9+",
 					"levelNum": 9.5
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "9+",
+					"levelNum": 9.5
+				},
 				"mate-omni": {
 					"level": "9+",
 					"levelNum": 9.5
@@ -653488,6 +653615,7 @@
 		"songID": "S1a15f2ae2bfda2172af",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -653500,7 +653628,10 @@
 					"level": "13+",
 					"levelNum": 13.7
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "13+",
+					"levelNum": 13.7
+				},
 				"mate-omni": {
 					"level": "13+",
 					"levelNum": 13.7
@@ -653526,6 +653657,7 @@
 		"songID": "S1a15f2ae2bfda2172af",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -653538,7 +653670,10 @@
 					"level": "6",
 					"levelNum": 6
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "6",
+					"levelNum": 6
+				},
 				"mate-omni": {
 					"level": "6",
 					"levelNum": 6
@@ -653564,6 +653699,7 @@
 		"songID": "S1a15f2ae2c005d37a7e",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -653576,7 +653712,10 @@
 					"level": "3",
 					"levelNum": 3
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "3",
+					"levelNum": 3
+				},
 				"mate-omni": {
 					"level": "3",
 					"levelNum": 3
@@ -653602,6 +653741,7 @@
 		"songID": "S1a15f2ae2c005d37a7e",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -653614,7 +653754,10 @@
 					"level": "10",
 					"levelNum": 10.2
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "10",
+					"levelNum": 10.2
+				},
 				"mate-omni": {
 					"level": "10",
 					"levelNum": 10.2
@@ -653640,6 +653783,7 @@
 		"songID": "S1a15f2ae2c005d37a7e",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -653652,7 +653796,10 @@
 					"level": "12+",
 					"levelNum": 12.6
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "12+",
+					"levelNum": 12.6
+				},
 				"mate-omni": {
 					"level": "12+",
 					"levelNum": 12.6
@@ -653678,6 +653825,7 @@
 		"songID": "S1a15f2ae2c005d37a7e",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -653690,7 +653838,10 @@
 					"level": "8+",
 					"levelNum": 8.5
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "8+",
+					"levelNum": 8.5
+				},
 				"mate-omni": {
 					"level": "8+",
 					"levelNum": 8.5
@@ -653716,6 +653867,7 @@
 		"songID": "S1a15f2ae2c1487d6dca",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -653728,7 +653880,10 @@
 					"level": "5",
 					"levelNum": 5
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "5",
+					"levelNum": 5
+				},
 				"mate-omni": {
 					"level": "5",
 					"levelNum": 5
@@ -653754,6 +653909,7 @@
 		"songID": "S1a15f2ae2c1487d6dca",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -653766,7 +653922,10 @@
 					"level": "13+",
 					"levelNum": 13.7
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "13+",
+					"levelNum": 13.7
+				},
 				"mate-omni": {
 					"level": "13+",
 					"levelNum": 13.7
@@ -653792,6 +653951,7 @@
 		"songID": "S1a15f2ae2c1487d6dca",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -653804,7 +653964,10 @@
 					"level": "15",
 					"levelNum": 15
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "15",
+					"levelNum": 15
+				},
 				"mate-omni": {
 					"level": "15",
 					"levelNum": 15
@@ -653830,6 +653993,7 @@
 		"songID": "S1a15f2ae2c1487d6dca",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -653994,7 +654158,10 @@
 					"level": "5",
 					"levelNum": 5
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "5",
+					"levelNum": 5
+				},
 				"mate-omni": {
 					"level": "5",
 					"levelNum": 5
@@ -654020,6 +654187,7 @@
 		"songID": "S1a15f2ae2ca03c01e48",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -654032,7 +654200,10 @@
 					"level": "2",
 					"levelNum": 2
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "2",
+					"levelNum": 2
+				},
 				"mate-omni": {
 					"level": "2",
 					"levelNum": 2
@@ -654058,6 +654229,7 @@
 		"songID": "S1a15f2ae2ca03c01e48",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -654070,7 +654242,10 @@
 					"level": "9+",
 					"levelNum": 9.5
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "9+",
+					"levelNum": 9.5
+				},
 				"mate-omni": {
 					"level": "9+",
 					"levelNum": 9.5
@@ -654096,6 +654271,7 @@
 		"songID": "S1a15f2ae2ca03c01e48",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -654108,7 +654284,10 @@
 					"level": "13",
 					"levelNum": 13
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "13",
+					"levelNum": 13
+				},
 				"mate-omni": {
 					"level": "13",
 					"levelNum": 13
@@ -654134,6 +654313,7 @@
 		"songID": "S1a15f2ae2ca03c01e48",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -654146,7 +654326,10 @@
 					"level": "5",
 					"levelNum": 5
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "5",
+					"levelNum": 5
+				},
 				"mate-omni": {
 					"level": "5",
 					"levelNum": 5
@@ -654172,6 +654355,7 @@
 		"songID": "S1a15f2ae2cc94edcb6e",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -654184,7 +654368,10 @@
 					"level": "2",
 					"levelNum": 2
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "2",
+					"levelNum": 2
+				},
 				"mate-omni": {
 					"level": "2",
 					"levelNum": 2
@@ -654210,6 +654397,7 @@
 		"songID": "S1a15f2ae2cc94edcb6e",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -654222,7 +654410,10 @@
 					"level": "10",
 					"levelNum": 10.2
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "10",
+					"levelNum": 10.2
+				},
 				"mate-omni": {
 					"level": "10",
 					"levelNum": 10.2
@@ -654248,6 +654439,7 @@
 		"songID": "S1a15f2ae2cc94edcb6e",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -654260,7 +654452,10 @@
 					"level": "12",
 					"levelNum": 12.3
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "12",
+					"levelNum": 12.3
+				},
 				"mate-omni": {
 					"level": "12",
 					"levelNum": 12.3
@@ -654286,6 +654481,7 @@
 		"songID": "S1a15f2ae2cc94edcb6e",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -654298,7 +654494,10 @@
 					"level": "8",
 					"levelNum": 8
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "8",
+					"levelNum": 8
+				},
 				"mate-omni": {
 					"level": "8",
 					"levelNum": 8
@@ -654324,6 +654523,7 @@
 		"songID": "S1a15f2ae2cf12c31eb3",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -654336,7 +654536,10 @@
 					"level": "3",
 					"levelNum": 3
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "3",
+					"levelNum": 3
+				},
 				"mate-omni": {
 					"level": "3",
 					"levelNum": 3
@@ -654362,6 +654565,7 @@
 		"songID": "S1a15f2ae2cf12c31eb3",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -654374,7 +654578,10 @@
 					"level": "11",
 					"levelNum": 11.3
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "11",
+					"levelNum": 11.3
+				},
 				"mate-omni": {
 					"level": "11",
 					"levelNum": 11.3
@@ -654400,6 +654607,7 @@
 		"songID": "S1a15f2ae2cf12c31eb3",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -654412,7 +654620,10 @@
 					"level": "14+",
 					"levelNum": 14.8
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
 				"mate-omni": {
 					"level": "14+",
 					"levelNum": 14.8
@@ -654438,6 +654649,7 @@
 		"songID": "S1a15f2ae2cf12c31eb3",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -654450,7 +654662,10 @@
 					"level": "7+",
 					"levelNum": 7.5
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "7+",
+					"levelNum": 7.5
+				},
 				"mate-omni": {
 					"level": "7+",
 					"levelNum": 7.5
@@ -654476,6 +654691,7 @@
 		"songID": "S1a15f2ae2d17ca1cf70",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -654488,7 +654704,10 @@
 					"level": "3",
 					"levelNum": 3
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "3",
+					"levelNum": 3
+				},
 				"mate-omni": {
 					"level": "3",
 					"levelNum": 3
@@ -654514,6 +654733,7 @@
 		"songID": "S1a15f2ae2d17ca1cf70",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -654526,7 +654746,10 @@
 					"level": "13+",
 					"levelNum": 13.7
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "13+",
+					"levelNum": 13.7
+				},
 				"mate-omni": {
 					"level": "13+",
 					"levelNum": 13.7
@@ -654552,6 +654775,7 @@
 		"songID": "S1a15f2ae2d17ca1cf70",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -654564,7 +654788,10 @@
 					"level": "15",
 					"levelNum": 15
 				},
-				"mate-intl": null,
+				"mate-intl": {
+					"level": "15",
+					"levelNum": 15
+				},
 				"mate-omni": {
 					"level": "15",
 					"levelNum": 15
@@ -654590,6 +654817,7 @@
 		"songID": "S1a15f2ae2d17ca1cf70",
 		"versions": [
 			"mate",
+			"mate-intl",
 			"mate-omni"
 		]
 	},
@@ -657508,6 +657736,3860 @@
 		"level": "13",
 		"levelNum": 13.4,
 		"songID": "S1a15f2ae2eefaca4ade",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3052,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "6",
+					"levelNum": 6
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48ba3ef16477",
+		"isPrimary": true,
+		"legacyChartID": "d8e4c2059b96cda6c7f59000bdf600ccdf8500a9",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S1a2613e48baa58c7ad1",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3052,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "3",
+					"levelNum": 3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48ba3c9d4fea",
+		"isPrimary": true,
+		"legacyChartID": "61e3c3216a67335564e5a989dc63f2a7f84e8271",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a2613e48baa58c7ad1",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3052,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "9",
+					"levelNum": 9
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48ba560f64b6",
+		"isPrimary": true,
+		"legacyChartID": "45389a00e65e4a7c3ec2379064a629e08c1d8d2b",
+		"level": "9",
+		"levelNum": 9,
+		"songID": "S1a2613e48baa58c7ad1",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3052,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "13",
+					"levelNum": 13.1
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48bad1418a7a",
+		"isPrimary": true,
+		"legacyChartID": "1bd8c9a4fc543f8211bf57a3ebb6d147755405ad",
+		"level": "13",
+		"levelNum": 13.1,
+		"songID": "S1a2613e48baa58c7ad1",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3054,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "6",
+					"levelNum": 6
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48bce59ba0fb",
+		"isPrimary": true,
+		"legacyChartID": "1169752fd952826bf7435c3e4bc94df3ebde08ee",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S1a2613e48bc8ffaa42a",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3054,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "3",
+					"levelNum": 3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48bcfaf3cf00",
+		"isPrimary": true,
+		"legacyChartID": "2c3ecd8ea49836ed084db0c5dc005a73c438d951",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a2613e48bc8ffaa42a",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3054,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "9+",
+					"levelNum": 9.5
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48bc2030f6bf",
+		"isPrimary": true,
+		"legacyChartID": "f92b45f146d6a568e0b6a7591ffd68601fc2889c",
+		"level": "9+",
+		"levelNum": 9.5,
+		"songID": "S1a2613e48bc8ffaa42a",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3054,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "13",
+					"levelNum": 13
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48bc56a9051f",
+		"isPrimary": true,
+		"legacyChartID": "a2133bc4b2f70ddedb4782ed867088c9446e4cd7",
+		"level": "13",
+		"levelNum": 13,
+		"songID": "S1a2613e48bc8ffaa42a",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3055,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "7",
+					"levelNum": 7
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48bdae5f3a77",
+		"isPrimary": true,
+		"legacyChartID": "1460e3c42d747d4dce29ff856fe771891371db78",
+		"level": "7",
+		"levelNum": 7,
+		"songID": "S1a2613e48bdc0f920ef",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3055,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "4",
+					"levelNum": 4
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48bd1be267bf",
+		"isPrimary": true,
+		"legacyChartID": "855fcf46f7edec1131ad38f942ee1f7705b312cb",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a2613e48bdc0f920ef",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3055,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "12+",
+					"levelNum": 12.5
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48bdc1bae3a6",
+		"isPrimary": true,
+		"legacyChartID": "bb273e9c63ac146dc69668ea5f4e954d0d7fd3f0",
+		"level": "12+",
+		"levelNum": 12.5,
+		"songID": "S1a2613e48bdc0f920ef",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3055,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "15",
+					"levelNum": 15.1
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48bdfc7777b0",
+		"isPrimary": true,
+		"legacyChartID": "1e785923a75cd2eb119fd3ed406e9ece08145a43",
+		"level": "15",
+		"levelNum": 15.1,
+		"songID": "S1a2613e48bdc0f920ef",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3062,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "8+",
+					"levelNum": 8.5
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48be08135556",
+		"isPrimary": true,
+		"legacyChartID": "c4e10ee73429c63bf37b92b97aa84d9a9fa4de4f",
+		"level": "8+",
+		"levelNum": 8.5,
+		"songID": "S1a2613e48beeb0ef562",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3062,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "4",
+					"levelNum": 4
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48be27526920",
+		"isPrimary": true,
+		"legacyChartID": "a2261339e4df33803580c1e9292b850a4eb1c135",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a2613e48beeb0ef562",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3062,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "11",
+					"levelNum": 11.3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48be7ef8c6e9",
+		"isPrimary": true,
+		"legacyChartID": "85dbf8d1fa3d79740f9eb5b8492281e46ab9635d",
+		"level": "11",
+		"levelNum": 11.3,
+		"songID": "S1a2613e48beeb0ef562",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3062,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "14+",
+					"levelNum": 14.7
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48bebae19d0b",
+		"isPrimary": true,
+		"legacyChartID": "f29242e5453b182d30014f4b4cfcd4b07f004192",
+		"level": "14+",
+		"levelNum": 14.7,
+		"songID": "S1a2613e48beeb0ef562",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3064,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "7",
+					"levelNum": 7
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48bffa3fc20b",
+		"isPrimary": true,
+		"legacyChartID": "09f7457f29577efa03f0bc60f6baaf7144440057",
+		"level": "7",
+		"levelNum": 7,
+		"songID": "S1a2613e48bf79f2c13a",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3064,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "3",
+					"levelNum": 3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48bf8b91de3d",
+		"isPrimary": true,
+		"legacyChartID": "f120f66c7d9e54622cc013af879331abb0d82f86",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a2613e48bf79f2c13a",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3064,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "11+",
+					"levelNum": 11.9
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48bf911cd485",
+		"isPrimary": true,
+		"legacyChartID": "bffa9b0e879d483612e9cf68cca8386540186e25",
+		"level": "11+",
+		"levelNum": 11.9,
+		"songID": "S1a2613e48bf79f2c13a",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3064,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "14",
+					"levelNum": 14.1
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48bfa4fd5b14",
+		"isPrimary": true,
+		"legacyChartID": "16cd64021e690f8a580e3706f1f0c38b9cc2cda5",
+		"level": "14",
+		"levelNum": 14.1,
+		"songID": "S1a2613e48bf79f2c13a",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3065,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "6",
+					"levelNum": 6
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48c219d7ad15",
+		"isPrimary": true,
+		"legacyChartID": "d34661595beb5ed970f2d1cbf8b182e1c05ab1e5",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S1a2613e48c23487081b",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3065,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "3",
+					"levelNum": 3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48c27936fdb2",
+		"isPrimary": true,
+		"legacyChartID": "0d356c448650f62f156829f43a56236a7711ccb9",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a2613e48c23487081b",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3065,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "10",
+					"levelNum": 10.2
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48c28288431e",
+		"isPrimary": true,
+		"legacyChartID": "61a6766a7e2626f88e5ab983770cdffc4c0c0c53",
+		"level": "10",
+		"levelNum": 10.2,
+		"songID": "S1a2613e48c23487081b",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3065,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "13",
+					"levelNum": 13.1
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48c25686cac7",
+		"isPrimary": true,
+		"legacyChartID": "a865e5c55bdec3279ff33540dd5c02140e5efa6e",
+		"level": "13",
+		"levelNum": 13.1,
+		"songID": "S1a2613e48c23487081b",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3066,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "6",
+					"levelNum": 6
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48c48190962e",
+		"isPrimary": true,
+		"legacyChartID": "1d5238df66eed3cdd810b5079736886bcc9844e3",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S1a2613e48c4b9ae7fe4",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3066,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "3",
+					"levelNum": 3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48c459909aab",
+		"isPrimary": true,
+		"legacyChartID": "e91ea0172e99709d752f0b4fdeeb7284e4891ef8",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a2613e48c4b9ae7fe4",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3066,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "9",
+					"levelNum": 9
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48c4c961d405",
+		"isPrimary": true,
+		"legacyChartID": "a39499bb10a589d0f88b4f1a96b74d7887d1d08b",
+		"level": "9",
+		"levelNum": 9,
+		"songID": "S1a2613e48c4b9ae7fe4",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3066,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "13",
+					"levelNum": 13.3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48c40ae2cfc2",
+		"isPrimary": true,
+		"legacyChartID": "352d820eb89728626d227c9ffaa0033af04bd365",
+		"level": "13",
+		"levelNum": 13.3,
+		"songID": "S1a2613e48c4b9ae7fe4",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3067,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "6",
+					"levelNum": 6
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48c5a76a7ed9",
+		"isPrimary": true,
+		"legacyChartID": "1e0b4bac9b7aa1d16dfaea426be5b0d57b4724f4",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S1a2613e48c573b44a91",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3067,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "2",
+					"levelNum": 2
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48c53d2e960c",
+		"isPrimary": true,
+		"legacyChartID": "3b2e24fc38ee4907e96205bbd72b1376ed2676dc",
+		"level": "2",
+		"levelNum": 2,
+		"songID": "S1a2613e48c573b44a91",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3067,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "10",
+					"levelNum": 10
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48c530a1e332",
+		"isPrimary": true,
+		"legacyChartID": "861c2e0936948aaf23425131966f32e72de327cc",
+		"level": "10",
+		"levelNum": 10,
+		"songID": "S1a2613e48c573b44a91",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3067,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "13+",
+					"levelNum": 13.9
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48c5c7919726",
+		"isPrimary": true,
+		"legacyChartID": "d2de7812d284ebba7d357e6fbd435ce0ec91de64",
+		"level": "13+",
+		"levelNum": 13.9,
+		"songID": "S1a2613e48c573b44a91",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3068,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "6",
+					"levelNum": 6
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48c6c797d19e",
+		"isPrimary": true,
+		"legacyChartID": "a5651432dc7a930298572d5b724969687e70a311",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S1a2613e48c6ef3f54a3",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3068,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "3",
+					"levelNum": 3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48c6bda48f8e",
+		"isPrimary": true,
+		"legacyChartID": "bae5b1b09bc02fee259e68950337500b42467713",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a2613e48c6ef3f54a3",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3068,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "10+",
+					"levelNum": 10.8
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48c6125ccbf5",
+		"isPrimary": true,
+		"legacyChartID": "98019af75f08d8aa57ecb73c3f3701ce22f8aad4",
+		"level": "10+",
+		"levelNum": 10.8,
+		"songID": "S1a2613e48c6ef3f54a3",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3068,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "14",
+					"levelNum": 14.1
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48c661faa76a",
+		"isPrimary": true,
+		"legacyChartID": "46f21d566e07cf84bab4f615e2e6aaf016c025cb",
+		"level": "14",
+		"levelNum": 14.1,
+		"songID": "S1a2613e48c6ef3f54a3",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3069,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": {
+					"level": "11",
+					"levelNum": 11
+				},
+				"mate-omni": {
+					"level": "11",
+					"levelNum": 11
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48c88efec63e",
+		"isPrimary": true,
+		"legacyChartID": "7c34b752ce4e8bbbe52223083739f63a3e9ec742",
+		"level": "11",
+		"levelNum": 11,
+		"songID": "S1a2613e48c862d4f6df",
+		"versions": [
+			"mate",
+			"mate-intl",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3069,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": {
+					"level": "4",
+					"levelNum": 4
+				},
+				"mate-omni": {
+					"level": "4",
+					"levelNum": 4
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48c8b1dc8eae",
+		"isPrimary": true,
+		"legacyChartID": "5d477a5411bacdcb7a69e5b9c72836c544b53989",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a2613e48c862d4f6df",
+		"versions": [
+			"mate",
+			"mate-intl",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3069,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": {
+					"level": "13+",
+					"levelNum": 13.5
+				},
+				"mate-omni": {
+					"level": "13+",
+					"levelNum": 13.5
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48c842436e31",
+		"isPrimary": true,
+		"legacyChartID": "c3de9af67549c810ebe859b6248e15fa06a09c89",
+		"level": "13+",
+		"levelNum": 13.5,
+		"songID": "S1a2613e48c862d4f6df",
+		"versions": [
+			"mate",
+			"mate-intl",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3069,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": {
+					"level": "15",
+					"levelNum": 15.2
+				},
+				"mate-omni": {
+					"level": "15",
+					"levelNum": 15.2
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48c8ccf6fa45",
+		"isPrimary": true,
+		"legacyChartID": "62cbbfa8e77ab36c1254800337d49e43f9812196",
+		"level": "15",
+		"levelNum": 15.2,
+		"songID": "S1a2613e48c862d4f6df",
+		"versions": [
+			"mate",
+			"mate-intl",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3070,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "6",
+					"levelNum": 6
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48caf6c06637",
+		"isPrimary": true,
+		"legacyChartID": "68fc88575e0c156bed9becdf1d05bd78480705c5",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S1a2613e48c93f45e2d5",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3070,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "3",
+					"levelNum": 3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48ca44cce53c",
+		"isPrimary": true,
+		"legacyChartID": "0913b72d91504f34847b2946faceec5517bb07e6",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a2613e48c93f45e2d5",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3070,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "9",
+					"levelNum": 9
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48ca96d14b1b",
+		"isPrimary": true,
+		"legacyChartID": "32a03f87c3b4f54e6e3d322a257db7a6a61f7180",
+		"level": "9",
+		"levelNum": 9,
+		"songID": "S1a2613e48c93f45e2d5",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3070,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "13",
+					"levelNum": 13
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48ca2f59e872",
+		"isPrimary": true,
+		"legacyChartID": "23fec8ee02bd6eba892fa68389b7506801787f56",
+		"level": "13",
+		"levelNum": 13,
+		"songID": "S1a2613e48c93f45e2d5",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3071,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "8",
+					"levelNum": 8
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48ca8b87d8d6",
+		"isPrimary": true,
+		"legacyChartID": "0a5e905ab80337b56c82427d4829c499bbc34344",
+		"level": "8",
+		"levelNum": 8,
+		"songID": "S1a2613e48ca8748d546",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3071,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "4",
+					"levelNum": 4
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48caa45f36fb",
+		"isPrimary": true,
+		"legacyChartID": "a13dcaf736401296ead3e8c2a3076e728bb473f7",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a2613e48ca8748d546",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3071,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "12+",
+					"levelNum": 12.5
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48ca53cdd715",
+		"isPrimary": true,
+		"legacyChartID": "023890ac49a545bb64a30f1ac287f314ee882d9e",
+		"level": "12+",
+		"levelNum": 12.5,
+		"songID": "S1a2613e48ca8748d546",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3071,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "14",
+					"levelNum": 14.4
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48ca2b08b797",
+		"isPrimary": true,
+		"legacyChartID": "491469f42c85c4317805604ee2b751b446e1ae10",
+		"level": "14",
+		"levelNum": 14.4,
+		"songID": "S1a2613e48ca8748d546",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3072,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "5",
+					"levelNum": 5
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48cb72013dce",
+		"isPrimary": true,
+		"legacyChartID": "b027c562616750a46318e97da4b0b369886169c5",
+		"level": "5",
+		"levelNum": 5,
+		"songID": "S1a2613e48cb46aab480",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3072,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "3",
+					"levelNum": 3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48cb72374ecb",
+		"isPrimary": true,
+		"legacyChartID": "8986a42ace8790b8fac82a5f88721fb5ed5ce273",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a2613e48cb46aab480",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3072,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "10+",
+					"levelNum": 10.7
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48cb689fcb37",
+		"isPrimary": true,
+		"legacyChartID": "0badfdb467abec0c60a164884d404f2701ffede1",
+		"level": "10+",
+		"levelNum": 10.7,
+		"songID": "S1a2613e48cb46aab480",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3072,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "14",
+					"levelNum": 14.2
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48cb29199468",
+		"isPrimary": true,
+		"legacyChartID": "d9fb86bd8c0d9e31e1e5fb99a587cbe7090e6405",
+		"level": "14",
+		"levelNum": 14.2,
+		"songID": "S1a2613e48cb46aab480",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3073,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "7",
+					"levelNum": 7
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48cc57ced3f5",
+		"isPrimary": true,
+		"legacyChartID": "60dcd75a3b799bdcbb91a63a5b775cd9c600920e",
+		"level": "7",
+		"levelNum": 7,
+		"songID": "S1a2613e48ccae6f4125",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3073,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "3",
+					"levelNum": 3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48cc3aca22b0",
+		"isPrimary": true,
+		"legacyChartID": "17662d377ffb2b1d192bc99d892baf08a4774f7c",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a2613e48ccae6f4125",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3073,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "13",
+					"levelNum": 13.3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48cc3fd25275",
+		"isPrimary": true,
+		"legacyChartID": "b24352a1024c9ddae69f200f906990330b67b708",
+		"level": "13",
+		"levelNum": 13.3,
+		"songID": "S1a2613e48ccae6f4125",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3073,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "15",
+					"levelNum": 15
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48cd9564219b",
+		"isPrimary": true,
+		"legacyChartID": "682900eb72d2d3254c11145c3ae7e342d0bb1be0",
+		"level": "15",
+		"levelNum": 15,
+		"songID": "S1a2613e48ccae6f4125",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3074,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "8",
+					"levelNum": 8
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48cdf49ea5be",
+		"isPrimary": true,
+		"legacyChartID": "35d0c57f94423983da0b6824de4116b42fcc15f0",
+		"level": "8",
+		"levelNum": 8,
+		"songID": "S1a2613e48cd5c36e0ab",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3074,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "4",
+					"levelNum": 4
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48cdcda534bb",
+		"isPrimary": true,
+		"legacyChartID": "6357f64aa4ae8649b4705e80a7b351a79c31a184",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a2613e48cd5c36e0ab",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3074,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "13+",
+					"levelNum": 13.6
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48cd5136231e",
+		"isPrimary": true,
+		"legacyChartID": "db69138257aa56e1c067c0a89305850ba2c3ee8b",
+		"level": "13+",
+		"levelNum": 13.6,
+		"songID": "S1a2613e48cd5c36e0ab",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3074,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "14+",
+					"levelNum": 14.9
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48cd67695f18",
+		"isPrimary": true,
+		"legacyChartID": "fb40b0adf456785f79485d0e88002f30a7350692",
+		"level": "14+",
+		"levelNum": 14.9,
+		"songID": "S1a2613e48cd5c36e0ab",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3075,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "7",
+					"levelNum": 7
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48ce99c5085d",
+		"isPrimary": true,
+		"legacyChartID": "51e09fcf3102985685c5d9c9596a4d1893329329",
+		"level": "7",
+		"levelNum": 7,
+		"songID": "S1a2613e48ce064321bc",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3075,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "3",
+					"levelNum": 3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48ce6c2354ff",
+		"isPrimary": true,
+		"legacyChartID": "12adc815a6563ce3ee15efa82e2f652baaea806c",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a2613e48ce064321bc",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3075,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "11",
+					"levelNum": 11.3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48ce86971ff8",
+		"isPrimary": true,
+		"legacyChartID": "b64756291743326fb560dd33c1f3b041dac43932",
+		"level": "11",
+		"levelNum": 11.3,
+		"songID": "S1a2613e48ce064321bc",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3075,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "14",
+					"levelNum": 14.2
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48cee4d841a3",
+		"isPrimary": true,
+		"legacyChartID": "4ea9bc903276bba42fccfc4693d15a2090890f97",
+		"level": "14",
+		"levelNum": 14.2,
+		"songID": "S1a2613e48ce064321bc",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3018,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "7+",
+					"levelNum": 7.5
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48d013b0ec72",
+		"isPrimary": true,
+		"legacyChartID": "c7a16cde543ee50c399046fec9992ba8d0999908",
+		"level": "7+",
+		"levelNum": 7.5,
+		"songID": "S1a2613e48d084191f23",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3018,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "4",
+					"levelNum": 4
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48d0475a3ad2",
+		"isPrimary": true,
+		"legacyChartID": "70cf3b1c43ba2e164e479d695bdbc5f74efd2560",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a2613e48d084191f23",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3018,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "13+",
+					"levelNum": 13.8
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48d0d18700a1",
+		"isPrimary": true,
+		"legacyChartID": "cfa319fdf5c0e97963c649f75807bfc9ee600c4a",
+		"level": "13+",
+		"levelNum": 13.8,
+		"songID": "S1a2613e48d084191f23",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3018,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "15",
+					"levelNum": 15.3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48d0b68c25d8",
+		"isPrimary": true,
+		"legacyChartID": "19fd6ec1a4228dc140dee8b6709be170c679cba8",
+		"level": "15",
+		"levelNum": 15.3,
+		"songID": "S1a2613e48d084191f23",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3076,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "7",
+					"levelNum": 7
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48d1e22254a3",
+		"isPrimary": true,
+		"legacyChartID": "201eb1771e49e7bfed10a4333040ed0c7e10513a",
+		"level": "7",
+		"levelNum": 7,
+		"songID": "S1a2613e48d1c28b9ccd",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3076,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "3",
+					"levelNum": 3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48d1de443764",
+		"isPrimary": true,
+		"legacyChartID": "89cdd634190004abe002d68d4cf9397c7d94dd50",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a2613e48d1c28b9ccd",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3076,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "13+",
+					"levelNum": 13.9
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48d1634c1813",
+		"isPrimary": true,
+		"legacyChartID": "d3d37edbec938a9cdedf7fb848ea60806adadcd1",
+		"level": "13+",
+		"levelNum": 13.9,
+		"songID": "S1a2613e48d1c28b9ccd",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3076,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "15",
+					"levelNum": 15.1
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48d1f577ac3d",
+		"isPrimary": true,
+		"legacyChartID": "a4a443d2449e262e7085a3c5fad752598567e1a4",
+		"level": "15",
+		"levelNum": 15.1,
+		"songID": "S1a2613e48d1c28b9ccd",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3077,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "9",
+					"levelNum": 9
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48d2e2a329f7",
+		"isPrimary": true,
+		"legacyChartID": "4bff6fe63e925dd9c3e3a4be05b39cd03e03ee3d",
+		"level": "9",
+		"levelNum": 9,
+		"songID": "S1a2613e48d2a7177777",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3077,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "5",
+					"levelNum": 5
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48d26296c342",
+		"isPrimary": true,
+		"legacyChartID": "c329ee9dc576651756d5a2319681ccd4db9f26c6",
+		"level": "5",
+		"levelNum": 5,
+		"songID": "S1a2613e48d2a7177777",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3077,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "14",
+					"levelNum": 14.2
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48d2e6e0eb5c",
+		"isPrimary": true,
+		"legacyChartID": "bbff3b4bec59056b60dcea855b7cd96010169808",
+		"level": "14",
+		"levelNum": 14.2,
+		"songID": "S1a2613e48d2a7177777",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3077,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "15",
+					"levelNum": 15.3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48d2007fab01",
+		"isPrimary": true,
+		"legacyChartID": "b9edd92c89f19a10ba60c1464357d69699a0fa7b",
+		"level": "15",
+		"levelNum": 15.3,
+		"songID": "S1a2613e48d2a7177777",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3078,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "4",
+					"levelNum": 4
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48d354cb860b",
+		"isPrimary": true,
+		"legacyChartID": "749c8b6c7b0f97cfd1000d6dc6d46646475f7058",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a2613e48d398ed1528",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3078,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "1",
+					"levelNum": 1
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48d3d93c4b45",
+		"isPrimary": true,
+		"legacyChartID": "722b19dcdc05527abcaa767084ca9efc8ad5d728",
+		"level": "1",
+		"levelNum": 1,
+		"songID": "S1a2613e48d398ed1528",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3078,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "9",
+					"levelNum": 9
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48d3636bceb9",
+		"isPrimary": true,
+		"legacyChartID": "ffc3f284e12959bed70e8c033cbf297ab40369f5",
+		"level": "9",
+		"levelNum": 9,
+		"songID": "S1a2613e48d398ed1528",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3078,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "13",
+					"levelNum": 13
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48d34d3a93bb",
+		"isPrimary": true,
+		"legacyChartID": "6fc035cd208c50495de41efa0476ccdff25c2ee2",
+		"level": "13",
+		"levelNum": 13,
+		"songID": "S1a2613e48d398ed1528",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3078,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "15+",
+					"levelNum": 15.6
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ULTIMA",
+		"id": "C1a2613e48d36e84f09f",
+		"isPrimary": true,
+		"legacyChartID": "d9dfe57a3b51e01156206c4f57503aaa86911cde",
+		"level": "15+",
+		"levelNum": 15.6,
+		"songID": "S1a2613e48d398ed1528",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3080,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "5",
+					"levelNum": 5
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48d765598e0f",
+		"isPrimary": true,
+		"legacyChartID": "ea0db0b588f6ccf307780172bae3f066e19b1e32",
+		"level": "5",
+		"levelNum": 5,
+		"songID": "S1a2613e48d78fc4aba5",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3080,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "2",
+					"levelNum": 2
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48d7c0b82672",
+		"isPrimary": true,
+		"legacyChartID": "c7b1abfb15e464086accebd517e539a8de2165b9",
+		"level": "2",
+		"levelNum": 2,
+		"songID": "S1a2613e48d78fc4aba5",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3080,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "10",
+					"levelNum": 10.2
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48d707dba94f",
+		"isPrimary": true,
+		"legacyChartID": "2b845bdc6822896e37b754733f69f2fc4a51b101",
+		"level": "10",
+		"levelNum": 10.2,
+		"songID": "S1a2613e48d78fc4aba5",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3080,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "13+",
+					"levelNum": 13.6
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48d77be05c51",
+		"isPrimary": true,
+		"legacyChartID": "c931d11440f8467f94960bd5c177e27ab68b2d3d",
+		"level": "13+",
+		"levelNum": 13.6,
+		"songID": "S1a2613e48d78fc4aba5",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3081,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "6",
+					"levelNum": 6
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48d81e08ae82",
+		"isPrimary": true,
+		"legacyChartID": "529cfd5ec220706201e288a5761dda8bc6306c24",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S1a2613e48d8df07f9f0",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3081,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "3",
+					"levelNum": 3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48d83078a539",
+		"isPrimary": true,
+		"legacyChartID": "059dda65256557cce06ff89dc21ae214d39ce2a4",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a2613e48d8df07f9f0",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3081,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "10+",
+					"levelNum": 10.7
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48d808914549",
+		"isPrimary": true,
+		"legacyChartID": "f809bd04ff9b5067e248e8369d1cba5b4d524f38",
+		"level": "10+",
+		"levelNum": 10.7,
+		"songID": "S1a2613e48d8df07f9f0",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3081,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "13+",
+					"levelNum": 13.7
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48d88d2d676b",
+		"isPrimary": true,
+		"legacyChartID": "aafc138eb12b899195baece51f46bafd56a30082",
+		"level": "13+",
+		"levelNum": 13.7,
+		"songID": "S1a2613e48d8df07f9f0",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3082,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "6",
+					"levelNum": 6
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48d9470721d8",
+		"isPrimary": true,
+		"legacyChartID": "1e66a99774b0e09146ec2049215c6bac805b371e",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S1a2613e48d93426b6aa",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3082,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "2",
+					"levelNum": 2
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48d90e752c21",
+		"isPrimary": true,
+		"legacyChartID": "b8607f1a72303c12f0b990ad1cbef5c576abe8e6",
+		"level": "2",
+		"levelNum": 2,
+		"songID": "S1a2613e48d93426b6aa",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3082,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "10",
+					"levelNum": 10.1
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48d979b1f6b1",
+		"isPrimary": true,
+		"legacyChartID": "2b38cf8a96a9e02c59ea158d937af56866612d7a",
+		"level": "10",
+		"levelNum": 10.1,
+		"songID": "S1a2613e48d93426b6aa",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3082,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "13",
+					"levelNum": 13
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48d9d5c0fd08",
+		"isPrimary": true,
+		"legacyChartID": "96386593434878b403cfec6c7a949ca8f47dda6c",
+		"level": "13",
+		"levelNum": 13,
+		"songID": "S1a2613e48d93426b6aa",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3083,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "7+",
+					"levelNum": 7.5
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48daffa0222e",
+		"isPrimary": true,
+		"legacyChartID": "d0336736c4015e69dd3486bce02d3eafc2bf7a42",
+		"level": "7+",
+		"levelNum": 7.5,
+		"songID": "S1a2613e48da80512a4f",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3083,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "4",
+					"levelNum": 4
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48da0be6cc33",
+		"isPrimary": true,
+		"legacyChartID": "53253eecae2878d66260224cbe70510abb12b375",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a2613e48da80512a4f",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3083,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "12",
+					"levelNum": 12.2
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48dac46cb453",
+		"isPrimary": true,
+		"legacyChartID": "0d05304fba1728d6aac090ffb533a8d92f56d9cb",
+		"level": "12",
+		"levelNum": 12.2,
+		"songID": "S1a2613e48da80512a4f",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3083,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "14+",
+					"levelNum": 14.7
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48da5b543734",
+		"isPrimary": true,
+		"legacyChartID": "855d8cf58b2fdcb7c5a8724a5d9c8f08e3a05748",
+		"level": "14+",
+		"levelNum": 14.7,
+		"songID": "S1a2613e48da80512a4f",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3084,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "6",
+					"levelNum": 6
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a2613e48dbfb38bdc6",
+		"isPrimary": true,
+		"legacyChartID": "51afec25eabd8bc57a071aa078ea3ce3e1d14bae",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S1a2613e48dbbab02ea8",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3084,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "3",
+					"levelNum": 3
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a2613e48db140a16c3",
+		"isPrimary": true,
+		"legacyChartID": "83f418af517034ef7e82bf031aeaad525aaf0556",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a2613e48dbbab02ea8",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3084,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "10+",
+					"levelNum": 10.8
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a2613e48db91d4275a",
+		"isPrimary": true,
+		"legacyChartID": "cb72ce361f03d93b9dc1594a35e1f8d6d5c4acb4",
+		"level": "10+",
+		"levelNum": 10.8,
+		"songID": "S1a2613e48dbbab02ea8",
+		"versions": [
+			"mate",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 3084,
+			"levelHistory": {
+				"mate": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"mate-intl": null,
+				"mate-omni": {
+					"level": "14+",
+					"levelNum": 14.8
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a2613e48db6b17533d",
+		"isPrimary": true,
+		"legacyChartID": "ea3586f86676e2418e995db5dde53437f7936826",
+		"level": "14+",
+		"levelNum": 14.8,
+		"songID": "S1a2613e48dbbab02ea8",
 		"versions": [
 			"mate",
 			"mate-omni"
