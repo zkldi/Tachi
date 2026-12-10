@@ -418869,7 +418869,7 @@
 			"levelHistory": {
 				"mate": {
 					"level": "14+",
-					"levelNum": 14.8
+					"levelNum": 14.5
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -625966,6 +625966,174 @@
 	},
 	{
 		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 242,
+			"levelHistory": {
+				"mate": {
+					"level": "11",
+					"levelNum": 11
+				},
+				"mate-intl": {
+					"level": "11",
+					"levelNum": 11
+				},
+				"mate-omni": {
+					"level": "11",
+					"levelNum": 11
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "ADVANCED",
+		"id": "C1a261806881a5bafbe2",
+		"isPrimary": true,
+		"legacyChartID": "9509ea511d0a090e8462d56ad51468ae79b5ac54",
+		"level": "11",
+		"levelNum": 11,
+		"songID": "S19e107c922b5363735b",
+		"versions": [
+			"mate",
+			"mate-intl",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 242,
+			"levelHistory": {
+				"mate": {
+					"level": "5",
+					"levelNum": 5
+				},
+				"mate-intl": {
+					"level": "5",
+					"levelNum": 5
+				},
+				"mate-omni": {
+					"level": "5",
+					"levelNum": 5
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "BASIC",
+		"id": "C1a26180687f23a2e06e",
+		"isPrimary": true,
+		"legacyChartID": "37fcf40b805881ad0737975588e62a46c371b0ad",
+		"level": "5",
+		"levelNum": 5,
+		"songID": "S19e107c922b5363735b",
+		"versions": [
+			"mate",
+			"mate-intl",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 242,
+			"levelHistory": {
+				"mate": {
+					"level": "13+",
+					"levelNum": 13.8
+				},
+				"mate-intl": {
+					"level": "13+",
+					"levelNum": 13.8
+				},
+				"mate-omni": {
+					"level": "13+",
+					"levelNum": 13.8
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a26180688129f76e26",
+		"isPrimary": true,
+		"legacyChartID": "d531d8d7853e74ae1145e1c54fff630eb63ee885",
+		"level": "13+",
+		"levelNum": 13.8,
+		"songID": "S19e107c922b5363735b",
+		"versions": [
+			"mate",
+			"mate-intl",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
+			"displayVersion": "CHUNITHM Mate",
+			"inGameID": 242,
+			"levelHistory": {
+				"mate": {
+					"level": "15+",
+					"levelNum": 15.6
+				},
+				"mate-intl": {
+					"level": "15+",
+					"levelNum": 15.6
+				},
+				"mate-omni": {
+					"level": "15+",
+					"levelNum": 15.6
+				},
+				"paradiselost": null,
+				"verse": null,
+				"verse-intl": null,
+				"verse-omni": null,
+				"xverse": null,
+				"xverse-intl": null,
+				"xverse-omni": null,
+				"xversex": null,
+				"xversex-intl": null,
+				"xversex-omni": null
+			}
+		},
+		"difficulty": "MASTER",
+		"id": "C1a26180688209709d6f",
+		"isPrimary": true,
+		"legacyChartID": "9b20663cfacecf382a98f8a821ca76d19eff668f",
+		"level": "15+",
+		"levelNum": 15.6,
+		"songID": "S19e107c922b5363735b",
+		"versions": [
+			"mate",
+			"mate-intl",
+			"mate-omni"
+		]
+	},
+	{
+		"data": {
 			"displayVersion": "CHUNITHM PLUS",
 			"inGameID": 8024,
 			"levelHistory": null
@@ -657747,8 +657915,8 @@
 			"inGameID": 3052,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "6",
+					"levelNum": 6
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -657785,8 +657953,8 @@
 			"inGameID": 3052,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "3",
+					"levelNum": 3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -657823,8 +657991,8 @@
 			"inGameID": 3052,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "9",
+					"levelNum": 9
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -657861,8 +658029,8 @@
 			"inGameID": 3052,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "13",
+					"levelNum": 13.1
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -657899,8 +658067,8 @@
 			"inGameID": 3054,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "6",
+					"levelNum": 6
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -657937,8 +658105,8 @@
 			"inGameID": 3054,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "3",
+					"levelNum": 3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -657975,8 +658143,8 @@
 			"inGameID": 3054,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "9+",
+					"levelNum": 9.5
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658013,8 +658181,8 @@
 			"inGameID": 3054,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "13",
+					"levelNum": 13
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658051,8 +658219,8 @@
 			"inGameID": 3055,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "7",
+					"levelNum": 7
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658089,8 +658257,8 @@
 			"inGameID": 3055,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "4",
+					"levelNum": 4
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658127,8 +658295,8 @@
 			"inGameID": 3055,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "12+",
+					"levelNum": 12.5
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658165,8 +658333,8 @@
 			"inGameID": 3055,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "15",
+					"levelNum": 15.1
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658203,8 +658371,8 @@
 			"inGameID": 3062,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "8+",
+					"levelNum": 8.5
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658241,8 +658409,8 @@
 			"inGameID": 3062,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "4",
+					"levelNum": 4
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658279,8 +658447,8 @@
 			"inGameID": 3062,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "11",
+					"levelNum": 11.3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658318,7 +658486,7 @@
 			"levelHistory": {
 				"mate": {
 					"level": "14+",
-					"levelNum": 14.8
+					"levelNum": 14.7
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658355,8 +658523,8 @@
 			"inGameID": 3064,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "7",
+					"levelNum": 7
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658393,8 +658561,8 @@
 			"inGameID": 3064,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "3",
+					"levelNum": 3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658431,8 +658599,8 @@
 			"inGameID": 3064,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "11+",
+					"levelNum": 11.9
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658469,8 +658637,8 @@
 			"inGameID": 3064,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "14",
+					"levelNum": 14.1
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658507,8 +658675,8 @@
 			"inGameID": 3065,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "6",
+					"levelNum": 6
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658545,8 +658713,8 @@
 			"inGameID": 3065,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "3",
+					"levelNum": 3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658583,8 +658751,8 @@
 			"inGameID": 3065,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "10",
+					"levelNum": 10.2
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658621,8 +658789,8 @@
 			"inGameID": 3065,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "13",
+					"levelNum": 13.1
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658659,8 +658827,8 @@
 			"inGameID": 3066,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "6",
+					"levelNum": 6
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658697,8 +658865,8 @@
 			"inGameID": 3066,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "3",
+					"levelNum": 3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658735,8 +658903,8 @@
 			"inGameID": 3066,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "9",
+					"levelNum": 9
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658773,8 +658941,8 @@
 			"inGameID": 3066,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "13",
+					"levelNum": 13.3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658811,8 +658979,8 @@
 			"inGameID": 3067,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "6",
+					"levelNum": 6
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658849,8 +659017,8 @@
 			"inGameID": 3067,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "2",
+					"levelNum": 2
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658887,8 +659055,8 @@
 			"inGameID": 3067,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "10",
+					"levelNum": 10
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658925,8 +659093,8 @@
 			"inGameID": 3067,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "13+",
+					"levelNum": 13.9
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -658963,8 +659131,8 @@
 			"inGameID": 3068,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "6",
+					"levelNum": 6
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659001,8 +659169,8 @@
 			"inGameID": 3068,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "3",
+					"levelNum": 3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659039,8 +659207,8 @@
 			"inGameID": 3068,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "10+",
+					"levelNum": 10.8
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659077,8 +659245,8 @@
 			"inGameID": 3068,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "14",
+					"levelNum": 14.1
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659115,8 +659283,8 @@
 			"inGameID": 3069,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "11",
+					"levelNum": 11
 				},
 				"mate-intl": {
 					"level": "11",
@@ -659157,8 +659325,8 @@
 			"inGameID": 3069,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "4",
+					"levelNum": 4
 				},
 				"mate-intl": {
 					"level": "4",
@@ -659199,8 +659367,8 @@
 			"inGameID": 3069,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "13+",
+					"levelNum": 13.5
 				},
 				"mate-intl": {
 					"level": "13+",
@@ -659241,8 +659409,8 @@
 			"inGameID": 3069,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "15",
+					"levelNum": 15.2
 				},
 				"mate-intl": {
 					"level": "15",
@@ -659283,8 +659451,8 @@
 			"inGameID": 3070,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "6",
+					"levelNum": 6
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659321,8 +659489,8 @@
 			"inGameID": 3070,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "3",
+					"levelNum": 3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659359,8 +659527,8 @@
 			"inGameID": 3070,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "9",
+					"levelNum": 9
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659397,8 +659565,8 @@
 			"inGameID": 3070,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "13",
+					"levelNum": 13
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659435,8 +659603,8 @@
 			"inGameID": 3071,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "8",
+					"levelNum": 8
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659473,8 +659641,8 @@
 			"inGameID": 3071,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "4",
+					"levelNum": 4
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659511,8 +659679,8 @@
 			"inGameID": 3071,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "12+",
+					"levelNum": 12.5
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659549,8 +659717,8 @@
 			"inGameID": 3071,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "14",
+					"levelNum": 14.4
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659587,8 +659755,8 @@
 			"inGameID": 3072,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "5",
+					"levelNum": 5
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659625,8 +659793,8 @@
 			"inGameID": 3072,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "3",
+					"levelNum": 3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659663,8 +659831,8 @@
 			"inGameID": 3072,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "10+",
+					"levelNum": 10.7
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659701,8 +659869,8 @@
 			"inGameID": 3072,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "14",
+					"levelNum": 14.2
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659739,8 +659907,8 @@
 			"inGameID": 3073,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "7",
+					"levelNum": 7
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659777,8 +659945,8 @@
 			"inGameID": 3073,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "3",
+					"levelNum": 3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659815,8 +659983,8 @@
 			"inGameID": 3073,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "13",
+					"levelNum": 13.3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659853,8 +660021,8 @@
 			"inGameID": 3073,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "15",
+					"levelNum": 15
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659891,8 +660059,8 @@
 			"inGameID": 3074,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "8",
+					"levelNum": 8
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659929,8 +660097,8 @@
 			"inGameID": 3074,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "4",
+					"levelNum": 4
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -659967,8 +660135,8 @@
 			"inGameID": 3074,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "13+",
+					"levelNum": 13.6
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660006,7 +660174,7 @@
 			"levelHistory": {
 				"mate": {
 					"level": "14+",
-					"levelNum": 14.8
+					"levelNum": 14.9
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660043,8 +660211,8 @@
 			"inGameID": 3075,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "7",
+					"levelNum": 7
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660081,8 +660249,8 @@
 			"inGameID": 3075,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "3",
+					"levelNum": 3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660119,8 +660287,8 @@
 			"inGameID": 3075,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "11",
+					"levelNum": 11.3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660157,8 +660325,8 @@
 			"inGameID": 3075,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "14",
+					"levelNum": 14.2
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660195,8 +660363,8 @@
 			"inGameID": 3018,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "7+",
+					"levelNum": 7.5
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660233,8 +660401,8 @@
 			"inGameID": 3018,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "4",
+					"levelNum": 4
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660271,8 +660439,8 @@
 			"inGameID": 3018,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "13+",
+					"levelNum": 13.8
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660309,8 +660477,8 @@
 			"inGameID": 3018,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "15",
+					"levelNum": 15.3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660347,8 +660515,8 @@
 			"inGameID": 3076,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "7",
+					"levelNum": 7
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660385,8 +660553,8 @@
 			"inGameID": 3076,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "3",
+					"levelNum": 3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660423,8 +660591,8 @@
 			"inGameID": 3076,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "13+",
+					"levelNum": 13.9
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660461,8 +660629,8 @@
 			"inGameID": 3076,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "15",
+					"levelNum": 15.1
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660499,8 +660667,8 @@
 			"inGameID": 3077,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "9",
+					"levelNum": 9
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660537,8 +660705,8 @@
 			"inGameID": 3077,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "5",
+					"levelNum": 5
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660575,8 +660743,8 @@
 			"inGameID": 3077,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "14",
+					"levelNum": 14.2
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660613,8 +660781,8 @@
 			"inGameID": 3077,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "15",
+					"levelNum": 15.3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660651,8 +660819,8 @@
 			"inGameID": 3078,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "4",
+					"levelNum": 4
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660689,8 +660857,8 @@
 			"inGameID": 3078,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "1",
+					"levelNum": 1
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660727,8 +660895,8 @@
 			"inGameID": 3078,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "9",
+					"levelNum": 9
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660765,8 +660933,8 @@
 			"inGameID": 3078,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "13",
+					"levelNum": 13
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660803,8 +660971,8 @@
 			"inGameID": 3078,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "15+",
+					"levelNum": 15.6
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660841,8 +661009,8 @@
 			"inGameID": 3080,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "5",
+					"levelNum": 5
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660879,8 +661047,8 @@
 			"inGameID": 3080,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "2",
+					"levelNum": 2
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660917,8 +661085,8 @@
 			"inGameID": 3080,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "10",
+					"levelNum": 10.2
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660955,8 +661123,8 @@
 			"inGameID": 3080,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "13+",
+					"levelNum": 13.6
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -660993,8 +661161,8 @@
 			"inGameID": 3081,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "6",
+					"levelNum": 6
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -661031,8 +661199,8 @@
 			"inGameID": 3081,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "3",
+					"levelNum": 3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -661069,8 +661237,8 @@
 			"inGameID": 3081,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "10+",
+					"levelNum": 10.7
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -661107,8 +661275,8 @@
 			"inGameID": 3081,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "13+",
+					"levelNum": 13.7
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -661145,8 +661313,8 @@
 			"inGameID": 3082,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "6",
+					"levelNum": 6
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -661183,8 +661351,8 @@
 			"inGameID": 3082,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "2",
+					"levelNum": 2
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -661221,8 +661389,8 @@
 			"inGameID": 3082,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "10",
+					"levelNum": 10.1
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -661259,8 +661427,8 @@
 			"inGameID": 3082,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "13",
+					"levelNum": 13
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -661297,8 +661465,8 @@
 			"inGameID": 3083,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "7+",
+					"levelNum": 7.5
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -661335,8 +661503,8 @@
 			"inGameID": 3083,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "4",
+					"levelNum": 4
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -661373,8 +661541,8 @@
 			"inGameID": 3083,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "12",
+					"levelNum": 12.2
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -661412,7 +661580,7 @@
 			"levelHistory": {
 				"mate": {
 					"level": "14+",
-					"levelNum": 14.8
+					"levelNum": 14.7
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -661449,8 +661617,8 @@
 			"inGameID": 3084,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "6",
+					"levelNum": 6
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -661487,8 +661655,8 @@
 			"inGameID": 3084,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "3",
+					"levelNum": 3
 				},
 				"mate-intl": null,
 				"mate-omni": {
@@ -661525,8 +661693,8 @@
 			"inGameID": 3084,
 			"levelHistory": {
 				"mate": {
-					"level": "14+",
-					"levelNum": 14.8
+					"level": "10+",
+					"levelNum": 10.8
 				},
 				"mate-intl": null,
 				"mate-omni": {
