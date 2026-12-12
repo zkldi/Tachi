@@ -16,7 +16,6 @@ if (!options.input) {
 
 const APPLICATION_ORDER = [
 	"Normal2",
-	"Insane2",
 	"Overjoy",
 	"Satellite",
 	"Stella",
@@ -52,7 +51,7 @@ function sl12Fix(x) {
 for (const tableName of APPLICATION_ORDER) {
 	const data = JSON.parse(fs.readFileSync(path.join(options.input, `${tableName}.json`)));
 
-	MutateCollection("charts-bms.json", (charts) => {
+	MutateCollection("charts-bms-7k.json", (charts) => {
 		const sglHashmap = new Map();
 
 		for (const d of data) {
