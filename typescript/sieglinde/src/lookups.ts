@@ -2,7 +2,6 @@ const TableValueGetters: Record<
 	| "DP Insane"
 	| "DP Normal"
 	| "Insane"
-	| "Insane2"
 	| "Normal"
 	| "Normal2"
 	| "Overjoy"
@@ -11,15 +10,6 @@ const TableValueGetters: Record<
 	(x: number | string) => number | null
 > = {
 	Insane: (c) => {
-		const n = Number(c);
-
-		if (Number.isNaN(n)) {
-			return null;
-		}
-
-		return n + 12;
-	},
-	Insane2: (c) => {
 		const n = Number(c);
 
 		if (Number.isNaN(n)) {
