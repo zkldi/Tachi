@@ -5,11 +5,12 @@ import DB from "#services/pg/db";
 import { EscapeForILIKE } from "#utils/misc";
 import { ISO8601ToUnixMilliseconds } from "#utils/time";
 import { sql } from "kysely";
-import { type PBReference, type PBScoreDocument, type V3Game } from "tachi-common";
+import { type PBScoreDocument, type V3Game } from "tachi-common";
 
 /** Row shape from `pb` joined with `chart` and `song` for building a {@link PBScoreDocument}. */
 export interface PbDocumentJoinRow {
 	row_id: string;
+	composed_from: PBScoreDocument["composedFrom"] | null;
 	user_id: number;
 	lens: string | null;
 	data: unknown;
@@ -53,8 +54,15 @@ export const SELECT_PB_ROW = [
 	"pb.time_achieved",
 ] as const;
 
+export const PB_COMPOSED_FROM = sql<PBScoreDocument["composedFrom"] | null>`(
+	SELECT json_agg(json_build_object('name', merge_name, 'scoreID', score_id))
+	FROM pb_composed_from
+	WHERE pb_id = pb.row_id
+)`;
+
 /** Columns for `pb` joined with `chart` and `song` (same shape as {@link PbDocumentJoinRow}). */
 export const SELECT_PB_DOCUMENT_JOIN = [
+	PB_COMPOSED_FROM.as("composed_from"),
 	"pb.row_id",
 	"pb.user_id",
 	"pb.chart_id",
@@ -91,20 +99,7 @@ export const SELECT_PB_DOCUMENT_WITH_LEADERBOARD = [
 /**
  * Maps a Postgres `pb` row (+ chart/song join columns) to the legacy Mongo PB document shape.
  */
-export async function ToPbScoreDocument(row: PbDocumentJoinRow): Promise<PBScoreDocument> {
-	const composedRows = await DB.selectFrom("pb_composed_from")
-		.where("pb_id", "=", row.row_id)
-		.select(["score_id", "merge_name"])
-		.execute();
-
-	const composedFrom: [PBReference, ...PBReference[]] =
-		composedRows.length > 0
-			? (composedRows.map((c) => ({
-					name: c.merge_name,
-					scoreID: c.score_id,
-				})) as [PBReference, ...PBReference[]])
-			: [{ name: "Primary", scoreID: "unknown" }];
-
+export function ToPbScoreDocument(row: PbDocumentJoinRow): PBScoreDocument {
 	const scoreData = pgScoreDataToAPI(
 		row.chart_game as V3Game,
 		{
@@ -119,7 +114,7 @@ export async function ToPbScoreDocument(row: PbDocumentJoinRow): Promise<PBScore
 	const rivalRank = typeof cd.rivalRank === "number" ? cd.rivalRank : null;
 
 	return {
-		composedFrom,
+		composedFrom: row.composed_from ?? [{ name: "Primary", scoreID: "unknown" }],
 		rankingData: {
 			rank: row.leaderboard_rank,
 			outOf: row.leaderboard_out_of,
@@ -156,7 +151,7 @@ export async function GetPBOnChart(
 		return null;
 	}
 
-	return ToPbScoreDocument(row as PbDocumentJoinRow);
+	return ToPbScoreDocument(row);
 }
 
 /** PBs for a user on any of the given charts (Postgres `chart.id`), newest `time_achieved` first. */
@@ -180,7 +175,7 @@ export async function LoadPbsForUserOnChartsByPgIds(
 		.limit(opts?.limit ?? 30)
 		.execute();
 
-	return Promise.all(rows.map((r) => ToPbScoreDocument(r as PbDocumentJoinRow)));
+	return rows.map(ToPbScoreDocument);
 }
 
 /** PBs for a user on all charts of a song, newest `time_achieved` first. */
@@ -202,7 +197,7 @@ export async function LoadPbsForUserOnSongPgId(
 		.orderBy("pb.time_achieved", "desc")
 		.execute();
 
-	return Promise.all(rows.map((r) => ToPbScoreDocument(r as PbDocumentJoinRow)));
+	return rows.map(ToPbScoreDocument);
 }
 
 /** Every PB on a chart (Postgres `chart.id`), e.g. beatoraja IR leaderboard. */
@@ -215,7 +210,7 @@ export async function LoadAllPbsForChartPgId(chartPgId: string): Promise<PBScore
 		.where("chart.id", "=", chartPgId)
 		.execute();
 
-	return Promise.all(rows.map((r) => ToPbScoreDocument(r as PbDocumentJoinRow)));
+	return rows.map(ToPbScoreDocument);
 }
 
 /** All PBs for a user on primary charts for this game. */
@@ -234,7 +229,7 @@ export async function LoadPbDocumentsForUserPrimaryCharts(
 		.orderBy("pb.time_achieved", "desc")
 		.execute();
 
-	return Promise.all(rows.map((r) => ToPbScoreDocument(r as PbDocumentJoinRow)));
+	return rows.map(ToPbScoreDocument);
 }
 
 /** Primary-chart PBs for a user, sorted by a numeric field in `calculated_data` (descending). */
@@ -259,7 +254,7 @@ export async function LoadPbDocumentsForUserPrimaryChartsSortedByAlg(
 		.limit(limit)
 		.execute();
 
-	return Promise.all(rows.map((r) => ToPbScoreDocument(r as PbDocumentJoinRow)));
+	return rows.map(ToPbScoreDocument);
 }
 
 /**
@@ -285,7 +280,7 @@ export async function LoadPbDocumentsForGameSortedByCalculatedAlg(
 		.limit(limit)
 		.execute();
 
-	return Promise.all(rows.map((r) => ToPbScoreDocument(r as PbDocumentJoinRow)));
+	return rows.map(ToPbScoreDocument);
 }
 
 /**
@@ -317,7 +312,7 @@ export async function LoadPbDocumentsForUserSetSortedByCalculatedAlg(
 		.limit(limit)
 		.execute();
 
-	return Promise.all(rows.map((r) => ToPbScoreDocument(r as PbDocumentJoinRow)));
+	return rows.map(ToPbScoreDocument);
 }
 
 /** PBs for a set of users on one chart (Postgres `chart.id`). */
@@ -338,7 +333,7 @@ export async function LoadPbsByUserIdsAndChartPgId(
 		.where("pb.user_id", "in", userIds)
 		.execute();
 
-	return Promise.all(rows.map((r) => ToPbScoreDocument(r as PbDocumentJoinRow)));
+	return rows.map(ToPbScoreDocument);
 }
 
 /**
@@ -359,7 +354,7 @@ export async function GetServerRecordOnChart(chartID: string): Promise<PBScoreDo
 		return null;
 	}
 
-	return ToPbScoreDocument(row as PbDocumentJoinRow);
+	return ToPbScoreDocument(row);
 }
 
 /** PBs on a chart with leaderboard rank strictly above / below the user’s rank (USC-style ladders). */
@@ -388,7 +383,7 @@ export async function LoadPbsAdjacentByChartRank(
 
 	const rows = await q.execute();
 
-	return Promise.all(rows.map((r) => ToPbScoreDocument(r as PbDocumentJoinRow)));
+	return rows.map(ToPbScoreDocument);
 }
 
 /** PB with ladder rank 1 on a chart */
@@ -407,7 +402,7 @@ export async function LoadPbRankOneOnChartID(chartID: string): Promise<PBScoreDo
 		return null;
 	}
 
-	return ToPbScoreDocument(row as PbDocumentJoinRow);
+	return ToPbScoreDocument(row);
 }
 
 /** Top N PBs on a chart by `ranking_value` (matches USC score ordering for leaderboard). */
@@ -425,7 +420,7 @@ export async function LoadPbsOnChartByRankingValueDesc(
 		.limit(limit)
 		.execute();
 
-	return Promise.all(rows.map((r) => ToPbScoreDocument(r as PbDocumentJoinRow)));
+	return rows.map(ToPbScoreDocument);
 }
 /**
  * PBs on a chart with leaderboard rank &gt;= `startRanking`, sorted by rank ascending
@@ -449,7 +444,7 @@ export async function LoadPbsOnChartByRankAsc(
 		.limit(limit)
 		.execute();
 
-	return Promise.all(rows.map((r) => ToPbScoreDocument(r as PbDocumentJoinRow)));
+	return rows.map(ToPbScoreDocument);
 }
 
 /**
@@ -479,5 +474,5 @@ export async function LoadPbsOnChartForUserSearch(
 		)
 		.execute();
 
-	return Promise.all(rows.map((r) => ToPbScoreDocument(r as PbDocumentJoinRow)));
+	return rows.map(ToPbScoreDocument);
 }

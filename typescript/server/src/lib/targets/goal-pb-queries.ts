@@ -1,8 +1,4 @@
-import {
-	type PbDocumentJoinRow,
-	SELECT_PB_DOCUMENT_WITH_LEADERBOARD,
-	ToPbScoreDocument,
-} from "#lib/db-formats/pb";
+import { SELECT_PB_DOCUMENT_WITH_LEADERBOARD, ToPbScoreDocument } from "#lib/db-formats/pb";
 import DB from "#services/pg/db";
 import { type GetScoreMetricConf, type GoalDocument, type PBScoreDocument } from "tachi-common";
 
@@ -28,7 +24,7 @@ export async function LoadPbsForUserOnChartsForGoal(
 		.where("chart.id", "in", chartIDs)
 		.execute();
 
-	return Promise.all(rows.map((r) => ToPbScoreDocument(r as PbDocumentJoinRow)));
+	return rows.map(ToPbScoreDocument);
 }
 
 export function getGoalMetricValueFromPb(

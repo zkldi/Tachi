@@ -4,13 +4,14 @@ import { SELECT_CHART, ToChartDocument } from "#lib/db-formats/chart";
 import { SELECT_SONG_DOCUMENT, ToSongDocument } from "#lib/db-formats/song";
 import { InvalidScoreFailure } from "#lib/score-import/framework/common/converter-failures";
 import DB from "#services/pg/db";
-import { sql, type SqlBool } from "kysely";
+import { type RawBuilder, sql, type SqlBool } from "kysely";
 import {
 	type ChartDocument,
 	type Difficulties,
 	type GameGroup,
 	type GamesForGroup,
 	GameToGameGroup,
+	GetGameGroupConfig,
 	type integer,
 	type SongDocument,
 	type V3Game,
@@ -140,23 +141,28 @@ export async function FindITGChartOnHash(hash: string) {
 	return ToChartDocument(row);
 }
 
+function chartsByHash(group: "bms" | "pms" | "usc", match: RawBuilder<boolean>) {
+	const base = DB.selectFrom("chart")
+		.innerJoin("song", "song.id", "chart.song_id")
+		.select(SELECT_CHART)
+		.where("song.game_group", "=", group)
+		.where(match);
+
+	return GetGameGroupConfig(group)
+		.games.map((game) => base.where("chart.game", "=", game))
+		.reduce((query, branch) => query.unionAll(branch));
+}
+
+function md5OrSha256(hash: string) {
+	return sql<boolean>`((chart.data->>'hashMD5') = ${hash} OR (chart.data->>'hashSHA256') = ${hash})`;
+}
+
 /**
  * Find a BMS chart on either its md5sum or its sha256sum.
  * @param hash The md5 or sha256 hash to look for.
  */
 export async function FindBMSChartOnHash(hash: string) {
-	const row = await DB.selectFrom("chart")
-		.innerJoin("song", "song.id", "chart.song_id")
-		.select(SELECT_CHART)
-		.where("song.game_group", "=", "bms")
-		.where((eb) =>
-			eb.or([
-				sql<boolean>`(chart.data::jsonb->>'hashMD5') = ${hash}`,
-				sql<boolean>`(chart.data::jsonb->>'hashSHA256') = ${hash}`,
-			]),
-		)
-		.limit(1)
-		.executeTakeFirst();
+	const row = await chartsByHash("bms", md5OrSha256(hash)).limit(1).executeTakeFirst();
 
 	if (!row) {
 		return null;
@@ -202,12 +208,7 @@ export async function FindBMSChartOnHashInGame(hash: string, v3Game: Game) {
 		.innerJoin("song", "song.id", "chart.song_id")
 		.select(SELECT_CHART)
 		.where("chart.game", "=", v3Game)
-		.where((eb) =>
-			eb.or([
-				sql<boolean>`(chart.data::jsonb->>'hashMD5') = ${hash}`,
-				sql<boolean>`(chart.data::jsonb->>'hashSHA256') = ${hash}`,
-			]),
-		)
+		.where(md5OrSha256(hash))
 		.limit(1)
 		.executeTakeFirst();
 
@@ -220,34 +221,14 @@ export async function FindBMSChartOnHashInGame(hash: string, v3Game: Game) {
 
 /** All BMS charts matching MD5 or SHA256 in chart data. Used by global chart-hash search. */
 export async function FindBMSChartsByHashMd5OrSha256(hash: string): Promise<Array<ChartDocument>> {
-	const rows = await DB.selectFrom("chart")
-		.innerJoin("song", "song.id", "chart.song_id")
-		.select(SELECT_CHART)
-		.where("song.game_group", "=", "bms")
-		.where((eb) =>
-			eb.or([
-				sql<boolean>`(chart.data::jsonb->>'hashMD5') = ${hash}`,
-				sql<boolean>`(chart.data::jsonb->>'hashSHA256') = ${hash}`,
-			]),
-		)
-		.execute();
+	const rows = await chartsByHash("bms", md5OrSha256(hash)).execute();
 
 	return rows.map(ToChartDocument);
 }
 
 /** All PMS charts matching MD5 or SHA256 in chart data. Used by global chart-hash search. */
 export async function FindPMSChartsByHashMd5OrSha256(hash: string): Promise<Array<ChartDocument>> {
-	const rows = await DB.selectFrom("chart")
-		.innerJoin("song", "song.id", "chart.song_id")
-		.select(SELECT_CHART)
-		.where("song.game_group", "=", "pms")
-		.where((eb) =>
-			eb.or([
-				sql<boolean>`(chart.data::jsonb->>'hashMD5') = ${hash}`,
-				sql<boolean>`(chart.data::jsonb->>'hashSHA256') = ${hash}`,
-			]),
-		)
-		.execute();
+	const rows = await chartsByHash("pms", md5OrSha256(hash)).execute();
 
 	return rows.map(ToChartDocument);
 }
@@ -270,11 +251,7 @@ export async function FindITGChartsByHashGSv3(hash: string): Promise<Array<Chart
 export async function FindBeatorajaChartOnHashSHA256(
 	hash: string,
 ): Promise<ChartDocument<GamesForGroup["bms"] | GamesForGroup["pms"]> | null> {
-	const bmsRow = await DB.selectFrom("chart")
-		.innerJoin("song", "song.id", "chart.song_id")
-		.select(SELECT_CHART)
-		.where("song.game_group", "=", "bms")
-		.where(sql<boolean>`(chart.data::jsonb->>'hashSHA256') = ${hash}`)
+	const bmsRow = await chartsByHash("bms", sql<boolean>`(chart.data->>'hashSHA256') = ${hash}`)
 		.limit(1)
 		.executeTakeFirst();
 
@@ -282,11 +259,7 @@ export async function FindBeatorajaChartOnHashSHA256(
 		return ToChartDocument(bmsRow) as ChartDocument<GamesForGroup["bms"]>;
 	}
 
-	const pmsRow = await DB.selectFrom("chart")
-		.innerJoin("song", "song.id", "chart.song_id")
-		.select(SELECT_CHART)
-		.where("song.game_group", "=", "pms")
-		.where(sql<boolean>`(chart.data::jsonb->>'hashSHA256') = ${hash}`)
+	const pmsRow = await chartsByHash("pms", sql<boolean>`(chart.data->>'hashSHA256') = ${hash}`)
 		.limit(1)
 		.executeTakeFirst();
 
@@ -781,12 +754,10 @@ export async function FindUSCChartOnSHA1(hash: string, game: "usc-controller" | 
 
 /** All USC charts matching a SHA1 hash (any playtype). Used by global chart-hash search. */
 export async function FindUSCChartsByHashSHA1(hash: string): Promise<Array<ChartDocument>> {
-	const rows = await DB.selectFrom("chart")
-		.innerJoin("song", "song.id", "chart.song_id")
-		.select(SELECT_CHART)
-		.where("song.game_group", "=", "usc") // OPTIMISATION
-		.where(sql<boolean>`(chart.data::jsonb->>'hashSHA1') = ${hash}`)
-		.execute();
+	const rows = await chartsByHash(
+		"usc",
+		sql<boolean>`(chart.data->>'hashSHA1') = ${hash}`,
+	).execute();
 
 	return rows.map((row) => ToChartDocument(row));
 }
