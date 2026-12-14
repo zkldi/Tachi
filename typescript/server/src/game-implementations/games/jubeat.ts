@@ -3,7 +3,7 @@ import type { GameImplementation } from "#game-implementations/types";
 import { CreatePBMergeFor } from "#game-implementations/utils/pb-merge";
 import { ProfileSumBestN } from "#game-implementations/utils/profile-calc";
 import { SessionAvgBest10For } from "#game-implementations/utils/session-calc";
-import { type PbDocumentJoinRow, ToPbScoreDocument } from "#lib/db-formats/pb";
+import { PB_COMPOSED_FROM, type PbDocumentJoinRow, ToPbScoreDocument } from "#lib/db-formats/pb";
 import DB from "#services/pg/db";
 import { IsNullish } from "#utils/misc";
 import { sql } from "kysely";
@@ -71,6 +71,7 @@ export async function GetBestJubilityOnSongs(
 		)
 		SELECT
 			pb.row_id,
+			${PB_COMPOSED_FROM} AS composed_from,
 			pb.user_id,
 			pb.chart_id,
 			pb.lens,
@@ -100,7 +101,7 @@ export async function GetBestJubilityOnSongs(
 		LIMIT ${limit}
 	`.execute(DB);
 
-	return Promise.all(rows.rows.map((row) => ToPbScoreDocument(row)));
+	return rows.rows.map(ToPbScoreDocument);
 }
 
 /** Songs in this `displayVersion` bucket contribute to the hot jubility pick list. */

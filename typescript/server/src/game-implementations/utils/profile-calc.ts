@@ -1,4 +1,4 @@
-import { type PbDocumentJoinRow, ToPbScoreDocument } from "#lib/db-formats/pb";
+import { PB_COMPOSED_FROM, type PbDocumentJoinRow, ToPbScoreDocument } from "#lib/db-formats/pb";
 import DB from "#services/pg/db";
 import { sql } from "kysely";
 import {
@@ -123,6 +123,7 @@ export async function GetBestRatingOnSongs(
 		)
 		SELECT
 			pb.row_id,
+			${PB_COMPOSED_FROM} AS composed_from,
 			pb.user_id,
 			pb.chart_id,
 			pb.lens,
@@ -152,5 +153,5 @@ export async function GetBestRatingOnSongs(
 		LIMIT ${limit}
 	`.execute(DB);
 
-	return Promise.all(rows.rows.map((row) => ToPbScoreDocument(row)));
+	return rows.rows.map(ToPbScoreDocument);
 }

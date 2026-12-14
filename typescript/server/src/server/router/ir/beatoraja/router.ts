@@ -97,25 +97,23 @@ async function LoadBeatorajaPbsForUser(userID: integer): Promise<BeatorajaPbExpo
 
 async function FormatBeatorajaPbsForUser(user: UserDocument, requestedBy: integer) {
 	const rows = await LoadBeatorajaPbsForUser(user.id);
-	const scores = await Promise.all(
-		rows.map(async (row) => {
-			const chartData = GetBeatorajaChartData(row);
+	const scores = rows.map((row) => {
+		const chartData = GetBeatorajaChartData(row);
 
-			if (!chartData) {
-				return null;
-			}
+		if (!chartData) {
+			return null;
+		}
 
-			const pb = await ToPbScoreDocument(row);
+		const pb = ToPbScoreDocument(row);
 
-			return TachiScoreDataToBeatorajaFormat(
-				pb as PBScoreDocument<BMSGames>,
-				chartData.sha256,
-				user.id === requestedBy ? "" : user.username,
-				chartData.notecount,
-				1,
-			);
-		}),
-	);
+		return TachiScoreDataToBeatorajaFormat(
+			pb as PBScoreDocument<BMSGames>,
+			chartData.sha256,
+			user.id === requestedBy ? "" : user.username,
+			chartData.notecount,
+			1,
+		);
+	});
 
 	return scores.filter((score) => score !== null);
 }

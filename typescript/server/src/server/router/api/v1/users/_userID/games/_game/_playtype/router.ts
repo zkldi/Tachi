@@ -237,9 +237,9 @@ API_V1_ROUTER.add(
 			playcountMap.set(doc.chart_id, doc.playcount);
 		}
 
-		const playcountPBs = (await Promise.all(
-			pbRows.map((row) => ToPbScoreDocument(row)),
-		)) as Array<{ __playcount: integer } & PBScoreDocument>;
+		const playcountPBs = pbRows.map(ToPbScoreDocument) as Array<
+			{ __playcount: integer } & PBScoreDocument
+		>;
 
 		for (const pb of playcountPBs) {
 			pb.__playcount = playcountMap.get(pb.chartID) ?? 0;
