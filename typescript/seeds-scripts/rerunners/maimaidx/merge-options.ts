@@ -134,7 +134,8 @@ if (versions.indexOf(options.version) === -1) {
 }
 
 const isLatestVersion =
-	versions.indexOf(options.version.replace(/(-intl|-omni)$/u, "")) === versions.length - 1;
+	options.version.replace(/(-intl|-usa|-omni)$/u, "") ===
+	versions[versions.length - 1]!.replace(/(-intl|-usa|-omni)$/u, "");
 const existingSongs: Array<SEEDS_SongDocument<"maimaidx">> = ReadCollection("songs-maimaidx.json");
 const existingCharts: Array<SEEDS_ChartDocument<"maimaidx">> =
 	ReadCollection("charts-maimaidx.json");

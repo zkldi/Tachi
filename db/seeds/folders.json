@@ -37070,6 +37070,30 @@
 	},
 	{
 		"game": "maimaidx",
+		"id": "F1a27506c21401a2901a",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "1-circleplus-usa",
+		"title": "Level 1 (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '1'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979ac559a2c48",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "1-circleplus-intl",
+		"title": "Level 1 (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
+		],
+		"where": "chart.level = '1'"
+	},
+	{
+		"game": "maimaidx",
 		"id": "F1a0918c9cb3a8283ff3",
 		"inactive": false,
 		"searchTerms": [],
@@ -37233,6 +37257,30 @@
 		"title": "Level 10 (CiRCLE Omnimix)",
 		"versionFilter": [
 			"circle-omni"
+		],
+		"where": "chart.level = '10'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a27506c2146ac87d1a",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "10-circleplus-usa",
+		"title": "Level 10 (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '10'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b34b162a1f",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "10-circleplus-intl",
+		"title": "Level 10 (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
 		],
 		"where": "chart.level = '10'"
 	},
@@ -37406,6 +37454,30 @@
 	},
 	{
 		"game": "maimaidx",
+		"id": "F1a27506c2145a836ce3",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "10p-circleplus-usa",
+		"title": "Level 10+ (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '10+'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b3b17029ca",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "10p-circleplus-intl",
+		"title": "Level 10+ (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
+		],
+		"where": "chart.level = '10+'"
+	},
+	{
+		"game": "maimaidx",
 		"id": "F1a0918c9cb4f38bdd8d",
 		"inactive": false,
 		"searchTerms": [],
@@ -37569,6 +37641,30 @@
 		"title": "Level 11 (CiRCLE Omnimix)",
 		"versionFilter": [
 			"circle-omni"
+		],
+		"where": "chart.level = '11'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a27506c214088d1a58",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "11-circleplus-usa",
+		"title": "Level 11 (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '11'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b37f07bd0e",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "11-circleplus-intl",
+		"title": "Level 11 (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
 		],
 		"where": "chart.level = '11'"
 	},
@@ -37742,6 +37838,30 @@
 	},
 	{
 		"game": "maimaidx",
+		"id": "F1a27506c214ee5b44a8",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "11p-circleplus-usa",
+		"title": "Level 11+ (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '11+'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b373a3ab78",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "11p-circleplus-intl",
+		"title": "Level 11+ (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
+		],
+		"where": "chart.level = '11+'"
+	},
+	{
+		"game": "maimaidx",
 		"id": "F1a0918c9cb45bef6713",
 		"inactive": false,
 		"searchTerms": [],
@@ -37905,6 +38025,30 @@
 		"title": "Level 12 (CiRCLE Omnimix)",
 		"versionFilter": [
 			"circle-omni"
+		],
+		"where": "chart.level = '12'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a27506c2143ffd8b93",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "12-circleplus-usa",
+		"title": "Level 12 (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '12'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b3c0c8aa52",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "12-circleplus-intl",
+		"title": "Level 12 (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
 		],
 		"where": "chart.level = '12'"
 	},
@@ -38078,6 +38222,30 @@
 	},
 	{
 		"game": "maimaidx",
+		"id": "F1a27506c214d85763c5",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "12p-circleplus-usa",
+		"title": "Level 12+ (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '12+'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b3a9f94107",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "12p-circleplus-intl",
+		"title": "Level 12+ (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
+		],
+		"where": "chart.level = '12+'"
+	},
+	{
+		"game": "maimaidx",
 		"id": "F1a0918c9cb448b75a63",
 		"inactive": false,
 		"searchTerms": [],
@@ -38241,6 +38409,30 @@
 		"title": "Level 13 (CiRCLE Omnimix)",
 		"versionFilter": [
 			"circle-omni"
+		],
+		"where": "chart.level = '13'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a27506c214138fe287",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "13-circleplus-usa",
+		"title": "Level 13 (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '13'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b36da71ec2",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "13-circleplus-intl",
+		"title": "Level 13 (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
 		],
 		"where": "chart.level = '13'"
 	},
@@ -38414,6 +38606,30 @@
 	},
 	{
 		"game": "maimaidx",
+		"id": "F1a27506c214a31c1845",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "13p-circleplus-usa",
+		"title": "Level 13+ (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '13+'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b3048026ae",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "13p-circleplus-intl",
+		"title": "Level 13+ (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
+		],
+		"where": "chart.level = '13+'"
+	},
+	{
+		"game": "maimaidx",
 		"id": "F1a0918c9cb4d0d67e0e",
 		"inactive": false,
 		"searchTerms": [],
@@ -38577,6 +38793,30 @@
 		"title": "Level 14 (CiRCLE Omnimix)",
 		"versionFilter": [
 			"circle-omni"
+		],
+		"where": "chart.level = '14'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a27506c214e1d9312d",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "14-circleplus-usa",
+		"title": "Level 14 (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '14'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b3ea726d45",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "14-circleplus-intl",
+		"title": "Level 14 (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
 		],
 		"where": "chart.level = '14'"
 	},
@@ -38750,6 +38990,30 @@
 	},
 	{
 		"game": "maimaidx",
+		"id": "F1a27506c21453b3859b",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "14p-circleplus-usa",
+		"title": "Level 14+ (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '14+'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b43e2da759",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "14p-circleplus-intl",
+		"title": "Level 14+ (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
+		],
+		"where": "chart.level = '14+'"
+	},
+	{
+		"game": "maimaidx",
 		"id": "F1a0918c9cb4f65fa2ab",
 		"inactive": false,
 		"searchTerms": [],
@@ -38913,6 +39177,30 @@
 		"title": "Level 15 (CiRCLE Omnimix)",
 		"versionFilter": [
 			"circle-omni"
+		],
+		"where": "chart.level = '15'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a27506c21480e8225f",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "15-circleplus-usa",
+		"title": "Level 15 (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '15'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b470b92b4f",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "15-circleplus-intl",
+		"title": "Level 15 (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
 		],
 		"where": "chart.level = '15'"
 	},
@@ -39086,6 +39374,30 @@
 	},
 	{
 		"game": "maimaidx",
+		"id": "F1a27506c2146495f422",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "2-circleplus-usa",
+		"title": "Level 2 (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '2'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b35906eafa",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "2-circleplus-intl",
+		"title": "Level 2 (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
+		],
+		"where": "chart.level = '2'"
+	},
+	{
+		"game": "maimaidx",
 		"id": "F1a0918c9cb4a5faad32",
 		"inactive": false,
 		"searchTerms": [],
@@ -39249,6 +39561,30 @@
 		"title": "Level 3 (CiRCLE Omnimix)",
 		"versionFilter": [
 			"circle-omni"
+		],
+		"where": "chart.level = '3'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a27506c214c1ac058e",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "3-circleplus-usa",
+		"title": "Level 3 (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '3'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b372d7f480",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "3-circleplus-intl",
+		"title": "Level 3 (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
 		],
 		"where": "chart.level = '3'"
 	},
@@ -39422,6 +39758,30 @@
 	},
 	{
 		"game": "maimaidx",
+		"id": "F1a27506c214b9851e82",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "4-circleplus-usa",
+		"title": "Level 4 (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '4'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b3665bfed9",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "4-circleplus-intl",
+		"title": "Level 4 (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
+		],
+		"where": "chart.level = '4'"
+	},
+	{
+		"game": "maimaidx",
 		"id": "F1a0918c9cb412c3e7a9",
 		"inactive": false,
 		"searchTerms": [],
@@ -39585,6 +39945,30 @@
 		"title": "Level 5 (CiRCLE Omnimix)",
 		"versionFilter": [
 			"circle-omni"
+		],
+		"where": "chart.level = '5'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a27506c2146296d8e4",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "5-circleplus-usa",
+		"title": "Level 5 (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '5'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b3b59ea318",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "5-circleplus-intl",
+		"title": "Level 5 (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
 		],
 		"where": "chart.level = '5'"
 	},
@@ -39758,6 +40142,30 @@
 	},
 	{
 		"game": "maimaidx",
+		"id": "F1a27506c2147de2e4bc",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "6-circleplus-usa",
+		"title": "Level 6 (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '6'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b3c537848c",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "6-circleplus-intl",
+		"title": "Level 6 (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
+		],
+		"where": "chart.level = '6'"
+	},
+	{
+		"game": "maimaidx",
 		"id": "F1a0918c9cb4635c55aa",
 		"inactive": false,
 		"searchTerms": [],
@@ -39921,6 +40329,30 @@
 		"title": "Level 7 (CiRCLE Omnimix)",
 		"versionFilter": [
 			"circle-omni"
+		],
+		"where": "chart.level = '7'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a27506c2146133a0c6",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "7-circleplus-usa",
+		"title": "Level 7 (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '7'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b3179558db",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "7-circleplus-intl",
+		"title": "Level 7 (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
 		],
 		"where": "chart.level = '7'"
 	},
@@ -40094,6 +40526,30 @@
 	},
 	{
 		"game": "maimaidx",
+		"id": "F1a27506c2143235b8af",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "7p-circleplus-usa",
+		"title": "Level 7+ (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '7+'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b3f6e8555d",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "7p-circleplus-intl",
+		"title": "Level 7+ (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
+		],
+		"where": "chart.level = '7+'"
+	},
+	{
+		"game": "maimaidx",
 		"id": "F1a0918c9cb48b1d252f",
 		"inactive": false,
 		"searchTerms": [],
@@ -40257,6 +40713,30 @@
 		"title": "Level 8 (CiRCLE Omnimix)",
 		"versionFilter": [
 			"circle-omni"
+		],
+		"where": "chart.level = '8'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a27506c214333b2e37",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "8-circleplus-usa",
+		"title": "Level 8 (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '8'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b33e51f8cd",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "8-circleplus-intl",
+		"title": "Level 8 (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
 		],
 		"where": "chart.level = '8'"
 	},
@@ -40430,6 +40910,30 @@
 	},
 	{
 		"game": "maimaidx",
+		"id": "F1a27506c214dcd701b8",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "8p-circleplus-usa",
+		"title": "Level 8+ (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '8+'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b34120ac43",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "8p-circleplus-intl",
+		"title": "Level 8+ (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
+		],
+		"where": "chart.level = '8+'"
+	},
+	{
+		"game": "maimaidx",
 		"id": "F1a0918c9cb48b07b491",
 		"inactive": false,
 		"searchTerms": [],
@@ -40598,6 +41102,30 @@
 	},
 	{
 		"game": "maimaidx",
+		"id": "F1a27506c2143d22d4f7",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "9-circleplus-usa",
+		"title": "Level 9 (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '9'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b3f56f1756",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "9-circleplus-intl",
+		"title": "Level 9 (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
+		],
+		"where": "chart.level = '9'"
+	},
+	{
+		"game": "maimaidx",
 		"id": "F1a0918c9cb437dc781b",
 		"inactive": false,
 		"searchTerms": [],
@@ -40761,6 +41289,30 @@
 		"title": "Level 9+ (CiRCLE Omnimix)",
 		"versionFilter": [
 			"circle-omni"
+		],
+		"where": "chart.level = '9+'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a27506c2148097edbe",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "9p-circleplus-usa",
+		"title": "Level 9+ (CiRCLE PLUS International (USA))",
+		"versionFilter": [
+			"circleplus-usa"
+		],
+		"where": "chart.level = '9+'"
+	},
+	{
+		"game": "maimaidx",
+		"id": "F1a2745979b3793d697a",
+		"inactive": false,
+		"searchTerms": [],
+		"slug": "9p-circleplus-intl",
+		"title": "Level 9+ (CiRCLE PLUS International)",
+		"versionFilter": [
+			"circleplus-intl"
 		],
 		"where": "chart.level = '9+'"
 	},

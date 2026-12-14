@@ -252,6 +252,8 @@ export const GAME_MAIMAI_DX_CONF = {
 		circle: "CiRCLE",
 		"circle-omni": "CiRCLE Omnimix",
 		circleplus: "CiRCLE PLUS",
+		"circleplus-intl": "CiRCLE PLUS International",
+		"circleplus-usa": "CiRCLE PLUS International (USA)",
 	},
 
 	chartData: z.strictObject({
