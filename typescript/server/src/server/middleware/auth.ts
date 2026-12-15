@@ -189,11 +189,7 @@ export const RequirePermissions =
 
 		if (missingPerms.length > 0) {
 			log.info(
-				`IP ${req.ip} - userID ${
-					req[SYMBOL_TACHI_API_AUTH].userID
-				} had insufficient permissions for request ${req.method} ${
-					req.url
-				}. ${missingPerms.join(", ")}`,
+				`IP ${req.ip} - userID ${req[SYMBOL_TACHI_API_AUTH].userID} had insufficient permissions for ${req.method}: ${missingPerms.join(", ")}`,
 			);
 			return res.status(403).json({
 				success: false,
@@ -220,7 +216,7 @@ const CreateRequireNotGuest =
 		}
 
 		if (req[SYMBOL_TACHI_API_AUTH].userID === null) {
-			log.info(`Request to ${req.method} ${req.url} was attempted by guest.`);
+			log.info(`Request to ${req.method} was attempted by guest.`);
 			return res.status(401).json({
 				success: false,
 				[errorKeyName]: "This endpoint requires authentication.",

@@ -8,6 +8,7 @@ import {
 } from "#server/middleware/auth";
 import { RequireBokutachi, RequireKamaitachi } from "#server/middleware/type-require";
 import { FormatUserDoc, GetUserWithID } from "#utils/user";
+import { RedactForLog } from "bliss";
 import { Router } from "express";
 
 import barbatosIR from "./barbatos/router";
@@ -20,39 +21,18 @@ import uscIR from "./usc/router";
 
 const router: Router = Router({ mergeParams: true });
 
-router.use(async (req, res, next) => {
-	if (!req[SYMBOL_TACHI_API_AUTH]) {
-		log.debug(
-			{
-				body: req.body,
-				query: req.query,
-				url: req.url,
-			},
-			`IR import request received from: ${req.header("Authorization")}`,
-		);
-
-		next();
-		return;
-	}
-
-	let user;
-
-	if (req[SYMBOL_TACHI_API_AUTH].userID) {
-		user = await GetUserWithID(req[SYMBOL_TACHI_API_AUTH].userID);
-	} else {
-		user = null;
-	}
+router.use(async (req, _res, next) => {
+	const userID = req[SYMBOL_TACHI_API_AUTH]?.userID;
+	const user = userID ? await GetUserWithID(userID) : null;
 
 	log.debug(
 		{
-			user,
-			body: req.body,
-			query: req.query,
-			url: req.url,
+			userID: user?.id ?? null,
+			body: RedactForLog(req.body),
+			query: RedactForLog(req.query),
 		},
 		`IR import request received from: ${user ? FormatUserDoc(user) : "Unknown"}`,
 	);
-
 	next();
 });
 

@@ -48,7 +48,7 @@ export function createRateLimiter(
 			return;
 		}
 
-		log.warn({ url: req.url, method: req.method }, `User ${key} hit rate limit.`);
+		log.warn({ method: req.method }, `User ${key} hit rate limit.`);
 
 		res.status(429).json({
 			success: false,

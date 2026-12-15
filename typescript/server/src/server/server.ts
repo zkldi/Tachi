@@ -188,13 +188,11 @@ const MAIN_ERR_HANDLER: express.ErrorRequestHandler = (err, req, res, _next) => 
 		if (expErr.status === 400 && "body" in expErr) {
 			log.info(
 				{
-					url: req.originalUrl,
-
 					userID: req[SYMBOL_TACHI_API_AUTH]?.userID,
 				},
 				`JSON Parsing Error?`,
 			);
-			return res.status(400).send({ success: false, description: err.message });
+			return res.status(400).send({ success: false, description: "Invalid JSON body." });
 		}
 
 		// else, this isn't a JSON parsing error
@@ -210,7 +208,7 @@ const MAIN_ERR_HANDLER: express.ErrorRequestHandler = (err, req, res, _next) => 
 		});
 	}
 
-	log.error({ url: req.originalUrl, body: req.body }, `MAIN_ERR_HANDLER hit by request.`);
+	log.error({ method: req.method }, "MAIN_ERR_HANDLER hit by request.");
 
 	const unknownErr = err as unknown;
 
@@ -223,9 +221,8 @@ const MAIN_ERR_HANDLER: express.ErrorRequestHandler = (err, req, res, _next) => 
 
 	log.error(
 		{
-			err: unknownErr,
-			url: req.originalUrl,
-			authInfo: req[SYMBOL_TACHI_API_AUTH],
+			errorType: unknownErr instanceof Error ? unknownErr.name : typeof unknownErr,
+			method: req.method,
 		},
 		"Fatal error propagated to server root? ",
 	);
