@@ -55,11 +55,6 @@ export const ACTION_UpdateGoalSubscription = MakeAction(
 			return { newGoalID: oldGoalID, changed: false };
 		}
 
-		await DB.deleteFrom("goal_sub")
-			.where("goal_sub.goal_id", "=", oldGoalID)
-			.where("goal_sub.user_id", "=", userID)
-			.execute();
-
 		const subResult = await SubscribeToGoal(userID, newGoal, true);
 
 		if (
@@ -71,6 +66,11 @@ export const ACTION_UpdateGoalSubscription = MakeAction(
 				"Your updated goal conflicts with an existing subscription.",
 			);
 		}
+
+		await DB.deleteFrom("goal_sub")
+			.where("goal_sub.goal_id", "=", oldGoalID)
+			.where("goal_sub.user_id", "=", userID)
+			.execute();
 
 		return { newGoalID: newGoal.goalID, changed: true };
 	},
