@@ -5,7 +5,7 @@ import { GetChartsBySongId } from "#lib/db-formats/chart";
 import { LoadScoreDocumentById } from "#lib/db-formats/score";
 import { GetSongByID } from "#lib/db-formats/song";
 import { log } from "#lib/log/log";
-import { withScore, withScoreOwner } from "#lib/router/middleware";
+import { withPermission, withScore, withScoreOwner } from "#lib/router/middleware";
 import { success } from "#lib/router/typed-router";
 import { API_V1_ROUTER } from "#server/router/api/v1/_singleton";
 import { GetUserWithID } from "#utils/user";
@@ -53,6 +53,7 @@ API_V1_ROUTER.add("GET /scores/:scoreID", withScore, async ({ input, ctx }) => {
  */
 API_V1_ROUTER.add(
 	"PATCH /scores/:scoreID",
+	withPermission("customise_score"),
 	withScore,
 	withScoreOwner,
 	async ({ input, ctx, req }) => {
@@ -109,23 +110,27 @@ API_V1_ROUTER.add(
  *
  * @name DELETE /api/v1/scores/:scoreID
  */
-API_V1_ROUTER.add("DELETE /scores/:scoreID", async ({ input, params, req }) => {
-	const auth = req[SYMBOL_TACHI_API_AUTH];
+API_V1_ROUTER.add(
+	"DELETE /scores/:scoreID",
+	withPermission("delete_score"),
+	async ({ input, params, req }) => {
+		const auth = req[SYMBOL_TACHI_API_AUTH];
 
-	if (auth.userID === null) {
-		throw new ExpectedErr(401, "Authentication is required.");
-	}
+		if (auth.userID === null) {
+			throw new ExpectedErr(401, "Authentication is required.");
+		}
 
-	const user = await GetUserWithID(auth.userID);
+		const user = await GetUserWithID(auth.userID);
 
-	if (!user) {
-		throw new ExpectedErr(401, "Authentication is required.");
-	}
+		if (!user) {
+			throw new ExpectedErr(401, "Authentication is required.");
+		}
 
-	await ACTION_DeleteScore(
-		{ acct: { id: user.id, username: user.username }, ip: req.ip },
-		{ blacklist: input.blacklist, id: params.scoreID },
-	);
+		await ACTION_DeleteScore(
+			{ acct: { id: user.id, username: user.username }, ip: req.ip },
+			{ blacklist: input.blacklist, id: params.scoreID },
+		);
 
-	return success("Successfully deleted score.", {});
-});
+		return success("Successfully deleted score.", {});
+	},
+);

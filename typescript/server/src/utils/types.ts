@@ -41,6 +41,7 @@ declare module "express-serve-static-core" {
 }
 
 export interface TachiSessionData {
+	authVersion?: number;
 	user: UserDocument;
 	settings: UserSettingsDocument;
 }

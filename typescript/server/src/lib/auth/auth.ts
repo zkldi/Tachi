@@ -212,14 +212,21 @@ export async function ValidateCaptcha(
 	return hcr.success;
 }
 
-export function MountAuthCookie(
+export async function MountAuthCookie(
 	req: Express.Request,
 	user: UserDocument,
 	settings: UserSettingsDocument,
 ) {
+	const account = await DB.selectFrom("account")
+		.select("auth_version")
+		.where("id", "=", user.id)
+		.limit(1)
+		.executeTakeFirstOrThrow();
+
 	req.session.tachi = {
 		user,
 		settings,
+		authVersion: account.auth_version,
 	};
 
 	req.session.cookie.maxAge = 3.154e10;

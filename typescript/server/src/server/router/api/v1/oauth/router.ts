@@ -40,15 +40,19 @@ API_V1_ROUTER.add("POST /oauth/token", async ({ input, req }) => {
  *
  * @name POST /api/v1/oauth/create-code
  */
-API_V1_ROUTER.add("POST /oauth/create-code", async ({ req }) => {
+API_V1_ROUTER.add("POST /oauth/create-code", async ({ input, req }) => {
 	if (!req.session.tachi?.user) {
 		throw new ExpectedErr(401, "You are not authenticated.");
+	}
+
+	if (!input.clientID) {
+		throw new ExpectedErr(400, "clientID is required.");
 	}
 
 	const user = req.session.tachi.user;
 	const taker = { acct: { id: user.id, username: user.username }, ip: req.ip };
 
-	const doc = await ACTION_CreateOAuth2AuthCode(taker, {});
+	const doc = await ACTION_CreateOAuth2AuthCode(taker, { clientID: input.clientID });
 
 	return success("Successfully created code.", doc);
 });

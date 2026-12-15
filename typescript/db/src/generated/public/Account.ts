@@ -52,6 +52,8 @@ export default interface AccountTable {
   can_submit_quests: ColumnType<boolean, boolean | undefined, boolean>;
 
   can_import_provided_class: ColumnType<boolean, boolean | undefined, boolean>;
+
+  auth_version: ColumnType<number, number | undefined, number>;
 }
 
 export type Account = Selectable<AccountTable>;

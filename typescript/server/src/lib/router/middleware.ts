@@ -543,6 +543,10 @@ export const withAdmin = async (req: Request): Promise<Record<never, never>> => 
 		throw new ExpectedErr(401, "You are not authenticated.");
 	}
 
+	if (auth.token !== null || req.session.tachi?.user.id !== auth.userID) {
+		throw new ExpectedErr(403, "Admin routes require a session.");
+	}
+
 	const userDoc = await GetUserWithID(auth.userID);
 
 	if (!userDoc) {

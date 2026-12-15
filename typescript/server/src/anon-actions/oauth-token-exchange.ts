@@ -57,11 +57,17 @@ export const ANON_ACTION_OAuthTokenExchange = MakeAnonAction(
 			const deleted = await txn
 				.deleteFrom("priv_oauth2_auth_token")
 				.where("token", "=", input.code)
+				.where("client_id", "=", input.client_id)
+				.where("redirect_uri", "=", input.redirect_uri)
+				.where("created_on", ">", new Date(Date.now() - 10 * 60_000).toISOString())
 				.returning("user_id")
 				.executeTakeFirst();
 
 			if (!deleted) {
-				throw new ExpectedErr(404, `This code does not exist.`);
+				throw new ExpectedErr(
+					400,
+					"This code is invalid, expired, or belongs to another client.",
+				);
 			}
 
 			await txn

@@ -128,6 +128,32 @@ describe("ACTION_UpdateGoalSubscription", () => {
 		expect(oldSub).toBeUndefined();
 	});
 
+	it("keeps the old subscription when the replacement already exists", async () => {
+		const { goalID: oldGoalID } = await ACTION_AddGoal(taker, {
+			...baseInput,
+			userID,
+			charts: { type: "single", data: chartId },
+		});
+		const secondChart = await seedMinimalIidxSpChart();
+		await ACTION_AddGoal(taker, {
+			...baseInput,
+			userID,
+			charts: { type: "single", data: secondChart },
+		});
+
+		await expect(
+			ACTION_UpdateGoalSubscription(taker, {
+				...baseInput,
+				userID,
+				oldGoalID,
+				charts: { type: "single", data: secondChart },
+			}),
+		).rejects.toMatchObject({ code: 409 });
+
+		const oldSub = await GetGoalSubscriptionForIDGuaranteed(oldGoalID, userID);
+		expect(oldSub).toBeDefined();
+	});
+
 	it("writes a GOOD action row on success", async () => {
 		const { goalID: oldGoalID } = await ACTION_AddGoal(taker, {
 			...baseInput,

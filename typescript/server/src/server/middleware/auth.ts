@@ -66,15 +66,25 @@ function CreateSetRequestPermissions(errorKeyName: string): Array<RequestHandler
 			const maybeSession = req.session as (Partial<SessionData> & Session) | undefined;
 
 			if (maybeSession?.tachi?.user.id !== undefined) {
-				req[SYMBOL_TACHI_API_AUTH] = {
-					userID: maybeSession.tachi.user.id,
-					identifier: `Session-Key ${maybeSession.tachi.user.id}`,
-					token: null,
-					permissions: ALL_PERMISSIONS,
-					fromAPIClient: null,
-				};
-				next();
-				return;
+				const account = await DB.selectFrom("account")
+					.select("auth_version")
+					.where("id", "=", maybeSession.tachi.user.id)
+					.limit(1)
+					.executeTakeFirst();
+
+				if (!account || account.auth_version !== (maybeSession.tachi.authVersion ?? 0)) {
+					req.session.tachi = undefined;
+				} else {
+					req[SYMBOL_TACHI_API_AUTH] = {
+						userID: maybeSession.tachi.user.id,
+						identifier: `Session-Key ${maybeSession.tachi.user.id}`,
+						token: null,
+						permissions: ALL_PERMISSIONS,
+						fromAPIClient: null,
+					};
+					next();
+					return;
+				}
 			}
 
 			const header = req.header("Authorization");
@@ -179,11 +189,7 @@ export const RequirePermissions =
 
 		if (missingPerms.length > 0) {
 			log.info(
-				`IP ${req.ip} - userID ${
-					req[SYMBOL_TACHI_API_AUTH].userID
-				} had insufficient permissions for request ${req.method} ${
-					req.url
-				}. ${missingPerms.join(", ")}`,
+				`IP ${req.ip} - userID ${req[SYMBOL_TACHI_API_AUTH].userID} had insufficient permissions for ${req.method}: ${missingPerms.join(", ")}`,
 			);
 			return res.status(403).json({
 				success: false,
@@ -210,7 +216,7 @@ const CreateRequireNotGuest =
 		}
 
 		if (req[SYMBOL_TACHI_API_AUTH].userID === null) {
-			log.info(`Request to ${req.method} ${req.url} was attempted by guest.`);
+			log.info(`Request to ${req.method} was attempted by guest.`);
 			return res.status(401).json({
 				success: false,
 				[errorKeyName]: "This endpoint requires authentication.",

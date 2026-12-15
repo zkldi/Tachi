@@ -4,6 +4,7 @@ import type { APITokenDocument } from "tachi-common";
 import { SYMBOL_TACHI_API_AUTH } from "#lib/constants/tachi";
 import { log } from "#lib/log/log";
 import { TachiConfig } from "#lib/setup/config";
+import { RedactForLog } from "bliss";
 
 // https://stackoverflow.com/a/64546368/11885828
 // Taken from Jonathan Turnock - This is an *incredibly* nice
@@ -17,24 +18,13 @@ const ResJsonInteceptor = (res: Response, json: Response["json"]) => (content: u
 };
 
 export const RequestLoggerMiddleware: RequestHandler = (req, res, next) => {
-	const safeBody: Record<string, unknown> = {};
-
-	for (const [k, v] of Object.entries(req.safeBody)) {
-		// Keys that start with ! are private information,
-		// and should not ever be logged.
-		if (k.startsWith("!")) {
-			safeBody[k] = "[OMITTED]";
-		} else {
-			safeBody[k] = v;
-		}
-	}
-
 	log.debug(
 		{
-			query: req.query,
-			body: safeBody,
+			method: req.method,
+			query: RedactForLog(req.query),
+			body: RedactForLog(req.safeBody),
 		},
-		`Received request ${req.method} ${req.originalUrl}.`,
+		"Received request.",
 	);
 
 	// @ts-expect-error we're doing some wacky monkey patching
@@ -53,16 +43,11 @@ export const RequestLoggerMiddleware: RequestHandler = (req, res, next) => {
 			return;
 		}
 
-		// @ts-expect-error set by {@link ResJsonInteceptor} when handlers use `res.json`
-		const responseBody: unknown | undefined = res.contentBody;
-
 		const contents = {
 			statusCode: res.statusCode,
-			requestQuery: req.query,
-			requestBody: safeBody,
-			// Explains validation/import failures etc.; otherwise logs only show the status code.
-			...(responseBody !== undefined && res.statusCode >= 400 && { responseBody }),
-
+			route: req.route?.path ?? null,
+			requestQuery: RedactForLog(req.query),
+			requestBody: RedactForLog(req.safeBody),
 			// This might actually be undefined, as it could be called in some weird scenarios?
 			from: (req[SYMBOL_TACHI_API_AUTH] as APITokenDocument | undefined)?.userID ?? null,
 			fromIp: req.ip,
@@ -77,11 +62,11 @@ export const RequestLoggerMiddleware: RequestHandler = (req, res, next) => {
 				level = "debug";
 			}
 
-			log[level](contents, `(${req.method} ${req.originalUrl}) Returned ${res.statusCode}.`);
+			log[level](contents, `(${req.method}) Returned ${res.statusCode}.`);
 		} else if (res.statusCode < 500) {
-			log.info(contents, `(${req.method} ${req.originalUrl}) Returned ${res.statusCode}.`);
+			log.info(contents, `(${req.method}) Returned ${res.statusCode}.`);
 		} else {
-			log.error(contents, `(${req.method} ${req.originalUrl}) Returned ${res.statusCode}.`);
+			log.error(contents, `(${req.method}) Returned ${res.statusCode}.`);
 		}
 	});
 

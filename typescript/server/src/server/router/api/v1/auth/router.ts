@@ -87,7 +87,7 @@ API_V1_ROUTER.add("POST /auth/login", aggressiveRL, async ({ input, req, res }) 
 
 	const settings = await GetSettingsForUser(requestedUser.id);
 
-	MountAuthCookie(req, user, settings);
+	await MountAuthCookie(req, user, settings);
 
 	log.debug(`${FormatUserDoc(requestedUser)} Logged in.`);
 
@@ -123,7 +123,7 @@ API_V1_ROUTER.add("POST /auth/register", aggressiveRL, async ({ input, req }) =>
 
 	const settings = await GetSettingsForUser(user.id);
 
-	MountAuthCookie(req, user, settings);
+	await MountAuthCookie(req, user, settings);
 
 	return success(`Successfully created account ${input.username}!`, user);
 });

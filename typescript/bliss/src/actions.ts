@@ -1,6 +1,7 @@
 import { type ZodObject } from "zod";
 
 import { AppendLogCtx, log as baseLogger } from "./log";
+import { RedactForLog } from "./redact-for-log";
 
 export type ActionResult = "BAD" | "GOOD" | "THROW";
 
@@ -89,7 +90,7 @@ export function MakeActionGuts({
 
 		const log = AppendLogCtx(kind, baseLogger);
 
-		log.debug({ input: OmitPrivate(input) }, "Action started");
+		log.debug({ input: RedactForLog(OmitPrivate(input)) }, "Action started");
 
 		try {
 			const inputParsed = inputSchema.safeParse(input);
@@ -107,14 +108,20 @@ export function MakeActionGuts({
 
 			if (!outputParsed.success) {
 				log.error(
-					{ errors: outputParsed.error.issues, output: OmitPrivate(retval ?? {}) },
+					{
+						issueCount: outputParsed.error.issues.length,
+						output: RedactForLog(OmitPrivate(retval ?? {})),
+					},
 					`Action ${kind} returned invalid output`,
 				);
 			}
 
 			outputJSON = JSON.stringify(OmitPrivate(retval ?? {}));
 			log.debug(
-				{ input: OmitPrivate(input), output: OmitPrivate(retval ?? {}) },
+				{
+					input: RedactForLog(OmitPrivate(input)),
+					output: RedactForLog(OmitPrivate(retval ?? {})),
+				},
 				`Action ${kind} succeeded`,
 			);
 
@@ -122,13 +129,19 @@ export function MakeActionGuts({
 		} catch (e) {
 			if (ExpectedErr.is(e)) {
 				log.info(
-					{ code: e.code, input: OmitPrivate(input), reason: e.reason },
+					{ code: e.code, input: RedactForLog(OmitPrivate(input)) },
 					`Action ${kind} failed`,
 				);
 				outputJSON = JSON.stringify({ code: e.code, reason: e.reason });
 				result = "BAD";
 			} else {
-				log.error({ err: e, input: OmitPrivate(input) }, `Action ${kind} threw`);
+				log.error(
+					{
+						errorType: e instanceof Error ? e.name : typeof e,
+						input: RedactForLog(OmitPrivate(input)),
+					},
+					`Action ${kind} threw`,
+				);
 
 				outputJSON = JSON.stringify({ reason: String(e) });
 				result = "THROW";

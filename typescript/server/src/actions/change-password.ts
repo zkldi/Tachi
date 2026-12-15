@@ -2,6 +2,7 @@ import { MakeAction } from "#lib/actions/actions";
 import { HashPassword, PasswordCompare } from "#lib/auth/auth";
 import DB from "#services/pg/db";
 import { ExpectedErr } from "bliss";
+import { sql } from "kysely";
 
 export const ACTION_ChangePassword = MakeAction(
 	"CHANGE_PASSWORD",
@@ -33,6 +34,16 @@ export const ACTION_ChangePassword = MakeAction(
 					.set({
 						password: newPasswordHash,
 					})
+					.where("user_id", "=", taker.acct.id)
+					.execute();
+
+				await txn
+					.updateTable("account")
+					.set({ auth_version: sql`auth_version + 1` })
+					.where("id", "=", taker.acct.id)
+					.execute();
+				await txn
+					.deleteFrom("priv_api_token")
 					.where("user_id", "=", taker.acct.id)
 					.execute();
 			});

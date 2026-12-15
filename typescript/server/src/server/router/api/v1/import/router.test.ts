@@ -7,6 +7,18 @@ import { afterAll, describe, expect, it } from "vitest";
 afterAll(() => CloseServerConnection());
 
 describe("POST /api/v1/import/from-api", () => {
+	it("rejects a token without submit_score before queuing work", async () => {
+		const { id: userId } = await seedUser({ username: "from_api_no_permission" });
+		await seedApiToken({ token: "from_api_no_permission", userId });
+
+		const res = await mockApi
+			.post("/api/v1/import/from-api")
+			.set("Authorization", "Bearer from_api_no_permission")
+			.send({ importType: "api/cg-dev-sdvx" });
+
+		expect(res.status).toBe(403);
+	});
+
 	it("returns 400 when the import type is not enabled on this instance", async () => {
 		const { id: userId } = await seedUser({
 			username: "from_api_disabled_type",

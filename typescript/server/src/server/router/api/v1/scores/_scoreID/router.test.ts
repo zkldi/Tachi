@@ -207,7 +207,19 @@ describe("PATCH /api/v1/scores/:scoreID", () => {
 		expect(String(res.body.description)).toMatch(/not authorised/iu);
 	});
 
-	it.todo("enforce customise_score API token permission (not enforced on this route today)");
+	it("rejects a token without customise_score", async () => {
+		await DB.updateTable("priv_api_token")
+			.set({ pm_customise_score: null })
+			.where("token", "=", "fake_api_token")
+			.execute();
+
+		const res = await mockApi
+			.patch("/api/v1/scores/TESTING_SCORE_ID")
+			.set("Authorization", "Bearer fake_api_token")
+			.send({ highlight: true });
+
+		expect(res.status).toBe(403);
+	});
 });
 
 describe("DELETE /api/v1/scores/:scoreID", () => {
@@ -260,7 +272,20 @@ describe("DELETE /api/v1/scores/:scoreID", () => {
 		expect(res.status).toBe(403);
 	});
 
-	it.todo("enforce delete_score API token permission (not enforced on this route today)");
+	it("rejects a token without delete_score", async () => {
+		await seedApiToken({ token: "no_delete_permission", userId: 1 });
+
+		const res = await mockApi
+			.delete("/api/v1/scores/TESTING_SCORE_ID")
+			.set("Authorization", "Bearer no_delete_permission");
+
+		expect(res.status).toBe(403);
+		const score = await DB.selectFrom("score")
+			.select("id")
+			.where("id", "=", "TESTING_SCORE_ID")
+			.executeTakeFirst();
+		expect(score).toBeDefined();
+	});
 
 	it("allows an admin to delete another user's score via session", async () => {
 		await DB.updateTable("account").set({ auth_level: "admin" }).where("id", "=", 1).execute();

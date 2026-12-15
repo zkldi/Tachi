@@ -1,6 +1,7 @@
 import type { RequestHandler } from "express-serve-static-core";
 
 import { log } from "#lib/log/log";
+import { RedactForLog } from "bliss";
 import {
 	type ErrorMessages,
 	type MiddlewareErrorHandler,
@@ -42,11 +43,8 @@ const API_ERR_HANDLER =
 		}
 
 		log[logLevel](
-			{
-				userVal: error.userVal,
-				fullObj: req.method === "GET" ? req.query : req.safeBody,
-			},
-			`Prudence rejection: ${error.message}, ${stringVal} [K:${error.keychain}]`,
+			{ fullObj: RedactForLog(req.method === "GET" ? req.query : req.safeBody) },
+			`Prudence rejection: ${error.message} [K:${error.keychain}]`,
 		);
 
 		return res.status(400).json({

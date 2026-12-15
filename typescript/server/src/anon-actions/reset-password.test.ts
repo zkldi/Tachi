@@ -1,3 +1,4 @@
+import { seedApiToken } from "#actions/test-utils/api-tokens";
 import { PasswordCompare } from "#lib/auth/auth";
 import DB from "#services/pg/db";
 import { seedResetToken, seedUser } from "#test-utils/pg-fixtures";
@@ -61,6 +62,27 @@ describe("ANON_ACTION_ResetPassword", () => {
 			.executeTakeFirstOrThrow();
 
 		expect(await PasswordCompare(user.password, cred.password)).toBe(false);
+	});
+
+	it("revokes API tokens and invalidates existing sessions", async () => {
+		await seedResetToken(user.id);
+		await seedApiToken({ token: "reset_previous_token", userId: user.id });
+
+		await ANON_ACTION_ResetPassword(taker, {
+			code: "VALID_RESET_TOKEN",
+			"!password": "new_secure_password",
+		});
+
+		const account = await DB.selectFrom("account")
+			.select("auth_version")
+			.where("id", "=", user.id)
+			.executeTakeFirstOrThrow();
+		const token = await DB.selectFrom("priv_api_token")
+			.select("token")
+			.where("token", "=", "reset_previous_token")
+			.executeTakeFirst();
+		expect(account.auth_version).toBe(1);
+		expect(token).toBeUndefined();
 	});
 
 	it("writes a GOOD action row to the audit log on success", async () => {

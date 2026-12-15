@@ -540,14 +540,12 @@ API_V1_ROUTER.add("DELETE /proposals/:proposalID", async ({ req, params }) => {
 	const cfg = ServerConfig.GITHUB_APP_CONFIG!;
 
 	const row = await DB.selectFrom("quest_proposal")
-		.innerJoin("account", "account.id", "quest_proposal.user_id")
 		.select([
 			"quest_proposal.row_id",
 			"quest_proposal.github_pr_number",
 			"quest_proposal.github_branch",
 			"quest_proposal.status",
 			"quest_proposal.user_id",
-			"account.auth_level",
 		])
 		.where("quest_proposal.row_id", "=", params.proposalID)
 		.limit(1)
@@ -558,7 +556,12 @@ API_V1_ROUTER.add("DELETE /proposals/:proposalID", async ({ req, params }) => {
 	}
 
 	const isOwner = row.user_id === sessionUser.id;
-	const isAdmin = row.auth_level === "admin";
+	const requester = await DB.selectFrom("account")
+		.select("auth_level")
+		.where("id", "=", sessionUser.id)
+		.limit(1)
+		.executeTakeFirst();
+	const isAdmin = requester?.auth_level === "admin";
 
 	if (!isOwner && !isAdmin) {
 		throw new ExpectedErr(403, "You can only withdraw your own proposals.");

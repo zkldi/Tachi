@@ -4,6 +4,7 @@ import { Client, type CommandInteraction, Intents, type SelectMenuInteraction } 
 
 import { Env, ServerConfig } from "./config";
 import { handleIsCommand } from "./interaction-handlers/handle-is-command";
+import { CreateOAuthState } from "./oauth-state";
 import { GetUserAndTokenForDiscordID } from "./query/user-map";
 import { app, MountFallbackHandlers } from "./server/server";
 import { ClosePgConnection } from "./services/pg/db";
@@ -80,7 +81,8 @@ client.on("interactionCreate", async (interaction) => {
  * If a user tries to do anything without auth, Tell them to authenticate.
  */
 async function RequireUserAuth(interaction: CommandInteraction | SelectMenuInteraction) {
-	const oAuthLink = `${Env.TACHI_SERVER_LOCATION}/oauth/request-auth?clientID=${Env.OAUTH_CLIENT_ID}&context=${interaction.user.id}`;
+	const state = await CreateOAuthState(interaction.user.id);
+	const oAuthLink = `${Env.TACHI_SERVER_LOCATION}/oauth/request-auth?clientID=${Env.OAUTH_CLIENT_ID}&context=${state}`;
 
 	const dmChannel = await interaction.user.createDM();
 
