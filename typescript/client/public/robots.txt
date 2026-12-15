@@ -1,1 +1,3 @@
-# We have no special rules. This is probably OK!
+#  God, my hubris from five years ago. I love the world and everything in it.
+User-agent: *
+Disallow: /
