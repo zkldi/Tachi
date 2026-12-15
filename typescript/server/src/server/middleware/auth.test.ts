@@ -122,6 +122,18 @@ describe("SetRequestPermissions", () => {
 			fromAPIClient: null,
 		});
 	});
+
+	it("rejects a session issued before a password reset", async () => {
+		const { id: userId } = await seedUser({ username: "stale_session_user" });
+		await DB.updateTable("account").set({ auth_version: 1 }).where("id", "=", userId).execute();
+
+		const { req } = await expressRequestMock(SetRequestPermissions, {
+			session: { tachi: { user: { id: userId }, settings: {}, authVersion: 0 } },
+		} as never);
+
+		expect(req[SYMBOL_TACHI_API_AUTH].userID).toBeNull();
+		expect(req.session.tachi).toBeUndefined();
+	});
 });
 
 describe("RejectIfBanned (integration)", () => {
