@@ -2,7 +2,7 @@ import { SIXTEEN_MEGABTYES } from "#lib/constants/filesize";
 import { SYMBOL_TACHI_API_AUTH } from "#lib/constants/tachi";
 import { log } from "#lib/log/log";
 import { withPermission } from "#lib/router/middleware";
-import { success } from "#lib/router/typed-router";
+import { success, wrapExpressMiddleware } from "#lib/router/typed-router";
 import {
 	deleteOrphanScoreForUser,
 	DeorphanScores,
@@ -107,31 +107,36 @@ API_V1_ROUTER.rawAdd(
  *
  * @name POST /api/v1/import/from-api
  */
-API_V1_ROUTER.add("POST /import/from-api", ({ input, req }) => {
-	const importType = assertEnabledApiImportType(input.importType);
-	const importID = Random20Hex();
-	const userID = req[SYMBOL_TACHI_API_AUTH].userID!;
-	const userIntent = req.header("X-User-Intent")?.toLowerCase() === "true";
+API_V1_ROUTER.add(
+	"POST /import/from-api",
+	withPermission("submit_score"),
+	wrapExpressMiddleware(ScoreImportRateLimiter),
+	({ input, req }) => {
+		const importType = assertEnabledApiImportType(input.importType);
+		const importID = Random20Hex();
+		const userID = req[SYMBOL_TACHI_API_AUTH].userID!;
+		const userIntent = req.header("X-User-Intent")?.toLowerCase() === "true";
 
-	void EnqueueScoreImportJob({
-		importID,
-		importType,
-		parserArguments: [userID],
-		userID,
-		userIntent,
-	});
-
-	return {
-		$status: 202,
-		body: {
+		void EnqueueScoreImportJob({
 			importID,
-			url: `${ServerConfig.OUR_URL}/api/v1/imports/${importID}/poll-status`,
-		},
-		description:
-			"Import loaded into queue. You can poll the provided URL for information on when its complete.",
-		success: true,
-	};
-});
+			importType,
+			parserArguments: [userID],
+			userID,
+			userIntent,
+		});
+
+		return {
+			$status: 202,
+			body: {
+				importID,
+				url: `${ServerConfig.OUR_URL}/api/v1/imports/${importID}/poll-status`,
+			},
+			description:
+				"Import loaded into queue. You can poll the provided URL for information on when its complete.",
+			success: true,
+		};
+	},
+);
 
 /**
  * Self-report PROVIDED classes (dan, emblem, etc.) for a game.
