@@ -7,6 +7,7 @@ import express, { type Express } from "express";
 import accountLinkedHtml from "../../pages/account-linked.html" with { type: "text" };
 import { ANON_ACTION_Register } from "../anon-actions/register";
 import { Env } from "../config";
+import { ConsumeOAuthState } from "../oauth-state";
 import { RequestTypes, TachiServerV1Get, TachiServerV1Request } from "../utils/fetch-tachi";
 import { VERSION_PRETTY } from "../version";
 import { HandleClassUpdateV1 } from "../webhook-handlers/class-update";
@@ -58,6 +59,11 @@ app.get("/oauth/callback", async (req, res) => {
 		return res.status(400).send("Bad Request.");
 	}
 
+	const discordID = await ConsumeOAuthState(req.query.context);
+	if (!discordID) {
+		return res.status(400).send("Invalid or expired authentication link.");
+	}
+
 	const tokenRes = await TachiServerV1Request<APITokenDocument>(
 		RequestTypes.POST,
 		"/oauth/token",
@@ -72,16 +78,13 @@ app.get("/oauth/callback", async (req, res) => {
 	);
 
 	if (!tokenRes.success) {
-		log.error(
-			`Failed to convert code ${req.query.code} to a token. ${tokenRes.description} Cannot auth.`,
-		);
+		log.error(`Failed to exchange OAuth code. ${tokenRes.description}`);
 		return res.status(401).json({
 			success: false,
 			description: "Failed to authenticate.",
 		});
 	}
 
-	const discordID = req.query.context;
 	const apiToken = tokenRes.body.token!;
 
 	const whoamiRes = await TachiServerV1Get<UserDocument>("/users/me", apiToken);
