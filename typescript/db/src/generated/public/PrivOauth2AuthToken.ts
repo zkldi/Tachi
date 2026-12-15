@@ -14,6 +14,10 @@ export default interface PrivOauth2AuthTokenTable {
   created_on: ColumnType<string, string, string>;
 
   user_id: ColumnType<account_id, account_id, account_id>;
+
+  client_id: ColumnType<string, string, string>;
+
+  redirect_uri: ColumnType<string, string, string>;
 }
 
 export type PrivOauth2AuthToken = Selectable<PrivOauth2AuthTokenTable>;

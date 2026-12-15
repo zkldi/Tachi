@@ -96,6 +96,8 @@ function OAuthRequestAuthMain({
 								"/oauth/create-code",
 								{
 									method: "POST",
+									body: JSON.stringify({ clientID: client.clientID }),
+									headers: { "Content-Type": "application/json" },
 								},
 								false,
 								true,
@@ -107,7 +109,10 @@ function OAuthRequestAuthMain({
 
 							const redirectURL = new URL(client.redirectUri!);
 
-							if (redirectURL.protocol !== "https:" && redirectURL.protocol !== "http:") {
+							if (
+								redirectURL.protocol !== "https:" &&
+								redirectURL.protocol !== "http:"
+							) {
 								return;
 							}
 

@@ -1351,7 +1351,7 @@ export const API_V1_SPEC = {
 
 	"POST /oauth/create-code": {
 		description: "Create an OAuth2 authorization code (session auth required).",
-		input: z.object({}),
+		input: z.object({ clientID: z.string().optional() }),
 		output: z.strictObject({
 			code: z.string(),
 			userID: z.number(),

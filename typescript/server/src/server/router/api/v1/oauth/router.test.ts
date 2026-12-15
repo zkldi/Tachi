@@ -43,6 +43,8 @@ describe("POST /api/v1/oauth/token", () => {
 			.values({
 				token: authCode,
 				user_id: userId,
+				client_id: clientId,
+				redirect_uri: redirectUri,
 				created_on: new Date().toISOString(),
 			})
 			.execute();
@@ -84,7 +86,7 @@ describe("POST /api/v1/oauth/token", () => {
 		expect(codeRow).toBeUndefined();
 	});
 
-	it("returns 404 for invalid code", async () => {
+	it("returns 400 for invalid code", async () => {
 		const res = await mockApi.post(`/api/v1/oauth/token`).send({
 			client_id: clientId,
 			client_secret: clientSecret,
@@ -93,7 +95,32 @@ describe("POST /api/v1/oauth/token", () => {
 			code: "invalidcode",
 		});
 
-		expect(res.status).toBe(404);
+		expect(res.status).toBe(400);
+	});
+
+	it("does not redeem another client's authorization code", async () => {
+		await seedApiClient({
+			clientId: "OTHER_CLIENT",
+			authorId: userId,
+			clientSecret: "OTHER_SECRET",
+			redirectUri,
+			submitScore: true,
+		});
+
+		const res = await mockApi.post("/api/v1/oauth/token").send({
+			client_id: "OTHER_CLIENT",
+			client_secret: "OTHER_SECRET",
+			grant_type: "authorization_code",
+			redirect_uri: redirectUri,
+			code: authCode,
+		});
+
+		expect(res.status).toBe(400);
+		const code = await DB.selectFrom("priv_oauth2_auth_token")
+			.select("token")
+			.where("token", "=", authCode)
+			.executeTakeFirst();
+		expect(code).toBeDefined();
 	});
 
 	it("returns 404 for invalid client id", async () => {
@@ -148,7 +175,15 @@ describe("POST /api/v1/oauth/create-code", () => {
 		});
 		const cookie = await loginAs("oauth_code_user");
 
-		const res = await mockApi.post("/api/v1/oauth/create-code").set("Cookie", cookie);
+		await seedApiClient({
+			clientId: "CODE_CLIENT",
+			authorId: uid,
+			redirectUri: "https://example.com/cb",
+		});
+		const res = await mockApi
+			.post("/api/v1/oauth/create-code")
+			.set("Cookie", cookie)
+			.send({ clientID: "CODE_CLIENT" });
 
 		expect(res.status).toBe(200);
 		expect(res.body.success).toBe(true);
@@ -164,5 +199,6 @@ describe("POST /api/v1/oauth/create-code", () => {
 
 		expect(row).toBeDefined();
 		expect(Number(row?.user_id)).toBe(uid);
+		expect(row?.client_id).toBe("CODE_CLIENT");
 	});
 });

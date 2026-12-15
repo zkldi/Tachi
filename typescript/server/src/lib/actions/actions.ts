@@ -282,7 +282,7 @@ export const ActionSignatures = {
 		output: z.object({}),
 	},
 	CREATE_OAUTH2_AUTH_CODE: {
-		input: z.object({}),
+		input: z.object({ clientID: z.string() }),
 		output: z.object({
 			code: z.string(),
 			userID: z.number().int(),
