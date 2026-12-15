@@ -107,6 +107,10 @@ function OAuthRequestAuthMain({
 
 							const redirectURL = new URL(client.redirectUri!);
 
+							if (redirectURL.protocol !== "https:" && redirectURL.protocol !== "http:") {
+								return;
+							}
+
 							redirectURL.searchParams.set("code", tokenRes.body.code);
 
 							if (context) {

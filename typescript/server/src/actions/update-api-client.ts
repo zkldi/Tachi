@@ -1,6 +1,7 @@
 import { MakeAction } from "#lib/actions/actions";
 import DB from "#services/pg/db";
 import { GetClientByID } from "#utils/queries/api-clients";
+import { validateRedirectUri } from "#utils/validate-redirect-uri";
 import { validateWebhookUri } from "#utils/validate-webhook-uri";
 import { ExpectedErr } from "bliss";
 
@@ -31,6 +32,14 @@ export const ACTION_UpdateApiClient = MakeAction(
 
 		if (name !== undefined) {
 			updates.name = name;
+		}
+
+		if (redirectUri !== undefined && redirectUri !== null) {
+			const rejection = validateRedirectUri(redirectUri);
+
+			if (rejection) {
+				throw new ExpectedErr(400, rejection);
+			}
 		}
 
 		if (redirectUri !== undefined) {

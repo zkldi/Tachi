@@ -3,6 +3,7 @@ import { ServerConfig } from "#lib/setup/config";
 import DB from "#services/pg/db";
 import { DedupeArr, Random20Hex } from "#utils/misc";
 import { IsUserAdmin } from "#utils/user";
+import { validateRedirectUri } from "#utils/validate-redirect-uri";
 import { validateWebhookUri } from "#utils/validate-webhook-uri";
 import { ExpectedErr } from "bliss";
 import { ALL_PERMISSIONS, type APIPermissions } from "tachi-common";
@@ -38,6 +39,14 @@ export const ACTION_CreateApiClient = MakeAction(
 
 		if (permissions_deduped.length === 0) {
 			throw new ExpectedErr(400, "Must require at least one permission.");
+		}
+
+		if (redirectUri !== null) {
+			const rejection = validateRedirectUri(redirectUri);
+
+			if (rejection) {
+				throw new ExpectedErr(400, rejection);
+			}
 		}
 
 		if (webhookUri !== null) {
