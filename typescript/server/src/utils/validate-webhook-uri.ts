@@ -1,26 +1,47 @@
+import { BlockList, isIP } from "node:net";
 import { URL } from "node:url";
 
-const PRIVATE_IP_RANGES = [
-	/^127\./u,
-	/^10\./u,
-	/^172\.(1[6-9]|2\d|3[01])\./u,
-	/^192\.168\./u,
-	/^169\.254\./u,
-	/^0\./u,
-	/^::1$/u,
-	/^fc00:/u,
-	/^fe80:/u,
-];
+const blocked = new BlockList();
+for (const [range, prefix] of [
+	["0.0.0.0", 8],
+	["10.0.0.0", 8],
+	["100.64.0.0", 10],
+	["127.0.0.0", 8],
+	["169.254.0.0", 16],
+	["172.16.0.0", 12],
+	["192.0.0.0", 24],
+	["192.0.2.0", 24],
+	["192.168.0.0", 16],
+	["198.18.0.0", 15],
+	["198.51.100.0", 24],
+	["203.0.113.0", 24],
+	["224.0.0.0", 4],
+	["240.0.0.0", 4],
+] as const) {
+	blocked.addSubnet(range, prefix, "ipv4");
+}
+for (const [range, prefix] of [
+	["::", 128],
+	["::1", 128],
+	["fc00::", 7],
+	["fe80::", 10],
+	["ff00::", 8],
+	["2001:db8::", 32],
+	["2001::", 32],
+	["2002::", 16],
+	["64:ff9b::", 96],
+] as const) {
+	blocked.addSubnet(range, prefix, "ipv6");
+}
 
-const PRIVATE_HOSTNAMES = new Set(["", "localhost", "localhost.localdomain"]);
+export function isPublicWebhookAddress(address: string): boolean {
+	const family = isIP(address);
+	return family !== 0 && !blocked.check(address, family === 4 ? "ipv4" : "ipv6");
+}
 
-/**
- * Returns `null` if the URI is acceptable, or a rejection reason string.
- * Only `https:` URIs targeting public hosts are allowed.
- */
+/** Validate the stored URL. DNS results are checked separately at request time. */
 export function validateWebhookUri(uri: string): string | null {
 	let parsed: URL;
-
 	try {
 		parsed = new URL(uri);
 	} catch {
@@ -31,16 +52,13 @@ export function validateWebhookUri(uri: string): string | null {
 		return "webhookUri must use https.";
 	}
 
-	const hostname = parsed.hostname.toLowerCase();
-
-	if (PRIVATE_HOSTNAMES.has(hostname)) {
+	const hostname = parsed.hostname.toLowerCase().replace(/^\[|\]$/gu, "");
+	if (!hostname || hostname === "localhost" || hostname.endsWith(".localhost")) {
 		return "webhookUri must not target localhost.";
 	}
 
-	for (const re of PRIVATE_IP_RANGES) {
-		if (re.test(hostname)) {
-			return "webhookUri must not target a private or link-local IP address.";
-		}
+	if (isIP(hostname) !== 0 && !isPublicWebhookAddress(hostname)) {
+		return "webhookUri must not target a private or reserved IP address.";
 	}
 
 	return null;
