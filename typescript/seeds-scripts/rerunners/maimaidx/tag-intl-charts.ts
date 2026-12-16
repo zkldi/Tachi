@@ -2,7 +2,7 @@ import { type SEEDS_ChartDocument, type integer } from "tachi-common";
 import { MutateCollection } from "../../util";
 
 const CURRENT_INTL_VERSION = "circleplus-intl";
-const CURRENT_USA_VERSION = "circleplus-usa";
+const CURRENT_NA_VERSION = "circleplus-na";
 
 // Standard inGameIDs are < 10000; DX inGameIDs are >= 10000.
 // Gathered from https://maimaidx-eng.com/maimai-mobile/record/musicGenre/search/?genre=99&diff=3
@@ -126,9 +126,9 @@ const IN_GAME_IDS_TO_MAKE_AVAILABLE_REMASTER: Array<integer> = [
 	11835, 11836, 11838, 11867, 11906, 11913, 11914, 11979, 11981, 12001,
 ];
 
-// Songs available in International that are excluded in the USA International version
+// Songs available in International that are excluded in the NA International version
 // (cross-referenced from https://arcade-songs.zetaraku.dev/maimai/).
-const IN_GAME_IDS_EXCLUDED_IN_USA: Array<integer> = [
+const IN_GAME_IDS_EXCLUDED_IN_NA: Array<integer> = [
 	18, 27, 38, 40, 42, 53, 56, 154, 185, 254, 305, 321, 323, 382, 477, 480, 497, 521, 552, 636,
 	687, 688, 711, 731, 792, 853, 10185, 10552, 11113, 11194, 11218, 11267, 11353, 11358, 11369,
 	11492, 11494, 11498, 11561, 11568, 11577, 11646, 11692, 11696, 11717, 11718, 11720, 11735,
@@ -156,10 +156,10 @@ MutateCollection("charts-maimaidx.json", (charts: Array<SEEDS_ChartDocument<"mai
 		}
 
 		if (
-			!IN_GAME_IDS_EXCLUDED_IN_USA.includes(inGameID) &&
-			!chart.versions.includes(CURRENT_USA_VERSION)
+			!IN_GAME_IDS_EXCLUDED_IN_NA.includes(inGameID) &&
+			!chart.versions.includes(CURRENT_NA_VERSION)
 		) {
-			chart.versions.push(CURRENT_USA_VERSION);
+			chart.versions.push(CURRENT_NA_VERSION);
 		}
 	}
 

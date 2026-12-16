@@ -37073,10 +37073,10 @@
 		"id": "F1a27506c21401a2901a",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "1-circleplus-usa",
-		"title": "Level 1 (CiRCLE PLUS International (USA))",
+		"slug": "1-circleplus-na",
+		"title": "Level 1 (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '1'"
 	},
@@ -37265,10 +37265,10 @@
 		"id": "F1a27506c2146ac87d1a",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "10-circleplus-usa",
-		"title": "Level 10 (CiRCLE PLUS International (USA))",
+		"slug": "10-circleplus-na",
+		"title": "Level 10 (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '10'"
 	},
@@ -37457,10 +37457,10 @@
 		"id": "F1a27506c2145a836ce3",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "10p-circleplus-usa",
-		"title": "Level 10+ (CiRCLE PLUS International (USA))",
+		"slug": "10p-circleplus-na",
+		"title": "Level 10+ (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '10+'"
 	},
@@ -37649,10 +37649,10 @@
 		"id": "F1a27506c214088d1a58",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "11-circleplus-usa",
-		"title": "Level 11 (CiRCLE PLUS International (USA))",
+		"slug": "11-circleplus-na",
+		"title": "Level 11 (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '11'"
 	},
@@ -37841,10 +37841,10 @@
 		"id": "F1a27506c214ee5b44a8",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "11p-circleplus-usa",
-		"title": "Level 11+ (CiRCLE PLUS International (USA))",
+		"slug": "11p-circleplus-na",
+		"title": "Level 11+ (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '11+'"
 	},
@@ -38033,10 +38033,10 @@
 		"id": "F1a27506c2143ffd8b93",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "12-circleplus-usa",
-		"title": "Level 12 (CiRCLE PLUS International (USA))",
+		"slug": "12-circleplus-na",
+		"title": "Level 12 (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '12'"
 	},
@@ -38225,10 +38225,10 @@
 		"id": "F1a27506c214d85763c5",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "12p-circleplus-usa",
-		"title": "Level 12+ (CiRCLE PLUS International (USA))",
+		"slug": "12p-circleplus-na",
+		"title": "Level 12+ (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '12+'"
 	},
@@ -38417,10 +38417,10 @@
 		"id": "F1a27506c214138fe287",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "13-circleplus-usa",
-		"title": "Level 13 (CiRCLE PLUS International (USA))",
+		"slug": "13-circleplus-na",
+		"title": "Level 13 (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '13'"
 	},
@@ -38609,10 +38609,10 @@
 		"id": "F1a27506c214a31c1845",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "13p-circleplus-usa",
-		"title": "Level 13+ (CiRCLE PLUS International (USA))",
+		"slug": "13p-circleplus-na",
+		"title": "Level 13+ (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '13+'"
 	},
@@ -38801,10 +38801,10 @@
 		"id": "F1a27506c214e1d9312d",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "14-circleplus-usa",
-		"title": "Level 14 (CiRCLE PLUS International (USA))",
+		"slug": "14-circleplus-na",
+		"title": "Level 14 (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '14'"
 	},
@@ -38993,10 +38993,10 @@
 		"id": "F1a27506c21453b3859b",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "14p-circleplus-usa",
-		"title": "Level 14+ (CiRCLE PLUS International (USA))",
+		"slug": "14p-circleplus-na",
+		"title": "Level 14+ (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '14+'"
 	},
@@ -39185,10 +39185,10 @@
 		"id": "F1a27506c21480e8225f",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "15-circleplus-usa",
-		"title": "Level 15 (CiRCLE PLUS International (USA))",
+		"slug": "15-circleplus-na",
+		"title": "Level 15 (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '15'"
 	},
@@ -39377,10 +39377,10 @@
 		"id": "F1a27506c2146495f422",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "2-circleplus-usa",
-		"title": "Level 2 (CiRCLE PLUS International (USA))",
+		"slug": "2-circleplus-na",
+		"title": "Level 2 (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '2'"
 	},
@@ -39569,10 +39569,10 @@
 		"id": "F1a27506c214c1ac058e",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "3-circleplus-usa",
-		"title": "Level 3 (CiRCLE PLUS International (USA))",
+		"slug": "3-circleplus-na",
+		"title": "Level 3 (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '3'"
 	},
@@ -39761,10 +39761,10 @@
 		"id": "F1a27506c214b9851e82",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "4-circleplus-usa",
-		"title": "Level 4 (CiRCLE PLUS International (USA))",
+		"slug": "4-circleplus-na",
+		"title": "Level 4 (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '4'"
 	},
@@ -39953,10 +39953,10 @@
 		"id": "F1a27506c2146296d8e4",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "5-circleplus-usa",
-		"title": "Level 5 (CiRCLE PLUS International (USA))",
+		"slug": "5-circleplus-na",
+		"title": "Level 5 (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '5'"
 	},
@@ -40145,10 +40145,10 @@
 		"id": "F1a27506c2147de2e4bc",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "6-circleplus-usa",
-		"title": "Level 6 (CiRCLE PLUS International (USA))",
+		"slug": "6-circleplus-na",
+		"title": "Level 6 (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '6'"
 	},
@@ -40337,10 +40337,10 @@
 		"id": "F1a27506c2146133a0c6",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "7-circleplus-usa",
-		"title": "Level 7 (CiRCLE PLUS International (USA))",
+		"slug": "7-circleplus-na",
+		"title": "Level 7 (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '7'"
 	},
@@ -40529,10 +40529,10 @@
 		"id": "F1a27506c2143235b8af",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "7p-circleplus-usa",
-		"title": "Level 7+ (CiRCLE PLUS International (USA))",
+		"slug": "7p-circleplus-na",
+		"title": "Level 7+ (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '7+'"
 	},
@@ -40721,10 +40721,10 @@
 		"id": "F1a27506c214333b2e37",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "8-circleplus-usa",
-		"title": "Level 8 (CiRCLE PLUS International (USA))",
+		"slug": "8-circleplus-na",
+		"title": "Level 8 (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '8'"
 	},
@@ -40913,10 +40913,10 @@
 		"id": "F1a27506c214dcd701b8",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "8p-circleplus-usa",
-		"title": "Level 8+ (CiRCLE PLUS International (USA))",
+		"slug": "8p-circleplus-na",
+		"title": "Level 8+ (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '8+'"
 	},
@@ -41105,10 +41105,10 @@
 		"id": "F1a27506c2143d22d4f7",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "9-circleplus-usa",
-		"title": "Level 9 (CiRCLE PLUS International (USA))",
+		"slug": "9-circleplus-na",
+		"title": "Level 9 (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '9'"
 	},
@@ -41297,10 +41297,10 @@
 		"id": "F1a27506c2148097edbe",
 		"inactive": false,
 		"searchTerms": [],
-		"slug": "9p-circleplus-usa",
-		"title": "Level 9+ (CiRCLE PLUS International (USA))",
+		"slug": "9p-circleplus-na",
+		"title": "Level 9+ (CiRCLE PLUS International (NA))",
 		"versionFilter": [
-			"circleplus-usa"
+			"circleplus-na"
 		],
 		"where": "chart.level = '9+'"
 	},
