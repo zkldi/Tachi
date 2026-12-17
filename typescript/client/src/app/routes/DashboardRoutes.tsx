@@ -8,13 +8,17 @@ import PrivacyPolicyPage from "#app/pages/PrivacyPolicyPage";
 import { Layout } from "#components/layout/Layout";
 import EmailVerify from "#components/layout/misc/EmailVerify";
 import DashboardErrorBoundary from "#components/util/DashboardErrorBoundary";
+import Loading from "#components/util/Loading";
+import useApiQuery from "#components/util/query/useApiQuery";
 import { BackgroundContext } from "#context/BackgroundContext";
 import { BannedContext } from "#context/BannedContext";
 import { UserContext } from "#context/UserContext";
 import { TachiConfig } from "#lib/config";
 import { APIFetchV1, ToAPIURL } from "#util/api";
+import { CreateChartLink } from "#util/data";
 import { useContext, useEffect, useState } from "react";
-import { Redirect, Route, Switch } from "react-router-dom";
+import { Redirect, Route, Switch, useParams } from "react-router-dom";
+import { type ChartDocument } from "tachi-common";
 
 import { DashboardPage } from "../pages/dashboard/DashboardPage";
 import QuestEditor from "../pages/dashboard/utils/QuestEditor";
@@ -24,6 +28,28 @@ import ImportRoutes from "./ImportRoutes";
 import { RedirectLegacyUserRoutes } from "./RedirectLegacyRoutes";
 import UserRoutes from "./UserRoutes";
 import UtilRoutes from "./UtilRoutes";
+
+function ChartHashRedirect() {
+	const { hash } = useParams<{ hash: string }>();
+	const { data, error } = useApiQuery<{ charts: ChartDocument[] }>(
+		`/search/chart-hash?search=${hash.toLowerCase()}`,
+	);
+
+	if (error) {
+		return <ErrorPage customMessage={error.description} statusCode={error.statusCode} />;
+	}
+
+	if (!data) {
+		return <Loading />;
+	}
+
+	const [chart] = data.charts;
+	if (!chart) {
+		return <ErrorPage customMessage="No chart found for this hash." statusCode={404} />;
+	}
+
+	return <Redirect to={CreateChartLink(chart)} />;
+}
 
 function QuestEditorRoute() {
 	if (!TachiConfig.QUEST_PROPOSALS_ENABLED) {
@@ -120,6 +146,18 @@ export default function DashboardRoutes() {
 					<Route path="/u/:userID">
 						<UserRoutes />
 					</Route>
+
+					{TachiConfig.TYPE !== "kamai" && (
+						<Route
+							exact
+							path={[
+								"/charts/md5/:hash([a-f0-9]{32})",
+								"/charts/sha256/:hash([a-f0-9]{64})",
+							]}
+						>
+							<ChartHashRedirect />
+						</Route>
+					)}
 
 					<Route exact path="/games">
 						<Redirect to="/" />
