@@ -8,7 +8,7 @@ import {
 import { withGame, withGameAndReqData } from "#lib/router/middleware";
 import { success } from "#lib/router/typed-router";
 import { API_V1_ROUTER } from "#server/router/api/v1/_singleton";
-import { FindBMSSieglindeRatedCharts } from "#utils/queries/charts";
+import { FindBMSChartOnHashInGame, FindBMSSieglindeRatedCharts } from "#utils/queries/charts";
 import { ExpectedErr } from "bliss";
 import { type GamesForGroup, GameToGameGroup } from "tachi-common";
 
@@ -154,3 +154,34 @@ API_V1_ROUTER.add("GET /games/:game/sieglinde-charts", withGame, async ({ ctx })
 
 	return success(`Found ${charts.length} chart(s).`, { songs, charts });
 });
+
+/**
+ * Redirect to a BMS chart page by MD5 or SHA-256 (HTTP 302).
+ * 
+ * @name GET /api/v1/games/:game/charts/redirect-has/:hash"
+ */
+
+API_V1_ROUTER.add(
+	"GET /games/:game/charts/redirect-hash/:hash",
+	withGame,
+	async ({ ctx, params, res }) => {
+		const game = ctx.game as GamesForGroup["bms"];
+
+		if (GameToGameGroup(game) !== "bms") {
+			throw new ExpectedErr(404, "Chart hash redirects are only available for BMS.");
+		}
+
+		if (!/^(?:[a-f0-9]{32}|[a-f0-9]{64})$/i.test(params.hash)) {
+			throw new ExpectedErr(400, "Expected a hexadecimal MD5 or SHA-256 hash.");
+		}
+
+		const chart = await FindBMSChartOnHashInGame(params.hash.toLowerCase(), game);
+
+		if (!chart) {
+			throw new ExpectedErr(404, `No matching chart found for ${game}.`);
+		}
+
+		res.redirect(302, `/games/${game}/charts/${encodeURIComponent(chart.chartID)}`);
+		return success("stub", {});
+	},
+);

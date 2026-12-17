@@ -1384,6 +1384,12 @@ export const API_V1_SPEC = {
 	},
 
 	// Games - BMS / IIDX literal paths (game-specific)
+	"GET /games/:game/charts/redirect-hash/:hash": {
+		description: "Redirect to a BMS chart page by MD5 or SHA-256 (HTTP 302).",
+		input: z.object({}),
+		output: z.object({}),
+	},
+
 	"GET /games/:game/custom-tables": {
 		description: "List custom BMS tables available.",
 		input: z.object({}),

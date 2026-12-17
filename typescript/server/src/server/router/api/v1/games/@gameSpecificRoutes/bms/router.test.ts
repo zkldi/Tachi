@@ -59,8 +59,31 @@ async function seedBmsSongAndChart(opts: {
 		})
 		.execute();
 
-	return { chartPgId, songPgId: songNewID, songLegacyId: 970_000 + n };
+	return { chartPgId, songPgId: songNewID, songLegacyId: 970_000 + n, md5, sha256 };
 }
+
+describe("GET /api/v1/games/:game/charts/redirect-hash/:hash", () => {
+	it("redirects MD5 and SHA-256 to the same bms-7k chart", async () => {
+		const chart = await seedBmsSongAndChart({ game: "bms-7k", sglEC: null, sglHC: null });
+
+		const target = `/games/bms-7k/charts/${chart.chartPgId}`;
+
+		for (const hash of [chart.md5, chart.sha256]) {
+			const res = await mockApi.get(`/api/v1/games/bms-7k/charts/redirect-hash/${hash}`);
+
+			expect(res.status).toBe(302);
+			expect(res.headers.location).toBe(target);
+		}
+	});
+
+	const malformedHashes = ["abc", "z".repeat(32)];
+
+	it.each(malformedHashes)("rejects malformed hash %s", async (hash: string) => {
+		const res = await mockApi.get(`/api/v1/games/bms-7k/charts/redirect-hash/${hash}`);
+		
+		expect(res.status).toBe(400);
+	});
+});
 
 async function seedSieglindeEcTable() {
 	const tablePk = "tbl_sieglinde_ec_test";
