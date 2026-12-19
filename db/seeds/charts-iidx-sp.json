@@ -6,6 +6,213 @@
 			"bpi2Sigma": null,
 			"bpiCoefficient": null,
 			"hashSHA256": null,
+			"inGameID": 80129,
+			"kaidenAverage": null,
+			"notecount": 1167,
+			"worldRecord": null
+		},
+		"difficulty": "ANOTHER",
+		"id": "C198ed4c327db9823beb",
+		"isPrimary": true,
+		"legacyChartID": "e39970924b537eaeb241dc71caaa4125bf15f92c",
+		"level": "10",
+		"levelNum": 10,
+		"songID": "S1900b2961c8310c3a03",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80129,
+			"kaidenAverage": null,
+			"notecount": 815,
+			"worldRecord": null
+		},
+		"difficulty": "HYPER",
+		"id": "C1959b9fc08006e776fc",
+		"isPrimary": true,
+		"legacyChartID": "fd16a88790ae8db6b4b23e945c9686bd6edf2f5a",
+		"level": "8",
+		"levelNum": 8,
+		"songID": "S1900b2961c8310c3a03",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80129,
+			"kaidenAverage": null,
+			"notecount": 471,
+			"worldRecord": null
+		},
+		"difficulty": "NORMAL",
+		"id": "C19af2e3891c1c9319da",
+		"isPrimary": true,
+		"legacyChartID": "a8baa43d2ef070d84b4b795e2d6e616bf2ab769f",
+		"level": "5",
+		"levelNum": 5,
+		"songID": "S1900b2961c8310c3a03",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80131,
+			"kaidenAverage": null,
+			"notecount": 958,
+			"worldRecord": null
+		},
+		"difficulty": "ANOTHER",
+		"id": "C191a1087c6a6d1a35aa",
+		"isPrimary": true,
+		"legacyChartID": "2396252ec233f87e18880e5efd95c3f58c79c6c2",
+		"level": "10",
+		"levelNum": 10,
+		"songID": "S190bcf5f589210ed022",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80131,
+			"kaidenAverage": null,
+			"notecount": 647,
+			"worldRecord": null
+		},
+		"difficulty": "HYPER",
+		"id": "C1955d7528fedb8661c4",
+		"isPrimary": true,
+		"legacyChartID": "2a91d991225ab7faebaee094668020ab753da186",
+		"level": "8",
+		"levelNum": 8,
+		"songID": "S190bcf5f589210ed022",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80131,
+			"kaidenAverage": null,
+			"notecount": 487,
+			"worldRecord": null
+		},
+		"difficulty": "NORMAL",
+		"id": "C192c836b2eeecd70358",
+		"isPrimary": true,
+		"legacyChartID": "a7828940b95d582992de485944ce3c51d5ae7ed6",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S190bcf5f589210ed022",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80128,
+			"kaidenAverage": null,
+			"notecount": 1349,
+			"worldRecord": null
+		},
+		"difficulty": "ANOTHER",
+		"id": "C193068a7b552f723d55",
+		"isPrimary": true,
+		"legacyChartID": "a1ccd5e1c3ed219823c43adb9126c41efaa9a261",
+		"level": "11",
+		"levelNum": 11,
+		"songID": "S1914a1cd50bf2f5bca0",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80128,
+			"kaidenAverage": null,
+			"notecount": 880,
+			"worldRecord": null
+		},
+		"difficulty": "HYPER",
+		"id": "C19b691a2ba357799e9b",
+		"isPrimary": true,
+		"legacyChartID": "33d83415bca0eb6f86691798db42797cad5d521e",
+		"level": "9",
+		"levelNum": 9,
+		"songID": "S1914a1cd50bf2f5bca0",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80128,
+			"kaidenAverage": null,
+			"notecount": 486,
+			"worldRecord": null
+		},
+		"difficulty": "NORMAL",
+		"id": "C193a2903a09276063fe",
+		"isPrimary": true,
+		"legacyChartID": "bfab9d94d3fa6077b2644f22782665faad70f0d5",
+		"level": "5",
+		"levelNum": 5,
+		"songID": "S1914a1cd50bf2f5bca0",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
 			"inGameID": [
 				80114,
 				33314
@@ -457,6 +664,75 @@
 	{
 		"data": {
 			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80132,
+			"kaidenAverage": null,
+			"notecount": 1210,
+			"worldRecord": null
+		},
+		"difficulty": "ANOTHER",
+		"id": "C19ba9cba07b789c39c4",
+		"isPrimary": true,
+		"legacyChartID": "e0a77789f0ec92eeb5a5c9ca8b646ce67d201ed9",
+		"level": "11",
+		"levelNum": 11,
+		"songID": "S192f67de6f582477c4a",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80132,
+			"kaidenAverage": null,
+			"notecount": 890,
+			"worldRecord": null
+		},
+		"difficulty": "HYPER",
+		"id": "C19ba5fcd034aa3e549f",
+		"isPrimary": true,
+		"legacyChartID": "d920b87b9f92b0d9472f4c7c3f424032c43d341f",
+		"level": "9",
+		"levelNum": 9,
+		"songID": "S192f67de6f582477c4a",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80132,
+			"kaidenAverage": null,
+			"notecount": 490,
+			"worldRecord": null
+		},
+		"difficulty": "NORMAL",
+		"id": "C1918e33749ee72d71f1",
+		"isPrimary": true,
+		"legacyChartID": "86b550ac0d194137473719b29247019d425a26ec",
+		"level": "5",
+		"levelNum": 5,
+		"songID": "S192f67de6f582477c4a",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
 			"bpi2Mu": -6.4109,
 			"bpi2Sigma": 0.376,
 			"bpiCoefficient": 0.971,
@@ -530,6 +806,144 @@
 			"inf",
 			"33-omni",
 			"34"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80133,
+			"kaidenAverage": null,
+			"notecount": 1271,
+			"worldRecord": null
+		},
+		"difficulty": "ANOTHER",
+		"id": "C191a5a6ba7c41e26f92",
+		"isPrimary": true,
+		"legacyChartID": "56d789c65c16c4c99bf51a1ba521660b95055ff9",
+		"level": "11",
+		"levelNum": 11,
+		"songID": "S193868eeacd4fdf8680",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80133,
+			"kaidenAverage": null,
+			"notecount": 868,
+			"worldRecord": null
+		},
+		"difficulty": "HYPER",
+		"id": "C19dd0b06386c6ffc1ee",
+		"isPrimary": true,
+		"legacyChartID": "5e22f6ff061897c4b6e8477162b6edc9b8dedad0",
+		"level": "9",
+		"levelNum": 9,
+		"songID": "S193868eeacd4fdf8680",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80133,
+			"kaidenAverage": null,
+			"notecount": 492,
+			"worldRecord": null
+		},
+		"difficulty": "NORMAL",
+		"id": "C197a6bd6c63f40ac9d9",
+		"isPrimary": true,
+		"legacyChartID": "2ef714e267f2d4fd677c47a266d68c2cb0b12a4f",
+		"level": "5",
+		"levelNum": 5,
+		"songID": "S193868eeacd4fdf8680",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80134,
+			"kaidenAverage": null,
+			"notecount": 1188,
+			"worldRecord": null
+		},
+		"difficulty": "ANOTHER",
+		"id": "C194d5b3d7d9158f4501",
+		"isPrimary": true,
+		"legacyChartID": "3bf6fac46f450b7964f6b5c7c971e22631cbfdc5",
+		"level": "10",
+		"levelNum": 10,
+		"songID": "S19388570ceb12c34bda",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80134,
+			"kaidenAverage": null,
+			"notecount": 732,
+			"worldRecord": null
+		},
+		"difficulty": "HYPER",
+		"id": "C19205279b9eb7c16722",
+		"isPrimary": true,
+		"legacyChartID": "0959ba6e120dfa6325444e5acd8cf1866adbc431",
+		"level": "8",
+		"levelNum": 8,
+		"songID": "S19388570ceb12c34bda",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80134,
+			"kaidenAverage": null,
+			"notecount": 430,
+			"worldRecord": null
+		},
+		"difficulty": "NORMAL",
+		"id": "C1919af9c93425216ee6",
+		"isPrimary": true,
+		"legacyChartID": "8037ef257b6babfaac349af36bc4fa90d24ce425",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S19388570ceb12c34bda",
+		"versions": [
+			"inf"
 		]
 	},
 	{
@@ -764,6 +1178,75 @@
 			"bpi2Sigma": null,
 			"bpiCoefficient": null,
 			"hashSHA256": null,
+			"inGameID": 80137,
+			"kaidenAverage": null,
+			"notecount": 1580,
+			"worldRecord": null
+		},
+		"difficulty": "ANOTHER",
+		"id": "C1909d4a27dc2aa41415",
+		"isPrimary": true,
+		"legacyChartID": "26537f681523c993a091bb18fb1c74ab48804060",
+		"level": "12",
+		"levelNum": 12,
+		"songID": "S195f53d14db1b07cd9f",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80137,
+			"kaidenAverage": null,
+			"notecount": 1076,
+			"worldRecord": null
+		},
+		"difficulty": "HYPER",
+		"id": "C1915ce06f2e606f0912",
+		"isPrimary": true,
+		"legacyChartID": "749d39f4d108783c211ad3f08844ead130e8c97c",
+		"level": "10",
+		"levelNum": 10,
+		"songID": "S195f53d14db1b07cd9f",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80137,
+			"kaidenAverage": null,
+			"notecount": 575,
+			"worldRecord": null
+		},
+		"difficulty": "NORMAL",
+		"id": "C19b0c1dbcd0556d5ad9",
+		"isPrimary": true,
+		"legacyChartID": "79a3c55aa7ed3a8032655d6c603403ffb488690b",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S195f53d14db1b07cd9f",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
 			"inGameID": 80124,
 			"kaidenAverage": null,
 			"notecount": 1054,
@@ -822,6 +1305,75 @@
 		"level": "4",
 		"levelNum": 4,
 		"songID": "S195fd752d66429e21cf",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80139,
+			"kaidenAverage": null,
+			"notecount": 1560,
+			"worldRecord": null
+		},
+		"difficulty": "ANOTHER",
+		"id": "C194636df82d74c405b1",
+		"isPrimary": true,
+		"legacyChartID": "5dfd46b3c0e9a3f82df028007de7d933a94b9633",
+		"level": "12",
+		"levelNum": 12,
+		"songID": "S196008b07f417f401e1",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80139,
+			"kaidenAverage": null,
+			"notecount": 1045,
+			"worldRecord": null
+		},
+		"difficulty": "HYPER",
+		"id": "C19f5fc6e991ccf9e9b3",
+		"isPrimary": true,
+		"legacyChartID": "dcd86eebd68d0c70aa3579a8e55c591eda12a66b",
+		"level": "10",
+		"levelNum": 10,
+		"songID": "S196008b07f417f401e1",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80139,
+			"kaidenAverage": null,
+			"notecount": 631,
+			"worldRecord": null
+		},
+		"difficulty": "NORMAL",
+		"id": "C19672bb94c8db45614e",
+		"isPrimary": true,
+		"legacyChartID": "ce8276b4acc733867d230cc7fa033d66294bbbee",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S196008b07f417f401e1",
 		"versions": [
 			"inf"
 		]
@@ -979,6 +1531,75 @@
 		"level": "6",
 		"levelNum": 6,
 		"songID": "S196f15ea61e2d3520b0",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80130,
+			"kaidenAverage": null,
+			"notecount": 1469,
+			"worldRecord": null
+		},
+		"difficulty": "ANOTHER",
+		"id": "C194d737b984f6be77b3",
+		"isPrimary": true,
+		"legacyChartID": "4f41e84064ddb8aa0a50e52b21c210a3d6dee298",
+		"level": "11",
+		"levelNum": 11,
+		"songID": "S1971a3366a06322a835",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80130,
+			"kaidenAverage": null,
+			"notecount": 1012,
+			"worldRecord": null
+		},
+		"difficulty": "HYPER",
+		"id": "C190faf57a01d16d1f0d",
+		"isPrimary": true,
+		"legacyChartID": "62372f3b370421fb09a26f0a81ee15374678f6a6",
+		"level": "9",
+		"levelNum": 9,
+		"songID": "S1971a3366a06322a835",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80130,
+			"kaidenAverage": null,
+			"notecount": 626,
+			"worldRecord": null
+		},
+		"difficulty": "NORMAL",
+		"id": "C19ae239c9cabc58b178",
+		"isPrimary": true,
+		"legacyChartID": "a2474ab2b543e1097136db9e1e3f79f6cd7a2934",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S1971a3366a06322a835",
 		"versions": [
 			"inf"
 		]
@@ -1912,6 +2533,75 @@
 			"bpi2Sigma": null,
 			"bpiCoefficient": null,
 			"hashSHA256": null,
+			"inGameID": 80138,
+			"kaidenAverage": null,
+			"notecount": 1541,
+			"worldRecord": null
+		},
+		"difficulty": "ANOTHER",
+		"id": "C193cad9ee4cc7ecdfdb",
+		"isPrimary": true,
+		"legacyChartID": "85c3e15dcdb860d2759c8037f97377016e8b1de6",
+		"level": "12",
+		"levelNum": 12,
+		"songID": "S19a69f61f1ba94c2263",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80138,
+			"kaidenAverage": null,
+			"notecount": 891,
+			"worldRecord": null
+		},
+		"difficulty": "HYPER",
+		"id": "C19c8291727767c2a9dc",
+		"isPrimary": true,
+		"legacyChartID": "15996f32a27515ca679c5ba97e6d57c2f30bd4ed",
+		"level": "10",
+		"levelNum": 10,
+		"songID": "S19a69f61f1ba94c2263",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80138,
+			"kaidenAverage": null,
+			"notecount": 448,
+			"worldRecord": null
+		},
+		"difficulty": "NORMAL",
+		"id": "C1927a41337777d14c3c",
+		"isPrimary": true,
+		"legacyChartID": "d6d28de7921f5e3f2a4d13708803ed986413bc31",
+		"level": "5",
+		"levelNum": 5,
+		"songID": "S19a69f61f1ba94c2263",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
 			"inGameID": 33115,
 			"kaidenAverage": null,
 			"notecount": 1249,
@@ -1981,6 +2671,75 @@
 			"inf",
 			"33-omni",
 			"34"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80136,
+			"kaidenAverage": null,
+			"notecount": 2118,
+			"worldRecord": null
+		},
+		"difficulty": "ANOTHER",
+		"id": "C1939564735437aaef8b",
+		"isPrimary": true,
+		"legacyChartID": "66e09091f548231b8ccdd999bfe90f076a1467a5",
+		"level": "12",
+		"levelNum": 12,
+		"songID": "S19af53dea8351ba8619",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80136,
+			"kaidenAverage": null,
+			"notecount": 1270,
+			"worldRecord": null
+		},
+		"difficulty": "HYPER",
+		"id": "C193095d2f2194dc70a1",
+		"isPrimary": true,
+		"legacyChartID": "8260e95660f7f0affdc863eb9aa0ff075593e597",
+		"level": "10",
+		"levelNum": 10,
+		"songID": "S19af53dea8351ba8619",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80136,
+			"kaidenAverage": null,
+			"notecount": 659,
+			"worldRecord": null
+		},
+		"difficulty": "NORMAL",
+		"id": "C19d34ea75ac8d528aec",
+		"isPrimary": true,
+		"legacyChartID": "a1cdec29ab14e0f93fe573a5c7f02ce1a660a730",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S19af53dea8351ba8619",
+		"versions": [
+			"inf"
 		]
 	},
 	{
@@ -332038,6 +332797,75 @@
 		"versions": [
 			"inf",
 			"33-omni"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80135,
+			"kaidenAverage": null,
+			"notecount": 1189,
+			"worldRecord": null
+		},
+		"difficulty": "ANOTHER",
+		"id": "C19ff9169854de746680",
+		"isPrimary": true,
+		"legacyChartID": "d4b2c38d0834b75716e738a9c9c902e5b23ed99a",
+		"level": "11",
+		"levelNum": 11,
+		"songID": "S19db7b40d275642f7d4",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80135,
+			"kaidenAverage": null,
+			"notecount": 876,
+			"worldRecord": null
+		},
+		"difficulty": "HYPER",
+		"id": "C195debeee226754f1ca",
+		"isPrimary": true,
+		"legacyChartID": "41d12d3be1b75cc924e740b827a2b2abfd23b602",
+		"level": "8",
+		"levelNum": 8,
+		"songID": "S19db7b40d275642f7d4",
+		"versions": [
+			"inf"
+		]
+	},
+	{
+		"data": {
+			"2dxtraSet": null,
+			"bpi2Mu": null,
+			"bpi2Sigma": null,
+			"bpiCoefficient": null,
+			"hashSHA256": null,
+			"inGameID": 80135,
+			"kaidenAverage": null,
+			"notecount": 517,
+			"worldRecord": null
+		},
+		"difficulty": "NORMAL",
+		"id": "C199e7191d2ba1e61f95",
+		"isPrimary": true,
+		"legacyChartID": "424c4b063444c13431b8e86efa4cff9a40352d25",
+		"level": "5",
+		"levelNum": 5,
+		"songID": "S19db7b40d275642f7d4",
+		"versions": [
+			"inf"
 		]
 	},
 	{
