@@ -1,6 +1,45 @@
 [
 	{
 		"altTitles": [],
+		"artist": "Somari",
+		"data": {
+			"displayVersion": "inf",
+			"genre": "J-POP"
+		},
+		"id": "S1900b2961c8310c3a03",
+		"searchTerms": [
+			"Nehan"
+		],
+		"title": "ネハン"
+	},
+	{
+		"altTitles": [],
+		"artist": "BEMANI Sound Team \"SYUNN\"",
+		"data": {
+			"displayVersion": "inf",
+			"genre": "16-SQUAREBEATS"
+		},
+		"id": "S190bcf5f589210ed022",
+		"searchTerms": [],
+		"title": "Explore Every Ave."
+	},
+	{
+		"altTitles": [],
+		"artist": "BEMANI Sound Team \"HuΣeR\" feat.ゆきまめ",
+		"data": {
+			"displayVersion": "inf",
+			"genre": "STYLISH FAKER"
+		},
+		"id": "S1914a1cd50bf2f5bca0",
+		"searchTerms": [
+			"Liar~Girl",
+			"Liar Girl",
+			"Liar-Girl"
+		],
+		"title": "Liar×Girl"
+	},
+	{
+		"altTitles": [],
 		"artist": "tūmahaB",
 		"data": {
 			"displayVersion": "inf",
@@ -71,6 +110,19 @@
 	},
 	{
 		"altTitles": [],
+		"artist": "月船古書堂",
+		"data": {
+			"displayVersion": "inf",
+			"genre": "ANTIQUE MEMORY"
+		},
+		"id": "S192f67de6f582477c4a",
+		"searchTerms": [
+			"Journeys End & Festive Night"
+		],
+		"title": "旅の終わりと祝祭の夜"
+	},
+	{
+		"altTitles": [],
 		"artist": "Juggernaut",
 		"data": {
 			"displayVersion": "33",
@@ -81,6 +133,30 @@
 			"GO"
 		],
 		"title": "GO!"
+	},
+	{
+		"altTitles": [],
+		"artist": "BEMANI Sound Team \"Expander\"",
+		"data": {
+			"displayVersion": "inf",
+			"genre": "NU SKOOL BREAKS"
+		},
+		"id": "S193868eeacd4fdf8680",
+		"searchTerms": [],
+		"title": "Croissant"
+	},
+	{
+		"altTitles": [],
+		"artist": "BEMANI Sound Team \"Trance Liquid\"",
+		"data": {
+			"displayVersion": "inf",
+			"genre": "EPIC TRANCE"
+		},
+		"id": "S19388570ceb12c34bda",
+		"searchTerms": [
+			"splash"
+		],
+		"title": "splash!"
 	},
 	{
 		"altTitles": [],
@@ -119,6 +195,19 @@
 	},
 	{
 		"altTitles": [],
+		"artist": "Power Of Nature",
+		"data": {
+			"displayVersion": "inf",
+			"genre": "サミダレ"
+		},
+		"id": "S195f53d14db1b07cd9f",
+		"searchTerms": [
+			"RINGANAKU"
+		],
+		"title": "霖が哭く"
+	},
+	{
+		"altTitles": [],
 		"artist": "Se-U-Ra",
 		"data": {
 			"displayVersion": "inf",
@@ -127,6 +216,19 @@
 		"id": "S195fd752d66429e21cf",
 		"searchTerms": [],
 		"title": "The Ashes of Boreas"
+	},
+	{
+		"altTitles": [],
+		"artist": "RoughSketch",
+		"data": {
+			"displayVersion": "inf",
+			"genre": "FREEZING HARDCORE"
+		},
+		"id": "S196008b07f417f401e1",
+		"searchTerms": [
+			"snow white"
+		],
+		"title": "スノーホワイト"
 	},
 	{
 		"altTitles": [],
@@ -153,6 +255,17 @@
 		"id": "S196f15ea61e2d3520b0",
 		"searchTerms": [],
 		"title": "Come To m1dy"
+	},
+	{
+		"altTitles": [],
+		"artist": "ああああ",
+		"data": {
+			"displayVersion": "inf",
+			"genre": "HI-SPEED CHIPTUNE"
+		},
+		"id": "S1971a3366a06322a835",
+		"searchTerms": [],
+		"title": "voxel star arise"
 	},
 	{
 		"altTitles": [],
@@ -290,6 +403,19 @@
 	},
 	{
 		"altTitles": [],
+		"artist": "キノシタ",
+		"data": {
+			"displayVersion": "inf",
+			"genre": "HIGHSPEED POP"
+		},
+		"id": "S19a69f61f1ba94c2263",
+		"searchTerms": [
+			"PON PON PARADE"
+		],
+		"title": "PON☆PON☆PARADE"
+	},
+	{
+		"altTitles": [],
 		"artist": "森羅万象",
 		"data": {
 			"displayVersion": "33",
@@ -302,6 +428,19 @@
 			"meteor"
 		],
 		"title": "メテオラ-meteor-"
+	},
+	{
+		"altTitles": [],
+		"artist": "とろピカるサマー☆Prim",
+		"data": {
+			"displayVersion": "inf",
+			"genre": "Hi-CORE"
+		},
+		"id": "S19af53dea8351ba8619",
+		"searchTerms": [
+			"NAGISA NO REVENGE MYAKUARI VACATION"
+		],
+		"title": "†渚のリベンジΣ脈あり!?バケェ～ション†"
 	},
 	{
 		"altTitles": [],
@@ -29353,6 +29492,17 @@
 			"RYORAN HITCHART"
 		],
 		"title": "繚乱ヒットチャート"
+	},
+	{
+		"altTitles": [],
+		"artist": "BEMANI Sound Team \"牛\"",
+		"data": {
+			"displayVersion": "inf",
+			"genre": "ZODIAC ORACLE 牛"
+		},
+		"id": "S19db7b40d275642f7d4",
+		"searchTerms": [],
+		"title": "BEEF feat. DJ 14(SCRATCHING)"
 	},
 	{
 		"altTitles": [],
