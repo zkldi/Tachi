@@ -12865,6 +12865,11 @@
 				"individualDifference": false,
 				"text": "17.8",
 				"value": 17.8
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T6",
+				"value": 17.7
 			}
 		},
 		"difficulty": "NBL",
@@ -15011,7 +15016,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 175
+			"inGameID": 175,
+			"sTier": {
+				"individualDifference": false,
+				"text": "T4",
+				"value": 17.3
+			}
 		},
 		"difficulty": "NBL",
 		"id": "C1a13dbc9f4907d7da96",
@@ -210361,6 +210371,11 @@
 				"individualDifference": false,
 				"text": "17.5",
 				"value": 17.5
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T4",
+				"value": 17.8
 			}
 		},
 		"difficulty": "EXH",
@@ -210440,6 +210455,11 @@
 				"individualDifference": false,
 				"text": "17.6",
 				"value": 17.6
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T3",
+				"value": 17.85
 			}
 		},
 		"difficulty": "EXH",
@@ -210519,6 +210539,11 @@
 				"individualDifference": false,
 				"text": "17.3",
 				"value": 17.3
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T2",
+				"value": 17.4
 			}
 		},
 		"difficulty": "EXH",
@@ -210598,6 +210623,11 @@
 				"individualDifference": false,
 				"text": "17.5",
 				"value": 17.5
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T3",
+				"value": 17.85
 			}
 		},
 		"difficulty": "EXH",
@@ -210677,6 +210707,11 @@
 				"individualDifference": false,
 				"text": "17.2",
 				"value": 17.2
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T4",
+				"value": 17.3
 			}
 		},
 		"difficulty": "EXH",
@@ -210914,6 +210949,11 @@
 				"individualDifference": false,
 				"text": "17.4",
 				"value": 17.4
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T4",
+				"value": 17.3
 			}
 		},
 		"difficulty": "EXH",
@@ -211009,6 +211049,11 @@
 				"individualDifference": false,
 				"text": "17.2",
 				"value": 17.2
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T6",
+				"value": 17.2
 			}
 		},
 		"difficulty": "MXM",
@@ -211062,6 +211107,11 @@
 				"individualDifference": false,
 				"text": "17.3",
 				"value": 17.3
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T5",
+				"value": 17.25
 			}
 		},
 		"difficulty": "EXH",
@@ -211231,6 +211281,11 @@
 				"individualDifference": false,
 				"text": "17.7",
 				"value": 17.7
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T4",
+				"value": 17.8
 			}
 		},
 		"difficulty": "MXM",
@@ -211739,7 +211794,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2405
+			"inGameID": 2405,
+			"sTier": {
+				"individualDifference": false,
+				"text": "T3",
+				"value": 18.7
+			}
 		},
 		"difficulty": "MXM",
 		"id": "C1a08288b465fa5f0768",
@@ -211808,7 +211868,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2412
+			"inGameID": 2412,
+			"sTier": {
+				"individualDifference": false,
+				"text": "T4",
+				"value": 18.6
+			}
 		},
 		"difficulty": "MXM",
 		"id": "C1a08288b4652338af9d",
@@ -211877,7 +211942,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2410
+			"inGameID": 2410,
+			"sTier": {
+				"individualDifference": false,
+				"text": "T5",
+				"value": 18.5
+			}
 		},
 		"difficulty": "MXM",
 		"id": "C1a08288b4652ebaf893",
@@ -211925,7 +211995,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2407
+			"inGameID": 2407,
+			"sTier": {
+				"individualDifference": false,
+				"text": "T10",
+				"value": 18
+			}
 		},
 		"difficulty": "EXH",
 		"id": "C1a08288b46556c44994",
@@ -211994,7 +212069,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2414
+			"inGameID": 2414,
+			"sTier": {
+				"individualDifference": false,
+				"text": "T3",
+				"value": 18.7
+			}
 		},
 		"difficulty": "EXH",
 		"id": "C1a08288b465e6f5d8b7",
@@ -212015,6 +212095,11 @@
 				"individualDifference": false,
 				"text": "20.6",
 				"value": 20.6
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T0+",
+				"value": 20.1
 			}
 		},
 		"difficulty": "MXM",
@@ -212084,7 +212169,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2411
+			"inGameID": 2411,
+			"sTier": {
+				"individualDifference": false,
+				"text": "T4",
+				"value": 18.6
+			}
 		},
 		"difficulty": "MXM",
 		"id": "C1a08288b46592d5acdb",
@@ -212132,7 +212222,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2406
+			"inGameID": 2406,
+			"sTier": {
+				"individualDifference": false,
+				"text": "T8",
+				"value": 18.2
+			}
 		},
 		"difficulty": "EXH",
 		"id": "C1a08288b4656f0dbc37",
@@ -212153,6 +212248,11 @@
 				"individualDifference": false,
 				"text": "20.3",
 				"value": 20.3
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T0-",
+				"value": 20
 			}
 		},
 		"difficulty": "MXM",
@@ -212232,6 +212332,11 @@
 				"individualDifference": false,
 				"text": "19.10",
 				"value": 20
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T3",
+				"value": 19.7
 			}
 		},
 		"difficulty": "MXM",
@@ -212285,6 +212390,11 @@
 				"individualDifference": false,
 				"text": "17.6",
 				"value": 17.6
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T5",
+				"value": 17.75
 			}
 		},
 		"difficulty": "EXH",
@@ -212306,6 +212416,11 @@
 				"individualDifference": false,
 				"text": "19.9",
 				"value": 19.9
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T3",
+				"value": 19.7
 			}
 		},
 		"difficulty": "MXM",
@@ -212375,7 +212490,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2295
+			"inGameID": 2295,
+			"sTier": {
+				"individualDifference": false,
+				"text": "T6",
+				"value": 18.4
+			}
 		},
 		"difficulty": "MXM",
 		"id": "C1a11195cff9492174c1",
@@ -212428,6 +212548,11 @@
 				"individualDifference": false,
 				"text": "~17.5",
 				"value": 17.49
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T4",
+				"value": 17.8
 			}
 		},
 		"difficulty": "EXH",
@@ -212582,6 +212707,11 @@
 				"individualDifference": false,
 				"text": "17.6",
 				"value": 17.6
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T6",
+				"value": 17.7
 			}
 		},
 		"difficulty": "MXM",
@@ -212853,7 +212983,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2308
+			"inGameID": 2308,
+			"sTier": {
+				"individualDifference": false,
+				"text": "T5",
+				"value": 18.5
+			}
 		},
 		"difficulty": "MXM",
 		"id": "C1a11195cff9ab1dd92b",
@@ -212975,6 +213110,11 @@
 				"individualDifference": false,
 				"text": "17.6",
 				"value": 17.6
+			},
+			"sTier": {
+				"individualDifference": false,
+				"text": "T4",
+				"value": 17.8
 			}
 		},
 		"difficulty": "EXH",
@@ -213039,7 +213179,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2264
+			"inGameID": 2264,
+			"sTier": {
+				"individualDifference": false,
+				"text": "T5",
+				"value": 17.25
+			}
 		},
 		"difficulty": "EXH",
 		"id": "C1a1644166b25b5642c4",
@@ -213241,7 +213386,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2292
+			"inGameID": 2292,
+			"sTier": {
+				"individualDifference": false,
+				"text": "T4",
+				"value": 17.8
+			}
 		},
 		"difficulty": "EXH",
 		"id": "C1a22e0ee037ed82042f",
@@ -213576,7 +213726,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2279
+			"inGameID": 2279,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "16.3",
+				"value": 16.3
+			}
 		},
 		"difficulty": "EXH",
 		"id": "C1a2a399fffe7fc9a5d5",
@@ -213640,7 +213795,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2273
+			"inGameID": 2273,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "16.4",
+				"value": 16.4
+			}
 		},
 		"difficulty": "EXH",
 		"id": "C1a2a399fffe26f0c4af",
@@ -213704,7 +213864,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2435
+			"inGameID": 2435,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "16.3",
+				"value": 16.3
+			}
 		},
 		"difficulty": "EXH",
 		"id": "C1a2a399ffffac407f43",
@@ -213768,7 +213933,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2436
+			"inGameID": 2436,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "16.5",
+				"value": 16.5
+			}
 		},
 		"difficulty": "EXH",
 		"id": "C1a2a399ffff57887ec9",
@@ -213832,7 +214002,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2434
+			"inGameID": 2434,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "16.5",
+				"value": 16.5
+			}
 		},
 		"difficulty": "EXH",
 		"id": "C1a2a399ffffa20b3aaf",
@@ -213896,7 +214071,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2461
+			"inGameID": 2461,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "16.3",
+				"value": 16.3
+			}
 		},
 		"difficulty": "EXH",
 		"id": "C1a2a399ffff8cc7f9e9",
@@ -214024,7 +214204,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2280
+			"inGameID": 2280,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "16.4",
+				"value": 16.4
+			}
 		},
 		"difficulty": "EXH",
 		"id": "C1a2a399ffffa765f28f",
@@ -214088,7 +214273,12 @@
 	},
 	{
 		"data": {
-			"inGameID": 2460
+			"inGameID": 2460,
+			"pucTier": {
+				"individualDifference": false,
+				"text": "16.1",
+				"value": 16.1
+			}
 		},
 		"difficulty": "EXH",
 		"id": "C1a2a399ffffade62bfa",
