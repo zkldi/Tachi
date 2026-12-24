@@ -52,7 +52,7 @@ export const PR_LR2HOOK: PrudenceSchema = {
 		notesTotal: p.isPositiveInteger,
 		notesPlayed: p.isPositiveInteger,
 		lamp: p.isIn("NO PLAY", "FAIL", "EASY", "NORMAL", "HARD", "FULL COMBO"),
-		hpGraph: checkHpGraph,
+		hpGraph: optNull(checkHpGraph),
 		extendedJudgements: optNull({
 			epg: p.isPositiveInteger,
 			lpg: p.isPositiveInteger,
@@ -73,7 +73,7 @@ export const PR_LR2HOOK: PrudenceSchema = {
 			groove: checkHpGraph,
 			hard: checkHpGraph,
 			hazard: checkHpGraph,
-			easy: checkHpGraph,
+			easy: optNull(checkHpGraph),
 			pattack: checkHpGraph,
 			gattack: checkHpGraph,
 		}),
