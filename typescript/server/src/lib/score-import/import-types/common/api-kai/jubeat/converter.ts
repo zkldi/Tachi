@@ -1,0 +1,196 @@
+import type { DryScore } from "#lib/score-import/framework/common/types";
+import type { ConverterFunction } from "#lib/score-import/import-types/common/types";
+import type { Difficulties, Versions } from "tachi-common";
+import type { GetEnumValue } from "tachi-common/types/metrics";
+
+import {
+	InternalFailure,
+	InvalidScoreFailure,
+	SongOrChartNotFoundFailure,
+} from "#lib/score-import/framework/common/converter-failures";
+import { ParseDateFromString } from "#lib/score-import/framework/common/score-utils";
+import { FormatPrError } from "#utils/prudence";
+import { FindChartOnInGameID } from "#utils/queries/charts";
+import { FindSongOnID } from "#utils/queries/songs";
+import { p } from "prudence";
+
+import type { KaiContext, KaiJubeatScore } from "../types";
+
+const PR_KAI_JUBEAT_SCORE = {
+	version_played: "string", // Some examples of how it's structured: "11:0" & "11:1"
+	music_id: p.isPositiveInteger,
+	music_difficulty: p.isIn("ADVANCED", "BASIC", "EXTREME"),
+	score: p.isBoundedInteger(0, 1_000_000),
+	combo: p.isPositiveInteger,
+	music_rate: p.isBetween(0, 120),
+	hardmode: "boolean",
+
+	clear_flags: {
+		all_yellow: "boolean",
+		cleared: "boolean",
+		excellent: "boolean",
+		full_combo: "boolean",
+		nearly_excellent: "boolean",
+		nearly_full_combo: "boolean",
+		no_gray: "boolean",
+	},
+
+	judgments: {
+		good: p.isPositiveInteger,
+		great: p.isPositiveInteger,
+		miss: p.isPositiveInteger,
+		perfect: p.isPositiveInteger,
+		poor: p.isPositiveInteger,
+	},
+
+	music_bar: "string",
+
+	random_type: p.isIn("OFF", "ON"),
+	random_pattern: "string",
+
+	timestamp: "string",
+};
+
+export function ConvertVersion(version: string): Versions["jubeat"] {
+	const [major, minor] = version.split(":").map((v) => parseInt(v, 10));
+
+	if (isNaN(major)) {
+		throw new InternalFailure(`Invalid version string: ${version}`);
+	}
+
+	if (major === 11 && minor === 1) {
+		return "beyond";
+	}
+	if (major === 11 && minor === 0) {
+		return "ave";
+	}
+
+	// Unfortuantely guesses for now
+	switch (major) {
+		case 9:
+			return "festo";
+		case 8:
+			return "clan";
+		case 7:
+			return "qubell";
+		case 6:
+			return "prop";
+		case 5:
+			return "saucer";
+		case 4:
+			return "copious";
+		case 3:
+			return "knit";
+		case 2:
+			return "ripples";
+		case 1:
+			return "jubeat";
+		default:
+			throw new InternalFailure(`Unknown version string: ${version}`);
+	}
+}
+
+export function ConvertDifficulty(
+	difficulty: KaiJubeatScore["music_difficulty"],
+	hard_mode: boolean,
+): Difficulties["jubeat"] {
+	switch (difficulty) {
+		case "BASIC":
+			return `${hard_mode ? "HARD " : ""}BSC`;
+		case "ADVANCED":
+			return `${hard_mode ? "HARD " : ""}ADV`;
+		case "EXTREME":
+			return `${hard_mode ? "HARD " : ""}EXT`;
+		default:
+			throw new Error(`Invalid difficulty: ${difficulty}`);
+	}
+}
+
+export function ResolveKaiLamp(
+	clear_flags: KaiJubeatScore["clear_flags"],
+): GetEnumValue<"jubeat", "lamp"> {
+	if (clear_flags.excellent) {
+		return "EXCELLENT";
+	}
+	if (clear_flags.full_combo) {
+		return "FULL COMBO";
+	}
+	if (clear_flags.cleared) {
+		return "CLEAR";
+	}
+
+	return "FAILED";
+}
+
+export function convertMusicBar(music_bar: string): number[] {
+	return music_bar.split("").map(Number);
+}
+
+export const ConvertAPIKaiJubeat: ConverterFunction<unknown, KaiContext> = async (
+	data,
+	context,
+	importType,
+	log,
+) => {
+	const err = p(data, PR_KAI_JUBEAT_SCORE, {}, { allowExcessKeys: true });
+
+	if (err) {
+		throw new InvalidScoreFailure(FormatPrError(err));
+	}
+
+	const score = data as KaiJubeatScore;
+
+	const version = ConvertVersion(score.version_played);
+	const difficulty = ConvertDifficulty(score.music_difficulty, score.hardmode);
+
+	const chart = await FindChartOnInGameID("jubeat", score.music_id, difficulty);
+
+	if (!chart) {
+		throw new SongOrChartNotFoundFailure(
+			`Could not find chart with songID ${score.music_id} (${difficulty} - Version ${version})`,
+			importType,
+			data,
+			context,
+		);
+	}
+
+	const song = await FindSongOnID("jubeat", chart.song.id);
+
+	if (!song) {
+		log.error(`Song-Chart desync with song ID ${chart.song.id} (jubeat).`);
+		throw new InternalFailure(`Song-Chart desync with song ID ${chart.song.id} (jubeat).`);
+	}
+
+	const lamp = ResolveKaiLamp(score.clear_flags);
+
+	const timeAchieved = ParseDateFromString(score.timestamp);
+
+	const musicBarArray = convertMusicBar(score.music_bar);
+
+	const dryScore: DryScore<"jubeat"> = {
+		comment: null,
+		game: "jubeat",
+		importType,
+		timeAchieved,
+		service: context.service,
+		scoreData: {
+			score: score.score,
+			lamp,
+			musicRate: score.music_rate,
+			judgements: {
+				perfect: score.judgments.perfect,
+				great: score.judgments.great,
+				good: score.judgments.good,
+				poor: score.judgments.poor,
+				miss: score.judgments.miss,
+			},
+			optional: {
+				maxCombo: score.combo,
+				musicBar: musicBarArray,
+			},
+		},
+		scoreMeta: {},
+	};
+
+	return { song, chart, dryScore };
+};

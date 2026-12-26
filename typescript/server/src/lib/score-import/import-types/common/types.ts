@@ -115,9 +115,11 @@ export interface ImportTypeContextMap {
 	"ir/lr2hook": LR2HookContext;
 
 	"api/flo-iidx": KaiContext;
+	"api/flo-jubeat": KaiContext;
 	"api/flo-sdvx": KaiContext;
 	"api/min-sdvx": KaiContext;
 	"api/eag-iidx": KaiContext;
+	"api/eag-jubeat": KaiContext;
 	"api/eag-sdvx": KaiContext;
 	"api/myt-chunithm": EmptyObject;
 	"api/myt-maimaidx": EmptyObject;

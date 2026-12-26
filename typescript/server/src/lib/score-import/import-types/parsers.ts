@@ -1,6 +1,8 @@
 import { ParseEagIIDX } from "./api/eag-iidx/parser";
+import { ParseEagJubeat } from "./api/eag-jubeat/parser";
 import { ParseEagSDVX } from "./api/eag-sdvx/parser";
 import { ParseFloIIDX } from "./api/flo-iidx/parser";
+import { ParseFloJubeat } from "./api/flo-jubeat/parser";
 import { ParseFloSDVX } from "./api/flo-sdvx/parser";
 import { ParseMinSDVX } from "./api/min-sdvx/parser";
 import ParseMytChunithm from "./api/myt-chunithm/parser";
@@ -37,10 +39,10 @@ import {
 import { ParseBarbatosSingle } from "./ir/barbatos/parser";
 import { ParseBeatorajaSingle } from "./ir/beatoraja/parser";
 import ParseDirectManual from "./ir/direct-manual/parser";
-import { ParseFervidexSingle } from "./ir/fervidex/parser";
 import { ParseFervidexStatic } from "./ir/fervidex-static/parser";
-import { ParseKsHookSV6C } from "./ir/kshook-sv6c/parser";
+import { ParseFervidexSingle } from "./ir/fervidex/parser";
 import { ParseKsHookSV6CStatic } from "./ir/kshook-sv6c-static/parser";
+import { ParseKsHookSV6C } from "./ir/kshook-sv6c/parser";
 import { ParseLR2Hook } from "./ir/lr2hook/parser";
 import { ParseIRUSC } from "./ir/usc/parser";
 
@@ -55,8 +57,10 @@ export const Parsers = {
 	"file/import-class": ParseImportClass,
 
 	"api/eag-iidx": ParseEagIIDX,
+	"api/eag-jubeat": ParseEagJubeat,
 	"api/eag-sdvx": ParseEagSDVX,
 	"api/flo-iidx": ParseFloIIDX,
+	"api/flo-jubeat": ParseFloJubeat,
 	"api/flo-sdvx": ParseFloSDVX,
 	"api/min-sdvx": ParseMinSDVX,
 
