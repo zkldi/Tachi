@@ -46,8 +46,8 @@ export interface KaiJubeatScore {
 
 	music_bar: string;
 
-	random_type: "OFF" | "ON";
-	random_pattern: string;
+	// random_type: "OFF" | "ON";
+	// random_pattern: string; // Can sometimes return null, not like it's being used at the moment
 
 	timestamp: string;
 }

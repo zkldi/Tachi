@@ -45,8 +45,8 @@ const PR_KAI_JUBEAT_SCORE = {
 
 	music_bar: "string",
 
-	random_type: p.isIn("OFF", "ON"),
-	random_pattern: "string",
+	// random_type: p.isIn("OFF", "ON"),
+	// random_pattern: "string", // Can sometimes return null, not like it's being used at the moment
 
 	timestamp: "string",
 };
