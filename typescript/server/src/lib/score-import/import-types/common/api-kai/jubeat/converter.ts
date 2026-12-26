@@ -22,7 +22,7 @@ const PR_KAI_JUBEAT_SCORE = {
 	music_difficulty: p.isIn("ADVANCED", "BASIC", "EXTREME"),
 	score: p.isBoundedInteger(0, 1_000_000),
 	combo: p.isPositiveInteger,
-	music_rate: p.isBetween(0, 120),
+	music_rate: p.isIn(p.isBetween(0, 120), null),
 	hardmode: "boolean",
 
 	clear_flags: {
@@ -126,6 +126,27 @@ export function convertMusicBar(music_bar: string): number[] {
 	return music_bar.split("").map(Number);
 }
 
+export function calculateMusicRate(score: KaiJubeatScore): number {
+	if (score.music_rate !== null) {
+		return score.music_rate;
+	}
+
+	// If music_rate is null, we can calculate it ourselves
+	const totalJudgments =
+		score.judgments.perfect +
+		score.judgments.great +
+		score.judgments.good +
+		score.judgments.poor +
+		score.judgments.miss;
+
+	const rate =
+		((score.judgments.perfect + 0.2 * score.judgments.great + 0.05 * score.judgments.good) /
+			totalJudgments) *
+		(score.hardmode ? 120 : 100);
+
+	return parseFloat((Math.floor(rate * 10) / 10).toFixed(1));
+}
+
 export const ConvertAPIKaiJubeat: ConverterFunction<unknown, KaiContext> = async (
 	data,
 	context,
@@ -176,7 +197,7 @@ export const ConvertAPIKaiJubeat: ConverterFunction<unknown, KaiContext> = async
 		scoreData: {
 			score: score.score,
 			lamp,
-			musicRate: score.music_rate,
+			musicRate: calculateMusicRate(score),
 			judgements: {
 				perfect: score.judgments.perfect,
 				great: score.judgments.great,

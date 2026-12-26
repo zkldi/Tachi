@@ -22,7 +22,7 @@ export interface KaiJubeatScore {
 	music_difficulty: "ADVANCED" | "BASIC" | "EXTREME";
 	score: integer;
 	combo: integer;
-	music_rate: integer;
+	music_rate: integer | null;
 
 	hardmode: boolean;
 
