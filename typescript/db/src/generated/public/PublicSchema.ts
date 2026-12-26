@@ -4,6 +4,7 @@
 import type { default as ScoreRederiveTable } from './ScoreRederive';
 import type { default as AccountTable } from './Account';
 import type { default as ImportTrackerTable } from './ImportTracker';
+import type { default as PrivDiscordOauthStateTable } from './PrivDiscordOauthState';
 import type { default as GameRivalTable } from './GameRival';
 import type { default as ChartPlaycountTable } from './ChartPlaycount';
 import type { default as GoalTable } from './Goal';
@@ -48,7 +49,6 @@ import type { default as ImportQuestTable } from './ImportQuest';
 import type { default as CronTaskExecutionTable } from './CronTaskExecution';
 import type { default as ScoreBlacklistTable } from './ScoreBlacklist';
 import type { default as PrivDiscordUserMapTable } from './PrivDiscordUserMap';
-import type { default as PrivDiscordOauthStateTable } from './PrivDiscordOauthState';
 import type { default as PrivOauth2AuthTokenTable } from './PrivOauth2AuthToken';
 import type { default as ImportSessionTable } from './ImportSession';
 import type { default as PrivSvcFerCardTable } from './PrivSvcFerCard';
@@ -79,6 +79,8 @@ export default interface PublicSchema {
   account: AccountTable;
 
   import_tracker: ImportTrackerTable;
+
+  priv_discord_oauth_state: PrivDiscordOauthStateTable;
 
   game_rival: GameRivalTable;
 
@@ -167,8 +169,6 @@ export default interface PublicSchema {
   score_blacklist: ScoreBlacklistTable;
 
   priv_discord_user_map: PrivDiscordUserMapTable;
-
-  priv_discord_oauth_state: PrivDiscordOauthStateTable;
 
   priv_oauth2_auth_token: PrivOauth2AuthTokenTable;
 

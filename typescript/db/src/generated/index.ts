@@ -4,6 +4,7 @@
 export { type score_rederive_chart_id, type default as ScoreRederiveTable, type ScoreRederive, type NewScoreRederive, type ScoreRederiveUpdate } from './public/ScoreRederive';
 export { type account_id, type default as AccountTable, type Account, type NewAccount, type AccountUpdate } from './public/Account';
 export { type import_tracker_import_id, type default as ImportTrackerTable, type ImportTracker, type NewImportTracker, type ImportTrackerUpdate } from './public/ImportTracker';
+export { type priv_discord_oauth_state_state, type default as PrivDiscordOauthStateTable, type PrivDiscordOauthState, type NewPrivDiscordOauthState, type PrivDiscordOauthStateUpdate } from './public/PrivDiscordOauthState';
 export { type game_rival_game, type default as GameRivalTable, type GameRival, type NewGameRival, type GameRivalUpdate } from './public/GameRival';
 export { type default as ChartPlaycountTable, type ChartPlaycount, type NewChartPlaycount, type ChartPlaycountUpdate } from './public/ChartPlaycount';
 export { type goal_id, type default as GoalTable, type Goal, type NewGoal, type GoalUpdate } from './public/Goal';
@@ -48,7 +49,6 @@ export { type import_quest_row_id, type default as ImportQuestTable, type Import
 export { type cron_task_execution_id, type default as CronTaskExecutionTable, type CronTaskExecution, type NewCronTaskExecution, type CronTaskExecutionUpdate } from './public/CronTaskExecution';
 export { type score_blacklist_row_id, type default as ScoreBlacklistTable, type ScoreBlacklist, type NewScoreBlacklist, type ScoreBlacklistUpdate } from './public/ScoreBlacklist';
 export { type default as PrivDiscordUserMapTable, type PrivDiscordUserMap, type NewPrivDiscordUserMap, type PrivDiscordUserMapUpdate } from './public/PrivDiscordUserMap';
-export { type default as PrivDiscordOauthStateTable, type PrivDiscordOauthState, type NewPrivDiscordOauthState, type PrivDiscordOauthStateUpdate } from './public/PrivDiscordOauthState';
 export { type priv_oauth2_auth_token_token, type default as PrivOauth2AuthTokenTable, type PrivOauth2AuthToken, type NewPrivOauth2AuthToken, type PrivOauth2AuthTokenUpdate } from './public/PrivOauth2AuthToken';
 export { type import_session_row_id, type default as ImportSessionTable, type ImportSession, type NewImportSession, type ImportSessionUpdate } from './public/ImportSession';
 export { type priv_svc_fer_card_card_id, type default as PrivSvcFerCardTable, type PrivSvcFerCard, type NewPrivSvcFerCard, type PrivSvcFerCardUpdate } from './public/PrivSvcFerCard';

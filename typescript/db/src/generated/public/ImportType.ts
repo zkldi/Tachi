@@ -46,6 +46,8 @@ type ImportType =
   | 'file/import-class'
   | 'api/cg-dev-iidx'
   | 'api/cg-gan-iidx'
-  | 'api/cg-nag-iidx';
+  | 'api/cg-nag-iidx'
+  | 'api/eag-jubeat'
+  | 'api/flo-jubeat';
 
 export default ImportType;
