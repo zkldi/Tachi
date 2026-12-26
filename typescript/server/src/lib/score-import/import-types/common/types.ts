@@ -65,9 +65,11 @@ export interface ImportTypeDataMap {
 	// These aren't placeholder values - the data is yielded in a way that
 	// the value of these is legitimately unknown at convert time.
 	"api/flo-iidx": unknown;
+	"api/flo-jubeat": unknown;
 	"api/flo-sdvx": unknown;
 	"api/min-sdvx": unknown;
 	"api/eag-iidx": unknown;
+	"api/eag-jubeat": unknown;
 	"api/eag-sdvx": unknown;
 
 	"api/myt-chunithm": MytChunithmScore;

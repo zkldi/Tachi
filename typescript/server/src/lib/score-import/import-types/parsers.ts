@@ -39,10 +39,10 @@ import {
 import { ParseBarbatosSingle } from "./ir/barbatos/parser";
 import { ParseBeatorajaSingle } from "./ir/beatoraja/parser";
 import ParseDirectManual from "./ir/direct-manual/parser";
-import { ParseFervidexStatic } from "./ir/fervidex-static/parser";
 import { ParseFervidexSingle } from "./ir/fervidex/parser";
-import { ParseKsHookSV6CStatic } from "./ir/kshook-sv6c-static/parser";
+import { ParseFervidexStatic } from "./ir/fervidex-static/parser";
 import { ParseKsHookSV6C } from "./ir/kshook-sv6c/parser";
+import { ParseKsHookSV6CStatic } from "./ir/kshook-sv6c-static/parser";
 import { ParseLR2Hook } from "./ir/lr2hook/parser";
 import { ParseIRUSC } from "./ir/usc/parser";
 

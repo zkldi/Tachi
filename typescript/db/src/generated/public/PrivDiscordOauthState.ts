@@ -3,9 +3,12 @@
 
 import type { ColumnType, Selectable, Insertable, Updateable } from 'kysely';
 
+/** Identifier type for public.priv_discord_oauth_state */
+export type priv_discord_oauth_state_state = string;
+
 /** Represents the table public.priv_discord_oauth_state */
 export default interface PrivDiscordOauthStateTable {
-  state: ColumnType<string, string, string>;
+  state: ColumnType<priv_discord_oauth_state_state, priv_discord_oauth_state_state, priv_discord_oauth_state_state>;
 
   discord_id: ColumnType<string, string, string>;
 
