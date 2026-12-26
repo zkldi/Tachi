@@ -90,6 +90,7 @@ describe("ConverterLR2Hook", () => {
 		const res = await ConverterLR2Hook(
 			dmf(TestingLR2HookScore, {
 				scoreData: {
+					hpGraph: null,
 					extendedJudgements: {
 						epg: 1,
 						lpg: 2,
@@ -110,7 +111,7 @@ describe("ConverterLR2Hook", () => {
 						groove: ApplyNTimes(1000, () => 1),
 						hard: ApplyNTimes(1000, () => 2),
 						hazard: ApplyNTimes(1000, () => 3),
-						easy: ApplyNTimes(1000, () => 4),
+						easy: null,
 						pattack: ApplyNTimes(1000, () => 5),
 						gattack: ApplyNTimes(1000, () => 6),
 					},
@@ -141,7 +142,7 @@ describe("ConverterLR2Hook", () => {
 			slow: 13,
 			gaugeHistoryGroove: ApplyNTimes(1000, () => 1),
 			gaugeHistoryHard: ApplyNTimes(1000, () => 2),
-			gaugeHistoryEasy: ApplyNTimes(1000, () => 4),
+			gaugeHistoryEasy: null,
 		});
 	});
 

@@ -63,6 +63,19 @@ describe("ParseLR2Hook", () => {
 		assertSuccess(dm({ unexpectedField: "foo" }));
 		assertSuccess(dm({ scoreData: { unexpectedField: "foo" } }));
 		assertSuccess(dm({ playerData: { unexpectedField: "foo" } }));
+		assertSuccess(
+			dms({
+				hpGraph: null,
+				extendedHpGraphs: {
+					groove: ApplyNTimes(1000, () => 100),
+					hard: ApplyNTimes(1000, () => 100),
+					hazard: ApplyNTimes(1000, () => 100),
+					easy: null,
+					pattack: ApplyNTimes(1000, () => 100),
+					gattack: ApplyNTimes(1000, () => 100),
+				},
+			}),
+		);
 
 		assertFail(dm({ playerData: { autoScr: true } }));
 		assertFail(dm({ playerData: { random: "H-RAN" } }));
