@@ -22,7 +22,7 @@ const PR_KAI_JUBEAT_SCORE = {
 	music_difficulty: p.isIn("ADVANCED", "BASIC", "EXTREME"),
 	score: p.isBoundedInteger(0, 1_000_000),
 	combo: p.isPositiveInteger,
-	music_rate: p.isIn(p.isBetween(0, 120), null),
+	music_rate: p.nullable(p.isBetween(0, 120)),
 	hardmode: "boolean",
 
 	clear_flags: {
