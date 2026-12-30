@@ -1,6 +1,6 @@
 import type { DryScore } from "#lib/score-import/framework/common/types";
 import type { ConverterFunction } from "#lib/score-import/import-types/common/types";
-import type { Difficulties, Versions } from "tachi-common";
+import type { ChartDocument, Difficulties, Versions } from "tachi-common";
 import type { GetEnumValue } from "tachi-common/types/metrics";
 
 import {
@@ -55,7 +55,7 @@ export function ConvertVersion(version: string): Versions["jubeat"] {
 	const [major, minor] = version.split(":").map((v) => parseInt(v, 10));
 
 	if (isNaN(major)) {
-		throw new InternalFailure(`Invalid version string: ${version}`);
+		throw new InvalidScoreFailure(`Invalid version string: ${version}`);
 	}
 
 	if (major === 11 && minor === 1) {
@@ -86,7 +86,7 @@ export function ConvertVersion(version: string): Versions["jubeat"] {
 		case 1:
 			return "jubeat";
 		default:
-			throw new InternalFailure(`Unknown version string: ${version}`);
+			throw new InvalidScoreFailure(`Unknown version string: ${version}`);
 	}
 }
 
@@ -102,7 +102,7 @@ export function ConvertDifficulty(
 		case "EXTREME":
 			return `${hard_mode ? "HARD " : ""}EXT`;
 		default:
-			throw new Error(`Invalid difficulty: ${difficulty}`);
+			throw new InvalidScoreFailure(`Invalid difficulty: ${difficulty}`);
 	}
 }
 
@@ -111,40 +111,34 @@ export function ResolveKaiLamp(
 ): GetEnumValue<"jubeat", "lamp"> {
 	if (clear_flags.excellent) {
 		return "EXCELLENT";
-	}
-	if (clear_flags.full_combo) {
+	} else if (clear_flags.full_combo) {
 		return "FULL COMBO";
-	}
-	if (clear_flags.cleared) {
+	} else if (clear_flags.cleared === true) {
 		return "CLEAR";
+	} else if (clear_flags.cleared === false) {
+		return "FAILED";
 	}
 
-	return "FAILED";
+	throw new InvalidScoreFailure(`Invalid clear_flags: ${JSON.stringify(clear_flags)}`);
 }
 
-export function convertMusicBar(music_bar: string): number[] {
+export function ConvertMusicBar(music_bar: string): number[] {
 	return music_bar.split("").map(Number);
 }
 
-export function calculateMusicRate(score: KaiJubeatScore): number {
+export function CalculateMusicRate(score: KaiJubeatScore, maxComboCount: number): number {
 	if (score.music_rate !== null) {
 		return score.music_rate;
 	}
 
 	// If music_rate is null, we can calculate it ourselves
-	const totalJudgments =
-		score.judgments.perfect +
-		score.judgments.great +
-		score.judgments.good +
-		score.judgments.poor +
-		score.judgments.miss;
+	const weightedJudgments =
+		20 * score.judgments.perfect + 4 * score.judgments.great + score.judgments.good;
+	const tenths = Math.floor(
+		(weightedJudgments * (score.hardmode ? 120 : 100)) / (2 * maxComboCount),
+	);
 
-	const rate =
-		((score.judgments.perfect + 0.2 * score.judgments.great + 0.05 * score.judgments.good) /
-			totalJudgments) *
-		(score.hardmode ? 120 : 100);
-
-	return parseFloat((Math.floor(rate * 10) / 10).toFixed(1));
+	return tenths / 10;
 }
 
 export const ConvertAPIKaiJubeat: ConverterFunction<unknown, KaiContext> = async (
@@ -164,7 +158,11 @@ export const ConvertAPIKaiJubeat: ConverterFunction<unknown, KaiContext> = async
 	const version = ConvertVersion(score.version_played);
 	const difficulty = ConvertDifficulty(score.music_difficulty, score.hardmode);
 
-	const chart = await FindChartOnInGameID("jubeat", score.music_id, difficulty);
+	const chart = (await FindChartOnInGameID(
+		"jubeat",
+		score.music_id,
+		difficulty,
+	)) as ChartDocument<"jubeat"> | null;
 
 	if (!chart) {
 		throw new SongOrChartNotFoundFailure(
@@ -186,7 +184,7 @@ export const ConvertAPIKaiJubeat: ConverterFunction<unknown, KaiContext> = async
 
 	const timeAchieved = ParseDateFromString(score.timestamp);
 
-	const musicBarArray = convertMusicBar(score.music_bar);
+	const musicBarArray = ConvertMusicBar(score.music_bar);
 
 	const dryScore: DryScore<"jubeat"> = {
 		comment: null,
@@ -197,7 +195,7 @@ export const ConvertAPIKaiJubeat: ConverterFunction<unknown, KaiContext> = async
 		scoreData: {
 			score: score.score,
 			lamp,
-			musicRate: calculateMusicRate(score),
+			musicRate: CalculateMusicRate(score, chart.data.noteCount),
 			judgements: {
 				perfect: score.judgments.perfect,
 				great: score.judgments.great,
