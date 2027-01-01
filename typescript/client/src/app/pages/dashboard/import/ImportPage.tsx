@@ -354,6 +354,8 @@ function ImportInfoDisplayer({ game }: { game: GameGroup }) {
 		);
 	} else if (game === "museca") {
 		Content.unshift(
+			<ImportTypeInfoCard importType="api/flo-museca" key="api/flo-museca" />,
+			<ImportTypeInfoCard importType="api/eag-museca" key="api/eag-museca" />,
 			<ImportTypeInfoCard importType="api/cg-dev-museca" key="api/cg-dev-museca" />,
 			<ImportTypeInfoCard importType="api/cg-gan-museca" key="api/cg-gan-museca" />,
 			<ImportTypeInfoCard importType="api/cg-nag-museca" key="api/cg-nag-museca" />,
@@ -537,6 +539,26 @@ function ImportTypeInfoCard({
 					desc="Pull your IIDX scores from the FLO Network."
 					href="iidx-flo"
 					key="iidx-flo"
+					moreInfo="Note: All networks are reduced to their first three letters for anonymity reasons."
+					name="FLO Integration"
+				/>
+			);
+		case "api/eag-museca":
+			return (
+				<ImportInfoCard
+					desc="Pull your MUSECA scores from the EAG Network."
+					href="museca-eag"
+					key="museca-eag"
+					moreInfo="Note: All networks are reduced to their first three letters for anonymity reasons."
+					name="EAG Integration"
+				/>
+			);
+		case "api/flo-museca":
+			return (
+				<ImportInfoCard
+					desc="Pull your MUSECA scores from the FLO Network."
+					href="museca-flo"
+					key="museca-flo"
 					moreInfo="Note: All networks are reduced to their first three letters for anonymity reasons."
 					name="FLO Integration"
 				/>
