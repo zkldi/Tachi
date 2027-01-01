@@ -14,7 +14,7 @@ export interface LR2HookScore {
 		exScore: integer;
 		extendedHpGraphs:
 			| {
-					easy: Array<integer>;
+					easy: Array<integer> | null;
 					gattack: Array<integer>;
 					groove: Array<integer>;
 					hard: Array<integer>;
@@ -44,7 +44,7 @@ export interface LR2HookScore {
 			| undefined;
 		good: integer;
 		great: integer;
-		hpGraph: Array<integer>;
+		hpGraph: Array<integer> | null;
 		lamp: "EASY" | "FAIL" | "FULL COMBO" | "HARD" | "NO PLAY" | "NORMAL";
 		maxCombo: integer;
 		moneyScore: integer;

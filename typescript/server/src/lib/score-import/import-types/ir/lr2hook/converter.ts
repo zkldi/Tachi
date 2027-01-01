@@ -79,7 +79,7 @@ export const ConverterLR2Hook: ConverterFunction<LR2HookScore, LR2HookContext> =
 			optional: {
 				bp,
 				maxCombo: data.scoreData.maxCombo,
-				gauge: data.scoreData.hpGraph[999] ?? 0,
+				gauge: data.scoreData.hpGraph?.[999] ?? 0,
 				gaugeHistory: data.scoreData.hpGraph,
 				ebd: data.scoreData.extendedJudgements?.ebd,
 				lbd: data.scoreData.extendedJudgements?.lbd,
