@@ -7543,12 +7543,14 @@
 	},
 	{
 		"altTitles": [],
-		"artist": "CIRCRUSH",
+		"artist": "Crusher-P",
 		"data": {
 			"displayVersion": "gw"
 		},
 		"id": "S19d35e0e19f63fc2665",
-		"searchTerms": [],
+		"searchTerms": [
+			"echo_circrush"
+		],
 		"title": "ECHO"
 	},
 	{
@@ -28109,5 +28111,125 @@
 			"daidai_amala"
 		],
 		"title": "ダイダイダイダイダイキライ"
+	},
+	{
+		"altTitles": [],
+		"artist": "打打だいず",
+		"data": {
+			"displayVersion": "nabla"
+		},
+		"id": "S1a2a399fffe04b311f7",
+		"searchTerms": [
+			"gensou_dadadaizu"
+		],
+		"title": "現想"
+	},
+	{
+		"altTitles": [],
+		"artist": "Alkome",
+		"data": {
+			"displayVersion": "nabla"
+		},
+		"id": "S1a2a399fffe695533c6",
+		"searchTerms": [
+			"obliviouseutopia_alkome"
+		],
+		"title": "Oblivious Eutopia"
+	},
+	{
+		"altTitles": [],
+		"artist": "U-ske feat.unknown",
+		"data": {
+			"displayVersion": "nabla"
+		},
+		"id": "S1a2a399ffff3dcf199c",
+		"searchTerms": [
+			"onajiyumewo_uske"
+		],
+		"title": "同じ夢を見ている"
+	},
+	{
+		"altTitles": [],
+		"artist": "北海道双星楽団",
+		"data": {
+			"displayVersion": "nabla"
+		},
+		"id": "S1a2a399ffff4e76d365",
+		"searchTerms": [
+			"bigbangboom_hokkaido"
+		],
+		"title": "BIG! BANG!! BOOM!!!"
+	},
+	{
+		"altTitles": [],
+		"artist": "みーに feat. N!lo",
+		"data": {
+			"displayVersion": "nabla"
+		},
+		"id": "S1a2a399ffff609aef7f",
+		"searchTerms": [
+			"extradiance_miini"
+		],
+		"title": "エクストラディアンス！"
+	},
+	{
+		"altTitles": [],
+		"artist": "Reku Mochizuki",
+		"data": {
+			"displayVersion": "nabla"
+		},
+		"id": "S1a2a399ffff6c275e22",
+		"searchTerms": [
+			"altimare_rekumochizuki"
+		],
+		"title": "AltimaRe:"
+	},
+	{
+		"altTitles": [],
+		"artist": "GrivR.",
+		"data": {
+			"displayVersion": "nabla"
+		},
+		"id": "S1a2a399ffff8c0b93f9",
+		"searchTerms": [
+			"whereveryouare_grivr"
+		],
+		"title": "wherever you are"
+	},
+	{
+		"altTitles": [],
+		"artist": "Tatsunoshin x Aira Arere",
+		"data": {
+			"displayVersion": "nabla"
+		},
+		"id": "S1a2a399ffff94f51704",
+		"searchTerms": [
+			"souzoukeyeden_tatsunoshin"
+		],
+		"title": "創造キーエデン"
+	},
+	{
+		"altTitles": [],
+		"artist": "テヅカ",
+		"data": {
+			"displayVersion": "nabla"
+		},
+		"id": "S1a2a399ffffa4428b03",
+		"searchTerms": [
+			"mayonakatankentai_teduka"
+		],
+		"title": "真夜中探検隊"
+	},
+	{
+		"altTitles": [],
+		"artist": "Jun Kuroda feat.ことの",
+		"data": {
+			"displayVersion": "nabla"
+		},
+		"id": "S1a2a399ffffae57c92e",
+		"searchTerms": [
+			"kokoronote_junkuroda"
+		],
+		"title": "ココロノート"
 	}
 ]
