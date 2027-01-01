@@ -10,8 +10,10 @@ export type FileUploadImportTypes =
 
 export type APIImportTypes =
 	| "api/eag-iidx"
+	| "api/eag-museca"
 	| "api/eag-sdvx"
 	| "api/flo-iidx"
+	| "api/flo-museca"
 	| "api/flo-sdvx"
 	| "api/min-sdvx"
 	| "api/myt-chunithm"

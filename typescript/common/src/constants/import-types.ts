@@ -31,8 +31,10 @@ const IR_IMPORT_TYPES: Record<IRImportTypes, true> = {
 
 const API_IMPORT_TYPES: Record<APIImportTypes, true> = {
 	"api/eag-iidx": true,
+	"api/eag-museca": true,
 	"api/eag-sdvx": true,
 	"api/flo-iidx": true,
+	"api/flo-museca": true,
 	"api/flo-sdvx": true,
 	"api/min-sdvx": true,
 	"api/myt-chunithm": true,

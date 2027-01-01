@@ -36,6 +36,36 @@ export interface KaiSDVXScore {
 	exscore: integer | null;
 }
 
+export interface KaiMusecaScore {
+	version: number;
+	append_version: number;
+	music_id: number;
+	music_difficulty: "GREEN" | "RED" | "YELLOW";
+	score: number;
+	clear_type: "CLEARED" | "CONNECT_ALL" | "FAILED" | "PERFECT_CONNECT_ALL"; // PCA isn't yet a confirmed return from the API
+	score_grade: number;
+	max_combo: number;
+	judgments: {
+		critical: number;
+		error: number;
+		near: number;
+	};
+	graficas: Array<{
+		grafica_id: number | null;
+		level_after: number | null;
+		level_before: number | null;
+		slot: number;
+	}>;
+	mission: {
+		completion_percentage: number;
+		difficulty: "GREEN" | "RED" | "YELLOW";
+		grafica_id: number;
+	} | null;
+	critical_rate: number;
+	timestamp: string;
+	_id: number;
+}
+
 export interface KaiContext {
 	service: "EAG" | "FLO" | "MIN";
 }

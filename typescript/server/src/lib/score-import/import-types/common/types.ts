@@ -65,9 +65,11 @@ export interface ImportTypeDataMap {
 	// These aren't placeholder values - the data is yielded in a way that
 	// the value of these is legitimately unknown at convert time.
 	"api/flo-iidx": unknown;
+	"api/flo-museca": unknown;
 	"api/flo-sdvx": unknown;
 	"api/min-sdvx": unknown;
 	"api/eag-iidx": unknown;
+	"api/eag-museca": unknown;
 	"api/eag-sdvx": unknown;
 
 	"api/myt-chunithm": MytChunithmScore;
@@ -115,9 +117,11 @@ export interface ImportTypeContextMap {
 	"ir/lr2hook": LR2HookContext;
 
 	"api/flo-iidx": KaiContext;
+	"api/flo-museca": KaiContext;
 	"api/flo-sdvx": KaiContext;
 	"api/min-sdvx": KaiContext;
 	"api/eag-iidx": KaiContext;
+	"api/eag-museca": KaiContext;
 	"api/eag-sdvx": KaiContext;
 	"api/myt-chunithm": EmptyObject;
 	"api/myt-maimaidx": EmptyObject;
