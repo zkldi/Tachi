@@ -7108,7 +7108,7 @@
 		"isPrimary": true,
 		"legacyChartID": "d67635f8fd6616291d2a5796b7a949e20fcf153d",
 		"level": "13",
-		"levelNum": 13.5,
+		"levelNum": 13.6,
 		"songID": "S19d35e0ea226ae12197",
 		"versions": [
 			"plus"
@@ -15022,6 +15022,21 @@
 		"data": {
 			"inGameID": 1089
 		},
+		"difficulty": "INFERNO",
+		"id": "C1a29a0eacb4f1c41a4e",
+		"isPrimary": true,
+		"legacyChartID": "c66fb4578ca6e30e9a2abf03f8a42befecbf5918",
+		"level": "13",
+		"levelNum": 13.4,
+		"songID": "S19d35e0eac0a6f78475",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 1089
+		},
 		"difficulty": "NORMAL",
 		"id": "C19d35e13dcf20260d0d",
 		"isPrimary": true,
@@ -16604,6 +16619,21 @@
 		"data": {
 			"inGameID": 23
 		},
+		"difficulty": "INFERNO",
+		"id": "C1a29a0eacb3a468de51",
+		"isPrimary": true,
+		"legacyChartID": "6bc5d44953ca182c7879d78547e47ae47c19a7f8",
+		"level": "12",
+		"levelNum": 12.4,
+		"songID": "S19d35e0eadfbcad8407",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 23
+		},
 		"difficulty": "NORMAL",
 		"id": "C19d35e13dee99b05ef5",
 		"isPrimary": true,
@@ -17519,8 +17549,8 @@
 		"id": "C19d35e13e00df62e31b",
 		"isPrimary": true,
 		"legacyChartID": "be9aa7d0d5289e4d3ceec959572921c75fcf71e7",
-		"level": "13",
-		"levelNum": 13.6,
+		"level": "13+",
+		"levelNum": 13.8,
 		"songID": "S19d35e0eaf15028870b",
 		"versions": [
 			"reverse",
@@ -23436,8 +23466,8 @@
 		"id": "C19e3333792c7ee2800e",
 		"isPrimary": true,
 		"legacyChartID": "a611d71018914042865f2d06d419694725edd86b",
-		"level": "14",
-		"levelNum": 14.6,
+		"level": "14+",
+		"levelNum": 14.8,
 		"songID": "S19e333260a4cd696232",
 		"versions": [
 			"plus"
@@ -23736,8 +23766,8 @@
 		"id": "C19ffd37ea23cbe5525c",
 		"isPrimary": true,
 		"legacyChartID": "cfdf548ee7fbeb3b0e8cc50d526bca7686100f43",
-		"level": "12",
-		"levelNum": 12.6,
+		"level": "12+",
+		"levelNum": 12.7,
 		"songID": "S19ffd37ea2305b72b33",
 		"versions": [
 			"plus"
@@ -24279,6 +24309,1461 @@
 		"level": "4",
 		"levelNum": 4,
 		"songID": "S1a0690e912cf691287f",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4153
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb73ddde8cc",
+		"isPrimary": true,
+		"legacyChartID": "5c8d822ff511406291cb1f7c0cb38b5ff4ad620b",
+		"level": "12",
+		"levelNum": 12.4,
+		"songID": "S1a29a0eacb73170cbfa",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4153
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb73b17ec3e",
+		"isPrimary": true,
+		"legacyChartID": "c1515c35f4e5fbdb0e7fcf8803935de919ae2bc7",
+		"level": "9+",
+		"levelNum": 9.7,
+		"songID": "S1a29a0eacb73170cbfa",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4153
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb78af01816",
+		"isPrimary": true,
+		"legacyChartID": "3e0e8b8c899e945446c7f0e7c00789b0cfade190",
+		"level": "5",
+		"levelNum": 5,
+		"songID": "S1a29a0eacb73170cbfa",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4154
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb73683794b",
+		"isPrimary": true,
+		"legacyChartID": "df289d1f036dff24477f0e93931d1ef4ae092619",
+		"level": "12",
+		"levelNum": 12.6,
+		"songID": "S1a29a0eacb73ac6d9fa",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4154
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb7df0e04ae",
+		"isPrimary": true,
+		"legacyChartID": "14a7362eff8ba4bccf4b53b303778e7bd84cca6a",
+		"level": "8",
+		"levelNum": 8,
+		"songID": "S1a29a0eacb73ac6d9fa",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4154
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb70b88ae98",
+		"isPrimary": true,
+		"legacyChartID": "278372e619c65633c5b33e74b919c2b81802e5b3",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a29a0eacb73ac6d9fa",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4157
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb717fd34b3",
+		"isPrimary": true,
+		"legacyChartID": "717481e758c461928d8e7cd84cd61ca3201f7f98",
+		"level": "12",
+		"levelNum": 12.5,
+		"songID": "S1a29a0eacb73ccb474e",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4157
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb7d7448c73",
+		"isPrimary": true,
+		"legacyChartID": "bffc426f4dc1d73300b52512865e9a5c0a097b7c",
+		"level": "8+",
+		"levelNum": 8.7,
+		"songID": "S1a29a0eacb73ccb474e",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4157
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb76fb723eb",
+		"isPrimary": true,
+		"legacyChartID": "e3d1d0cf0cd3eef58e0c50505ed8e39bffe12bce",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a29a0eacb73ccb474e",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4169
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb7c9a086bd",
+		"isPrimary": true,
+		"legacyChartID": "c10c2edd3b70e9fa94655eb3b2df72b09730e80e",
+		"level": "11+",
+		"levelNum": 11.8,
+		"songID": "S1a29a0eacb73d236770",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4169
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb7b08e16df",
+		"isPrimary": true,
+		"legacyChartID": "8b745be66bc193dc880df0e9587ad7ed770e9f74",
+		"level": "9",
+		"levelNum": 9,
+		"songID": "S1a29a0eacb73d236770",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4169
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb7e3bd8a3b",
+		"isPrimary": true,
+		"legacyChartID": "f9644fb48e91ac087e6f146f4b2819ab38ab3978",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a29a0eacb73d236770",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4158
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb7c3de43e3",
+		"isPrimary": true,
+		"legacyChartID": "acd138ff9ae647535625443c4440226b78c545b8",
+		"level": "11",
+		"levelNum": 11.6,
+		"songID": "S1a29a0eacb73e3fe6fd",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4158
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb78df49f28",
+		"isPrimary": true,
+		"legacyChartID": "bf51185723785da505894001475b7a1cad268b82",
+		"level": "8",
+		"levelNum": 8,
+		"songID": "S1a29a0eacb73e3fe6fd",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4158
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb707ec3c64",
+		"isPrimary": true,
+		"legacyChartID": "89011b36f98118629d9ebf9310e0ea4ff86e6bce",
+		"level": "2",
+		"levelNum": 2,
+		"songID": "S1a29a0eacb73e3fe6fd",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4190
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb73342e77f",
+		"isPrimary": true,
+		"legacyChartID": "552ac0461c5f45aff1d18a0367c727b38f41458c",
+		"level": "13",
+		"levelNum": 13.2,
+		"songID": "S1a29a0eacb74101e9ef",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4190
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb71a67d5db",
+		"isPrimary": true,
+		"legacyChartID": "745bbc944646a472b3774b3c295b122aac6f9567",
+		"level": "9",
+		"levelNum": 9.4,
+		"songID": "S1a29a0eacb74101e9ef",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4190
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb7fd3a7e69",
+		"isPrimary": true,
+		"legacyChartID": "64f6b4d4428b941d4dbbf31cf73b48c87f029bd5",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a29a0eacb74101e9ef",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4164
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb7e62cd68e",
+		"isPrimary": true,
+		"legacyChartID": "3ec10df549c375158b25deffa66733512fe653f7",
+		"level": "11+",
+		"levelNum": 11.9,
+		"songID": "S1a29a0eacb747578c0c",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4164
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb7c75a36ad",
+		"isPrimary": true,
+		"legacyChartID": "9d438fefdb34d6cdcd44863fdb29d0d2ece21556",
+		"level": "8",
+		"levelNum": 8,
+		"songID": "S1a29a0eacb747578c0c",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4164
+		},
+		"difficulty": "INFERNO",
+		"id": "C1a29a0eacb73cdddcef",
+		"isPrimary": true,
+		"legacyChartID": "faf4b9c9d870eb8b77da8fdf365570eb3f2f9ca1",
+		"level": "13+",
+		"levelNum": 13.7,
+		"songID": "S1a29a0eacb747578c0c",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4164
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb7287ce4a2",
+		"isPrimary": true,
+		"legacyChartID": "02b22caaaebc79a7313b0595b9cbdb425c611890",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a29a0eacb747578c0c",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4012
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb755c4a422",
+		"isPrimary": true,
+		"legacyChartID": "32bc0ab8a6b67b9dda85c29b686c8bc25d3fb1c7",
+		"level": "12",
+		"levelNum": 12.6,
+		"songID": "S1a29a0eacb74b055c2a",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4012
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb737257bd5",
+		"isPrimary": true,
+		"legacyChartID": "6680bba2069f3e4478758db6f81bcf4c2123c6a0",
+		"level": "9+",
+		"levelNum": 9.7,
+		"songID": "S1a29a0eacb74b055c2a",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4012
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb77e0d6814",
+		"isPrimary": true,
+		"legacyChartID": "999d68a909603e4e7f80b3a485bbc1bf52088d18",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a29a0eacb74b055c2a",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4151
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb73105477d",
+		"isPrimary": true,
+		"legacyChartID": "2a24583c486816540f2b1931bad6aab8edf0aeb9",
+		"level": "13",
+		"levelNum": 13.4,
+		"songID": "S1a29a0eacb75bd82cad",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4151
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb75ecd6f1b",
+		"isPrimary": true,
+		"legacyChartID": "6c280b173be26a80fc1e95a102f782bee798b23b",
+		"level": "9+",
+		"levelNum": 9.8,
+		"songID": "S1a29a0eacb75bd82cad",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4151
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb7a2d6418c",
+		"isPrimary": true,
+		"legacyChartID": "fb2d535ab7fd2dc76f5f44d8c20f05ece035d221",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a29a0eacb75bd82cad",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4170
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb717bbfaa9",
+		"isPrimary": true,
+		"legacyChartID": "36c78eed89450fe60bd10d648996211fcf91b93f",
+		"level": "13+",
+		"levelNum": 13.8,
+		"songID": "S1a29a0eacb75d17e279",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4170
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb72fedadf5",
+		"isPrimary": true,
+		"legacyChartID": "b0817601473095cfd61be3eebace89a0f96b0187",
+		"level": "10",
+		"levelNum": 10.3,
+		"songID": "S1a29a0eacb75d17e279",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4170
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb765527eff",
+		"isPrimary": true,
+		"legacyChartID": "427d9baf267630fb3b0c3d9136f8fde6a138c03e",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a29a0eacb75d17e279",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4192
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb7b3040b87",
+		"isPrimary": true,
+		"legacyChartID": "574ba499787215866a923c07f6f6d9ccaee9b933",
+		"level": "14",
+		"levelNum": 14.1,
+		"songID": "S1a29a0eacb763afe844",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4192
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb7e1549641",
+		"isPrimary": true,
+		"legacyChartID": "853785f27ee3af87a292d4901a76fc798010930f",
+		"level": "10+",
+		"levelNum": 10.7,
+		"songID": "S1a29a0eacb763afe844",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4192
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb7fec8e4a5",
+		"isPrimary": true,
+		"legacyChartID": "e5f556feb452cb210ed5919f1ed98c5f305eede4",
+		"level": "5",
+		"levelNum": 5,
+		"songID": "S1a29a0eacb763afe844",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4162
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb741b37c28",
+		"isPrimary": true,
+		"legacyChartID": "a67a285322af2f27658ed690692a8f63f710174c",
+		"level": "12",
+		"levelNum": 12.5,
+		"songID": "S1a29a0eacb763f5d33a",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4162
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb72f320435",
+		"isPrimary": true,
+		"legacyChartID": "0d5d6bd76a98f7bd662e55c441819cb4d55c2cc4",
+		"level": "8",
+		"levelNum": 8,
+		"songID": "S1a29a0eacb763f5d33a",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4162
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb7ec8b2f48",
+		"isPrimary": true,
+		"legacyChartID": "290afd1ccf1b8248f4c998598af6635ca6ebe428",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a29a0eacb763f5d33a",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4166
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb78fccef0e",
+		"isPrimary": true,
+		"legacyChartID": "d4b97ace4c1c46fae4253ac98e85b560655c80d8",
+		"level": "12+",
+		"levelNum": 12.8,
+		"songID": "S1a29a0eacb76582e7b5",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4166
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb78d056f74",
+		"isPrimary": true,
+		"legacyChartID": "8cf37a487cdd512a5db5e31a91c38a5a45d2865e",
+		"level": "9+",
+		"levelNum": 9.9,
+		"songID": "S1a29a0eacb76582e7b5",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4166
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb7aff5ba44",
+		"isPrimary": true,
+		"legacyChartID": "339f0faa5ec0f4a4e8a877fac428ce6499204f76",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a29a0eacb76582e7b5",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4163
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb733a09f39",
+		"isPrimary": true,
+		"legacyChartID": "a69197bb050cb029365f31e2d5322b46807856e5",
+		"level": "12",
+		"levelNum": 12.3,
+		"songID": "S1a29a0eacb765bf992f",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4163
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb71877cb20",
+		"isPrimary": true,
+		"legacyChartID": "2ae26b40717a5269c394cfe09886cb50096fb689",
+		"level": "10",
+		"levelNum": 10,
+		"songID": "S1a29a0eacb765bf992f",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4163
+		},
+		"difficulty": "INFERNO",
+		"id": "C1a29a0eacb7456c3619",
+		"isPrimary": true,
+		"legacyChartID": "b3d202ee183004c52ab50f2cd6c1661ea70d89fa",
+		"level": "13+",
+		"levelNum": 13.9,
+		"songID": "S1a29a0eacb765bf992f",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4163
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb7f3ba731d",
+		"isPrimary": true,
+		"legacyChartID": "92484bfe01d1611341b75d1b4a5970633ab3724d",
+		"level": "5",
+		"levelNum": 5,
+		"songID": "S1a29a0eacb765bf992f",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4155
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb77ce317a4",
+		"isPrimary": true,
+		"legacyChartID": "918def83fef52760542af01b6ff6849c6150e36b",
+		"level": "11",
+		"levelNum": 11.5,
+		"songID": "S1a29a0eacb771d949a5",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4155
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb7c468eb80",
+		"isPrimary": true,
+		"legacyChartID": "d6e2ceac158b7ca8c554ea91c127502fd6b9ceed",
+		"level": "8+",
+		"levelNum": 8.8,
+		"songID": "S1a29a0eacb771d949a5",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4155
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb76bb15afe",
+		"isPrimary": true,
+		"legacyChartID": "2651ccf03a46c2138e0745b25e84d69bce3019fc",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a29a0eacb771d949a5",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4182
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb73e1d377f",
+		"isPrimary": true,
+		"legacyChartID": "3867eea05c268ebd71d808d270852c381ba5b8c8",
+		"level": "13+",
+		"levelNum": 13.7,
+		"songID": "S1a29a0eacb7893becf7",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4182
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb7d583a710",
+		"isPrimary": true,
+		"legacyChartID": "d4a8a37e7854a2de06c104885b8c15ceb8a8bf3b",
+		"level": "10+",
+		"levelNum": 10.7,
+		"songID": "S1a29a0eacb7893becf7",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4182
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb73371a68d",
+		"isPrimary": true,
+		"legacyChartID": "8dfa5dae16cfacc6e964099e0fbcd70d0a73c7ae",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a29a0eacb7893becf7",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4185
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb7e6ec5211",
+		"isPrimary": true,
+		"legacyChartID": "d852c72c6ac94ae9dd3826bc2b99e6015637b53c",
+		"level": "13+",
+		"levelNum": 13.7,
+		"songID": "S1a29a0eacb78e8aad29",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4185
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb713519959",
+		"isPrimary": true,
+		"legacyChartID": "760fffe9afd8eba7a93c85b9e28ac5af64d8708f",
+		"level": "10+",
+		"levelNum": 10.7,
+		"songID": "S1a29a0eacb78e8aad29",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4185
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb75e12bfe3",
+		"isPrimary": true,
+		"legacyChartID": "a63ee708906b8a658c6a84c8599bd5bc92f32f91",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a29a0eacb78e8aad29",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4181
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb78f74e8f6",
+		"isPrimary": true,
+		"legacyChartID": "686889be23ce4b997439750029091ad21fcea2c3",
+		"level": "12",
+		"levelNum": 12,
+		"songID": "S1a29a0eacb7959bf0b6",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4181
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb769b9565b",
+		"isPrimary": true,
+		"legacyChartID": "3c446e970c1da6400f576551362352d7dfa7750d",
+		"level": "7+",
+		"levelNum": 7.7,
+		"songID": "S1a29a0eacb7959bf0b6",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4181
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb7ffc3bfd9",
+		"isPrimary": true,
+		"legacyChartID": "fd4380a35801fa1069d6a4d3d40765dfc7c85b33",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a29a0eacb7959bf0b6",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4011
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb7c1ed7deb",
+		"isPrimary": true,
+		"legacyChartID": "c5b3ce1c674466031b409a6e9e965ee4759984c1",
+		"level": "13",
+		"levelNum": 13.5,
+		"songID": "S1a29a0eacb7984e5fe4",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4011
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb721ff4e1b",
+		"isPrimary": true,
+		"legacyChartID": "c9ca46470041802cc1ece4683ec4cf71e17b568d",
+		"level": "10",
+		"levelNum": 10.1,
+		"songID": "S1a29a0eacb7984e5fe4",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4011
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb7dbb7060b",
+		"isPrimary": true,
+		"legacyChartID": "489e800895b84213c05e1aa645d274c4c7d4f4fd",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S1a29a0eacb7984e5fe4",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4159
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb72d7840cd",
+		"isPrimary": true,
+		"legacyChartID": "d3e8afbc266f85e67e4ff3d262454a9b356c95c8",
+		"level": "12+",
+		"levelNum": 12.8,
+		"songID": "S1a29a0eacb7b5ef91fd",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4159
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb7f44dec44",
+		"isPrimary": true,
+		"legacyChartID": "c7f497ff5abdaffc0e31b313a597e888348c8522",
+		"level": "8",
+		"levelNum": 8,
+		"songID": "S1a29a0eacb7b5ef91fd",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4159
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb7d2ec5d7c",
+		"isPrimary": true,
+		"legacyChartID": "f5f0b3657e2b3c19e88efbd234e44aa7fb48fd3d",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a29a0eacb7b5ef91fd",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4178
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb7cdd35df6",
+		"isPrimary": true,
+		"legacyChartID": "68946a8e497d9ab0694047b926c2e3f3bccfbc06",
+		"level": "13",
+		"levelNum": 13.5,
+		"songID": "S1a29a0eacb7c3db986c",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4178
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb72829e192",
+		"isPrimary": true,
+		"legacyChartID": "e5495394833a4eca62cc42818a3109c00ac900d3",
+		"level": "8+",
+		"levelNum": 8.8,
+		"songID": "S1a29a0eacb7c3db986c",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4178
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb7ce841fcb",
+		"isPrimary": true,
+		"legacyChartID": "97424023061ffe396744aeb0c24ad6baef2e55cf",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a29a0eacb7c3db986c",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4188
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb71554e4a3",
+		"isPrimary": true,
+		"legacyChartID": "6352a7d7f5e78be6d4e062e4c1d297e5e5bfa198",
+		"level": "10",
+		"levelNum": 10,
+		"songID": "S1a29a0eacb7d894adb9",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4188
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb73be89dab",
+		"isPrimary": true,
+		"legacyChartID": "10fac2e01cf475e0c9674636febeb0739adadb38",
+		"level": "5",
+		"levelNum": 5,
+		"songID": "S1a29a0eacb7d894adb9",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4188
+		},
+		"difficulty": "INFERNO",
+		"id": "C1a29a0eacb7ebf9901b",
+		"isPrimary": true,
+		"legacyChartID": "aa49a7d7ada5290f8fee3a3eaf15afb89fd6c659",
+		"level": "12+",
+		"levelNum": 12.8,
+		"songID": "S1a29a0eacb7d894adb9",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4188
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb75a77a8d3",
+		"isPrimary": true,
+		"legacyChartID": "4577aa29b983e0c9dfaebb4d0d455f4e3092b978",
+		"level": "1",
+		"levelNum": 1,
+		"songID": "S1a29a0eacb7d894adb9",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4174
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb72add3954",
+		"isPrimary": true,
+		"legacyChartID": "be5775300681dc57480690a83a1231c6490dde14",
+		"level": "13+",
+		"levelNum": 13.9,
+		"songID": "S1a29a0eacb7e0033a56",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4174
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb7dd23aec2",
+		"isPrimary": true,
+		"legacyChartID": "69f917f742ab65a700e20cb92d3a075a183e7687",
+		"level": "10+",
+		"levelNum": 10.9,
+		"songID": "S1a29a0eacb7e0033a56",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4174
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb727802cd5",
+		"isPrimary": true,
+		"legacyChartID": "c2bc809cdf89f3551742ad4f8de8498e8a85693a",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a29a0eacb7e0033a56",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4191
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb71ff8f934",
+		"isPrimary": true,
+		"legacyChartID": "4ce3fad28037a68ea9c417ee27a8bee717c951fc",
+		"level": "12+",
+		"levelNum": 12.8,
+		"songID": "S1a29a0eacb7e0331919",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4191
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb7c8fc1d7d",
+		"isPrimary": true,
+		"legacyChartID": "a5721491295d4d3a2cdeb7565a371efb29355a58",
+		"level": "9+",
+		"levelNum": 9.7,
+		"songID": "S1a29a0eacb7e0331919",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4191
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb78ba6b04c",
+		"isPrimary": true,
+		"legacyChartID": "ef0171a1e830ec69b3586da938a5ba168511a683",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a29a0eacb7e0331919",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4165
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb7348dea5b",
+		"isPrimary": true,
+		"legacyChartID": "fbb908858ec3bd916b206419cc032ed3f730d3e3",
+		"level": "12",
+		"levelNum": 12,
+		"songID": "S1a29a0eacb7e210e41a",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4165
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb7640e5ae7",
+		"isPrimary": true,
+		"legacyChartID": "69c3250f803c035461ea6efeef0346fe6f1a15d0",
+		"level": "9+",
+		"levelNum": 9.9,
+		"songID": "S1a29a0eacb7e210e41a",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4165
+		},
+		"difficulty": "INFERNO",
+		"id": "C1a29a0eacb7fa27cc2e",
+		"isPrimary": true,
+		"legacyChartID": "59f415f11ac81fb4154195f92b030a30da3ccb75",
+		"level": "13",
+		"levelNum": 13.6,
+		"songID": "S1a29a0eacb7e210e41a",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4165
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb73b96e763",
+		"isPrimary": true,
+		"legacyChartID": "1a1b6b3e564aac0510897f5195d3f4ba752d5194",
+		"level": "3",
+		"levelNum": 3,
+		"songID": "S1a29a0eacb7e210e41a",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4156
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb7013d4458",
+		"isPrimary": true,
+		"legacyChartID": "7739eae878f9211de321069c87bfe423628bcd2e",
+		"level": "13",
+		"levelNum": 13,
+		"songID": "S1a29a0eacb7e6381230",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4156
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb7eb5e4c8f",
+		"isPrimary": true,
+		"legacyChartID": "33f285e1e40e5f5ae006230d44cad18fb5961aab",
+		"level": "7",
+		"levelNum": 7.5,
+		"songID": "S1a29a0eacb7e6381230",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4156
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb7c35383d5",
+		"isPrimary": true,
+		"legacyChartID": "3a77ac09abf662bba9e7f64ab0fea2adf96b0f8b",
+		"level": "2",
+		"levelNum": 2,
+		"songID": "S1a29a0eacb7e6381230",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4175
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb7179db58b",
+		"isPrimary": true,
+		"legacyChartID": "85c495be148a56f4ff13b4d0777cd9023e0b6acc",
+		"level": "11",
+		"levelNum": 11.5,
+		"songID": "S1a29a0eacb7e8676b1e",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4175
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb705c00698",
+		"isPrimary": true,
+		"legacyChartID": "86874f515495791b928bb76db55f95aae65dc862",
+		"level": "10",
+		"levelNum": 10,
+		"songID": "S1a29a0eacb7e8676b1e",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4175
+		},
+		"difficulty": "INFERNO",
+		"id": "C1a29a0eacb7a360cc7e",
+		"isPrimary": true,
+		"legacyChartID": "3e6a2a2111951499456ed3f1de981e1f56d0e3bd",
+		"level": "13+",
+		"levelNum": 13.9,
+		"songID": "S1a29a0eacb7e8676b1e",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4175
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb7d3584f24",
+		"isPrimary": true,
+		"legacyChartID": "e7385d08e3347bf9d40c94158ddf7f5d268ac20a",
+		"level": "6",
+		"levelNum": 6,
+		"songID": "S1a29a0eacb7e8676b1e",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4180
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb7b6e5a72a",
+		"isPrimary": true,
+		"legacyChartID": "9f4e46f0e26e750e9b2b957192bd19888e8be8ce",
+		"level": "12+",
+		"levelNum": 12.9,
+		"songID": "S1a29a0eacb7f0ed969d",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4180
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb7145b9006",
+		"isPrimary": true,
+		"legacyChartID": "9c12ce0b61e949d092ac0253134c39631eba9a11",
+		"level": "9+",
+		"levelNum": 9.7,
+		"songID": "S1a29a0eacb7f0ed969d",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4180
+		},
+		"difficulty": "INFERNO",
+		"id": "C1a29a0eacb773ac0d77",
+		"isPrimary": true,
+		"legacyChartID": "716ce440af0d121cea6fbec092912633ab4004b2",
+		"level": "13+",
+		"levelNum": 13.8,
+		"songID": "S1a29a0eacb7f0ed969d",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4180
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb701e878f2",
+		"isPrimary": true,
+		"legacyChartID": "8d09969ca6cfe0d331ce63351c7e9dc65a157081",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a29a0eacb7f0ed969d",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4152
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb7480c8bc0",
+		"isPrimary": true,
+		"legacyChartID": "8b1b595b4dbf62f83c5fe732433f865100b4191d",
+		"level": "10+",
+		"levelNum": 10.9,
+		"songID": "S1a29a0eacb7f2004d3a",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4152
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb7fddbb39c",
+		"isPrimary": true,
+		"legacyChartID": "2c5d6441b05f41de212bda4293ff57a8d2fd88ff",
+		"level": "7+",
+		"levelNum": 7.8,
+		"songID": "S1a29a0eacb7f2004d3a",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4152
+		},
+		"difficulty": "INFERNO",
+		"id": "C1a29a0eacb7c5abe102",
+		"isPrimary": true,
+		"legacyChartID": "493dc1aad25fcd254613184e61d4d15a55254bcd",
+		"level": "13",
+		"levelNum": 13.4,
+		"songID": "S1a29a0eacb7f2004d3a",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4152
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb7794c1393",
+		"isPrimary": true,
+		"legacyChartID": "2a6fe549b602c6f935df412ba4b4b95d77d06822",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a29a0eacb7f2004d3a",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4161
+		},
+		"difficulty": "EXPERT",
+		"id": "C1a29a0eacb77c639ef6",
+		"isPrimary": true,
+		"legacyChartID": "352dfee42525eb4ff9cb2c658e0a375758686c21",
+		"level": "11",
+		"levelNum": 11,
+		"songID": "S1a29a0eacb7f2db2f6c",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4161
+		},
+		"difficulty": "HARD",
+		"id": "C1a29a0eacb760911e08",
+		"isPrimary": true,
+		"legacyChartID": "d407862841e4bf17c794955d20b7495e4adf84ba",
+		"level": "8",
+		"levelNum": 8.5,
+		"songID": "S1a29a0eacb7f2db2f6c",
+		"versions": [
+			"plus"
+		]
+	},
+	{
+		"data": {
+			"inGameID": 4161
+		},
+		"difficulty": "NORMAL",
+		"id": "C1a29a0eacb7cf642e0a",
+		"isPrimary": true,
+		"legacyChartID": "c3b8fef67b19a801b1e162eee824b7b1e997d515",
+		"level": "4",
+		"levelNum": 4,
+		"songID": "S1a29a0eacb7f2db2f6c",
 		"versions": [
 			"plus"
 		]
