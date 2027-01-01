@@ -173,6 +173,24 @@ export default function ImportRoutes() {
 									redirectUri={`${window.location.origin}/oauth2-callback/eag`}
 								/>
 							</Route>
+							<Route exact path="/import/jubeat-flo">
+								<KAIIntegrationPage
+									clientID={import.meta.env.VITE_FLO_CLIENT_ID ?? ""}
+									game="jubeat"
+									hash="6f64b82107cea90aa4c51a33705cd57c1883c8cdc22a634730ca461a431744b3"
+									kaiType="FLO"
+									redirectUri={`${window.location.origin}/oauth2-callback/flo`}
+								/>
+							</Route>
+							<Route exact path="/import/jubeat-eag">
+								<KAIIntegrationPage
+									clientID={import.meta.env.VITE_EAG_CLIENT_ID ?? ""}
+									game="jubeat"
+									hash="0451a33ffc7f8b0c089450d842efb8b7099e22a2df2251ae4e6d9ec1b3cb4a5f"
+									kaiType="EAG"
+									redirectUri={`${window.location.origin}/oauth2-callback/eag`}
+								/>
+							</Route>
 							<Route exact path="/import/sdvx-min">
 								<KAIIntegrationPage
 									clientID={import.meta.env.VITE_MIN_CLIENT_ID ?? ""}

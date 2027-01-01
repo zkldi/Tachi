@@ -18,7 +18,7 @@ interface Props {
 	kaiType: "EAG" | "FLO" | "MIN";
 	clientID: string;
 	redirectUri: string;
-	game: "iidx" | "sdvx";
+	game: "iidx" | "jubeat" | "sdvx";
 }
 
 export default function KAIIntegrationPage({ clientID, hash, kaiType, redirectUri, game }: Props) {
@@ -71,9 +71,29 @@ function KAIImporter({ kaiType, game }: Pick<Props, "game" | "kaiType">) {
 	if (kaiType === "MIN") {
 		importType = "api/min-sdvx";
 	} else if (kaiType === "FLO") {
-		importType = game === "iidx" ? "api/flo-iidx" : "api/flo-sdvx";
+		switch (game) {
+			case "iidx":
+				importType = "api/flo-iidx";
+				break;
+			case "jubeat":
+				importType = "api/flo-jubeat";
+				break;
+			case "sdvx":
+				importType = "api/flo-sdvx";
+				break;
+		}
 	} else {
-		importType = game === "iidx" ? "api/eag-iidx" : "api/eag-sdvx";
+		switch (game) {
+			case "iidx":
+				importType = "api/eag-iidx";
+				break;
+			case "jubeat":
+				importType = "api/eag-jubeat";
+				break;
+			case "sdvx":
+				importType = "api/eag-sdvx";
+				break;
+		}
 	}
 
 	const { importState, runImport, resetImport } = useImport("/import/from-api", {

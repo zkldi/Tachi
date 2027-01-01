@@ -14,6 +14,7 @@ import { ConverterAPICGMuseca } from "./common/api-cg/museca/converter";
 import { ConverterAPICGPopn } from "./common/api-cg/popn/converter";
 import { ConverterAPICGSDVX } from "./common/api-cg/sdvx/converter";
 import { ConvertAPIKaiIIDX } from "./common/api-kai/iidx/converter";
+import { ConvertAPIKaiJubeat } from "./common/api-kai/jubeat/converter";
 import { ConvertAPIKaiSDVX } from "./common/api-kai/sdvx/converter";
 import { ConverterBatchManual } from "./common/batch-manual/converter";
 import ConvertEamIIDXCSV from "./common/eamusement-iidx-csv/converter";
@@ -48,8 +49,10 @@ export const Converters: ConverterMap = {
 	"file/import-class": Never,
 
 	"api/eag-iidx": ConvertAPIKaiIIDX,
+	"api/eag-jubeat": ConvertAPIKaiJubeat,
 	"api/eag-sdvx": ConvertAPIKaiSDVX,
 	"api/flo-iidx": ConvertAPIKaiIIDX,
+	"api/flo-jubeat": ConvertAPIKaiJubeat,
 	"api/flo-sdvx": ConvertAPIKaiSDVX,
 	"api/min-sdvx": ConvertAPIKaiSDVX,
 	"api/myt-chunithm": ConvertAPIMytChunithm,

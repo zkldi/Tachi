@@ -341,6 +341,63 @@ export const TestingSDVXAlbidaChart: ChartDocument<"sdvx"> = {
 	versions: ["booth", "inf", "gw", "heaven", "vivid", "exceed", "konaste"],
 };
 
+export const TestingJubeatEEASong: SongDocument<"jubeat"> = {
+	altTitles: [],
+	artist: 'BEMANI Sound Team "SYUNN"',
+	data: {
+		displayVersion: "ave",
+	},
+	id: "S19d35e0cff2eb63c119",
+	searchTerms: [],
+	title: "Explore Every Ave.",
+};
+
+export const TestingJubeatEEAChartRegular: ChartDocument<"jubeat"> = {
+	game: "jubeat",
+	chartID: "f8e8bdc85a6a34e3dbe1016f3dc121ab371dd882",
+	legacyChartID: "f8e8bdc85a6a34e3dbe1016f3dc121ab371dd882",
+	difficulty: "EXT",
+	song: TestingJubeatEEASong,
+	levelNum: 9.4,
+	level: "9.4",
+	data: {
+		inGameID: 11000011,
+		musicBar: [
+			0, 2, 2, 5, 4, 5, 2, 5, 4, 8, 5, 4, 8, 6, 5, 7, 6, 8, 7, 7, 4, 7, 6, 7, 7, 8, 5, 7, 4,
+			7, 6, 7, 8, 6, 5, 7, 6, 8, 5, 7, 6, 8, 5, 7, 6, 7, 5, 7, 6, 7, 4, 2, 4, 6, 7, 5, 7, 8,
+			4, 7, 5, 5, 7, 8, 8, 7, 2, 6, 3, 6, 5, 6, 8, 8, 7, 7, 7, 4, 8, 8, 7, 8, 6, 5, 7, 7, 6,
+			7, 7, 6, 7, 7, 5, 7, 6, 7, 3, 4, 5, 8, 8, 8, 7, 7, 7, 7, 7, 7, 8, 7, 4, 7, 6, 6, 0, 0,
+			0, 0, 0, 0,
+		],
+		noteCount: 702,
+	},
+	isPrimary: true,
+	versions: ["ave", "beyond"],
+};
+
+export const TestingJubeatEEAChartHard: ChartDocument<"jubeat"> = {
+	game: "jubeat",
+	chartID: "0ee3b4ea1161c68d1bb4961e0de54ea5b2314fff",
+	legacyChartID: "0ee3b4ea1161c68d1bb4961e0de54ea5b2314fff",
+	difficulty: "HARD EXT",
+	song: TestingJubeatEEASong,
+	levelNum: 9.4,
+	level: "9.4",
+	data: {
+		inGameID: 11000011,
+		musicBar: [
+			0, 2, 2, 5, 4, 5, 2, 5, 4, 8, 5, 4, 8, 6, 5, 7, 6, 8, 7, 7, 4, 7, 6, 7, 7, 8, 5, 7, 4,
+			7, 6, 7, 8, 6, 5, 7, 6, 8, 5, 7, 6, 8, 5, 7, 6, 7, 5, 7, 6, 7, 4, 2, 4, 6, 7, 5, 7, 8,
+			4, 7, 5, 5, 7, 8, 8, 7, 2, 6, 3, 6, 5, 6, 8, 8, 7, 7, 7, 4, 8, 8, 7, 8, 6, 5, 7, 7, 6,
+			7, 7, 6, 7, 7, 5, 7, 6, 7, 3, 4, 5, 8, 8, 8, 7, 7, 7, 7, 7, 7, 8, 7, 4, 7, 6, 6, 0, 0,
+			0, 0, 0, 0,
+		],
+		noteCount: 702,
+	},
+	isPrimary: true,
+	versions: ["ave", "beyond"],
+};
+
 export const TestingKsHookSV6CScore: KsHookSV6CScore = {
 	clear: "CLEAR_EXCESSIVE",
 	critical: 1184,

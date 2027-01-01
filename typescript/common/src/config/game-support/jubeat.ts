@@ -17,7 +17,7 @@ export const GAME_GROUP_JUBEAT_CONF = {
 	}),
 } as const satisfies INTERNAL_GAME_GROUP_CONFIG;
 
-const JubeatColours = [
+export const JubeatColours = [
 	ClassValue("BLACK", "Black"),
 	ClassValue("YELLOW_GREEN", "Yellow-Green"),
 	ClassValue("GREEN", "Green"),

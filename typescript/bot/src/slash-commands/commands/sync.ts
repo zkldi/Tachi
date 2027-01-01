@@ -10,8 +10,10 @@ import { CreateImportEmbedFromSyncResult } from "../../utils/embeds";
 const choices: Array<[string, string]> = (
 	[
 		["FLO IIDX", "api/flo-iidx"],
+		["FLO Jubeat", "api/flo-jubeat"],
 		["FLO SDVX", "api/flo-sdvx"],
 		["EAG IIDX", "api/eag-iidx"],
+		["EAG Jubeat", "api/eag-jubeat"],
 		["EAG SDVX", "api/eag-sdvx"],
 		["MIN SDVX", "api/min-sdvx"],
 		["CG DEV SDVX", "api/cg-dev-sdvx"],

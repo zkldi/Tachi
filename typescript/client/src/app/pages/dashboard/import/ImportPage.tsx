@@ -399,6 +399,8 @@ function ImportInfoDisplayer({ game }: { game: GameGroup }) {
 		);
 	} else if (game === "jubeat") {
 		Content.unshift(
+			<ImportTypeInfoCard importType="api/flo-jubeat" key="api/flo-jubeat" />,
+			<ImportTypeInfoCard importType="api/eag-jubeat" key="api/eag-jubeat" />,
 			<ImportTypeInfoCard importType="api/cg-dev-jubeat" key="api/cg-dev-jubeat" />,
 			<ImportTypeInfoCard importType="api/cg-gan-jubeat" key="api/cg-gan-jubeat" />,
 			<ImportTypeInfoCard importType="api/cg-nag-jubeat" key="api/cg-nag-jubeat" />,
@@ -559,6 +561,26 @@ function ImportTypeInfoCard({
 					key="sdvx-eag"
 					moreInfo="Note: All networks are reduced to their first three letters for anonymity reasons."
 					name="EAG Integration"
+				/>
+			);
+		case "api/eag-jubeat":
+			return (
+				<ImportInfoCard
+					desc="Pull your Jubeat scores from the EAG Network."
+					href="jubeat-eag"
+					key="jubeat-eag"
+					moreInfo="Note: All networks are reduced to their first three letters for anonymity reasons."
+					name="EAG Integration"
+				/>
+			);
+		case "api/flo-jubeat":
+			return (
+				<ImportInfoCard
+					desc="Pull your Jubeat scores from the FLO Network."
+					href="jubeat-flo"
+					key="jubeat-flo"
+					moreInfo="Note: All networks are reduced to their first three letters for anonymity reasons."
+					name="FLO Integration"
 				/>
 			);
 		case "api/min-sdvx":

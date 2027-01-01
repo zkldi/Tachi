@@ -1,6 +1,8 @@
 import { ParseEagIIDX } from "./api/eag-iidx/parser";
+import { ParseEagJubeat } from "./api/eag-jubeat/parser";
 import { ParseEagSDVX } from "./api/eag-sdvx/parser";
 import { ParseFloIIDX } from "./api/flo-iidx/parser";
+import { ParseFloJubeat } from "./api/flo-jubeat/parser";
 import { ParseFloSDVX } from "./api/flo-sdvx/parser";
 import { ParseMinSDVX } from "./api/min-sdvx/parser";
 import ParseMytChunithm from "./api/myt-chunithm/parser";
@@ -55,8 +57,10 @@ export const Parsers = {
 	"file/import-class": ParseImportClass,
 
 	"api/eag-iidx": ParseEagIIDX,
+	"api/eag-jubeat": ParseEagJubeat,
 	"api/eag-sdvx": ParseEagSDVX,
 	"api/flo-iidx": ParseFloIIDX,
+	"api/flo-jubeat": ParseFloJubeat,
 	"api/flo-sdvx": ParseFloSDVX,
 	"api/min-sdvx": ParseMinSDVX,
 
